@@ -1,0 +1,6 @@
+.venv/
+tools/
+data/
+results/llm_cache.sqlite
+__pycache__/
+
