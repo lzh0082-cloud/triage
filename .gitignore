@@ -1,6 +1,6 @@
 .venv/
+.venv_windows/
 tools/
 data/
-results/llm_cache.sqlite
+results/*.sqlite
 __pycache__/
-

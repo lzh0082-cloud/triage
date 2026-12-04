@@ -26,6 +26,7 @@ class LLMResult:
     prompt_tokens: int = 0
     completion_tokens: int = 0
     cached: bool = False
+    reasoning: str = ""  # reasoning text of thinking models, when the API returns it
 
 
 class ResponseCache:
@@ -73,6 +74,52 @@ class OpenAICompatibleClient:
 
         payload = {"model": self.model, "messages": messages, "temperature": temperature, "max_tokens": max_tokens,
                    **self.extra}
+        data = self._post(payload)
+        usage = data.get("usage") or {}
+        message = data["choices"][0]["message"]
+        result = {"text": message.get("content") or "",
+                  "prompt_tokens": usage.get("prompt_tokens", 0),
+                  "completion_tokens": usage.get("completion_tokens", 0)}
+        if message.get("reasoning_content"):
+            result["reasoning"] = message["reasoning_content"]
+        if self.cache:
+            self.cache.put(key, result)
+        return LLMResult(**result)
+
+    def chat_message(self, messages: list[dict], tools: list[dict] | None = None, *, temperature: float = 0.0,
+                     max_tokens: int = 2048) -> tuple[dict, int, int, bool]:
+        """One turn of a tool-using conversation: (assistant message, prompt tokens, completion tokens, cached).
+
+        The message is returned as the API gave it (content, tool_calls), so it can be appended to the
+        conversation. Cached like `chat`, under a key that includes the tools.
+        """
+        request = {"api": "chat_message", "model": self.model, "messages": messages, "tools": tools,
+                   "temperature": temperature, "max_tokens": max_tokens, "extra": self.extra}
+        key = hashlib.sha256(json.dumps(request, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()
+        if self.cache and (hit := self.cache.get(key)):
+            return hit["message"], hit["prompt_tokens"], hit["completion_tokens"], True
+        payload = {"model": self.model, "messages": messages, "temperature": temperature, "max_tokens": max_tokens,
+                   **self.extra}
+        if tools:
+            payload["tools"] = tools
+        data = self._post(payload)
+        usage = data.get("usage") or {}
+        raw = data["choices"][0]["message"]
+        message = {"role": "assistant", "content": raw.get("content") or ""}
+        if raw.get("tool_calls"):
+            message["tool_calls"] = [{"id": c["id"], "type": "function",
+                                      "function": {"name": c["function"]["name"],
+                                                   "arguments": c["function"].get("arguments") or "{}"}}
+                                     for c in raw["tool_calls"]]
+        if raw.get("reasoning_content"):
+            message["reasoning_content"] = raw["reasoning_content"]
+        result = {"message": message, "prompt_tokens": usage.get("prompt_tokens", 0),
+                  "completion_tokens": usage.get("completion_tokens", 0)}
+        if self.cache:
+            self.cache.put(key, result)
+        return message, result["prompt_tokens"], result["completion_tokens"], False
+
+    def _post(self, payload: dict) -> dict:
         headers = {"Content-Type": "application/json"}
         if self.api_key:
             headers["Authorization"] = f"Bearer {self.api_key}"
@@ -89,14 +136,7 @@ class OpenAICompatibleClient:
                 else:
                     if resp.status_code >= 400:
                         raise RuntimeError(f"LLM request rejected: HTTP {resp.status_code}: {resp.text[:500]}")
-                    data = resp.json()
-                    usage = data.get("usage") or {}
-                    result = {"text": data["choices"][0]["message"].get("content") or "",
-                              "prompt_tokens": usage.get("prompt_tokens", 0),
-                              "completion_tokens": usage.get("completion_tokens", 0)}
-                    if self.cache:
-                        self.cache.put(key, result)
-                    return LLMResult(**result)
+                    return resp.json()
             time.sleep(min(60, 2 ** attempt))
         raise RuntimeError(f"LLM request failed after {self.max_retries} attempts: {last_error}")
 

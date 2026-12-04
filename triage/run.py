@@ -19,16 +19,23 @@ from . import cases as cs
 from . import javacode as jc
 from .llm import OpenAICompatibleClient, ResponseCache
 
-DASHSCOPE = ("https://dashscope.aliyuncs.com/compatible-mode/v1", "SGV_QWEN_KEY", r"~\.sgv_qwen_key")
-DEEPSEEK = ("https://api.deepseek.com/v1", "SGV_API_KEY", r"~\.sgv_deepseek_key")
+DASHSCOPE = ("https://dashscope.aliyuncs.com/compatible-mode/v1", "SGV_QWEN_KEY", "~/.sgv_qwen_key")
+DEEPSEEK = ("https://api.deepseek.com/v1", "SGV_API_KEY", "~/.sgv_deepseek_key")
+GEMINI = ("https://generativelanguage.googleapis.com/v1beta/openai", "SGV_GEMINI_KEY", "~/.sgv_gemini_key")
 # name -> (API model, max_tokens, extra request fields, endpoint, price CNY per 1M tokens (input, output))
 # Prices are estimates for the budget guard only; check the provider's page before a large run.
+# Raised on 2026-12-04 (DeepSeek x2, Bailian x1.6) after the consoles showed actual spend above these estimates.
 MODELS = {
-    "flash": ("deepseek-chat", 3000, {}, DEEPSEEK, (2.0, 3.0)),                                  # DeepSeek API
+    "flash": ("deepseek-chat", 3000, {}, DEEPSEEK, (4.0, 6.0)),                                  # DeepSeek API
     "ds-flash": ("deepseek-v4.1-flash", 3000, {"enable_thinking": False}, DASHSCOPE, (1.0, 2.0)),  # via Bailian
-    "qwen3.7-flash": ("qwen3.7-flash-2026-07-15", 3000, {"enable_thinking": False}, DASHSCOPE, (1.0, 4.0)),
-    "glm-5.2": ("glm-5.2", 3000, {"enable_thinking": False}, DASHSCOPE, (4.0, 16.0)),
-    "kimi-k3": ("kimi-k3", 3000, {"enable_thinking": False}, DASHSCOPE, (4.0, 16.0)),
+    "qwen3.7-flash": ("qwen3.7-flash-2026-07-15", 3000, {"enable_thinking": False}, DASHSCOPE, (1.6, 6.4)),
+    "glm-5.2": ("glm-5.2", 3000, {"enable_thinking": False}, DASHSCOPE, (6.4, 25.6)),
+    "kimi-k3": ("kimi-k3", 3000, {"enable_thinking": False}, DASHSCOPE, (6.4, 25.6)),
+    # Model extension after the registered study (exploratory): reasoning modes of the same vendors.
+    "ds-reasoner": ("deepseek-reasoner", 16000, {}, DEEPSEEK, (4.0, 6.0)),                        # DeepSeek API
+    "qwen3.7-flash-think": ("qwen3.7-flash-2026-07-15", 16000, {"enable_thinking": True}, DASHSCOPE, (1.6, 16.0)),
+    # Non-Chinese vendor, Gemini API free tier (no charge; rate-limited), thinking off.
+    "gemini-3.5-flash": ("gemini-3.5-flash", 3000, {"reasoning_effort": "none"}, GEMINI, (0.0, 0.0)),
 }
 
 SYSTEM = ("You are an application security engineer who triages alerts from a static application security "
@@ -139,7 +146,7 @@ def main(argv=None):
                 if not res.cached:
                     spend[0] += (res.prompt_tokens * p_in + res.completion_tokens * p_out) / 1e6
             return {"model": m, "case": v.case, "category": v.category, "real": v.real, "condition": v.condition,
-                    "presentation": args.presentation, "verdict": parse_verdict(res.text), "answer": res.text, "prompt_tokens": res.prompt_tokens,
+                    "presentation": args.presentation, "verdict": parse_verdict(res.text), "answer": res.text, "reasoning": res.reasoning, "prompt_tokens": res.prompt_tokens,
                     "completion_tokens": res.completion_tokens, "cached": res.cached}
 
         n_ok = 0
