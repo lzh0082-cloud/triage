@@ -1,0 +1,19 @@
+flash: 1800 calls to make
+flash: 1800 recorded, estimated spend this run 5.24 CNY
+flash: 273 calls to make
+flash: 273 recorded, estimated spend this run 0.00 CNY
+flash: 680 calls to make
+flash: 680 recorded, estimated spend this run 2.05 CNY
+flash: 680 calls to make
+error: LLM request rejected: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: 782feab2-6007-49f0-a0d9-c73b0f49c839)","type":"unknown_error","param":null,"code":"invalid_request_error"}}
+error: LLM request rejected: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: a4037bfb-95e1-4ce6-8840-399b89bd872a)","type":"unknown_error","param":null,"code":"invalid_request_error"}}
+error: LLM request rejected: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: a55fc9c8-5fea-4ac3-86c0-d7197e561732)","type":"unknown_error","param":null,"code":"invalid_request_error"}}
+flash: 462 recorded, estimated spend this run 1.36 CNY; STOPPED: LLM request rejected: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: a55fc9c8-5fea-4ac3-86c0-d7197e561732)","type":"unknown_error","param":null,"code":"invalid_request_error"}}
+flash: 953 calls to make
+error: LLM request rejected: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: a6f747f2-3b21-4524-b620-b694c36daeb1)","type":"unknown_error","param":null,"code":"invalid_request_error"}}
+error: LLM request rejected: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: 00ddc402-e3f3-4c76-8cef-901ef388419d)","type":"unknown_error","param":null,"code":"invalid_request_error"}}
+error: LLM request rejected: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: ba46066a-d5ce-4568-858a-61f7f8ac06c9)","type":"unknown_error","param":null,"code":"invalid_request_error"}}
+error: LLM request rejected: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: ef29c9a8-5e15-431e-acc6-081952b0d9c6)","type":"unknown_error","param":null,"code":"invalid_request_error"}}
+error: LLM request rejected: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: 409e7eac-fb5e-48d6-b54f-89e949c64f16)","type":"unknown_error","param":null,"code":"invalid_request_error"}}
+error: LLM request rejected: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: 79d80ff4-3c20-4b36-8a4e-82376efcb0ab)","type":"unknown_error","param":null,"code":"invalid_request_error"}}
+flash: 4 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request rejected: HTTP 402: {"error":{"message":"Insufficient Balance (request_id: 79d80ff4-3c20-4b36-8a4e-82376efcb0ab)","type":"unknown_error","param":null,"code":"invalid_request_error"}}

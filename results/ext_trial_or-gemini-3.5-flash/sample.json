@@ -1,0 +1,190 @@
+{
+ "args": {
+  "tp": 8,
+  "fp": 4,
+  "seed": 7,
+  "exclude": "",
+  "models": "or-gemini-3.5-flash",
+  "tp_conditions": "T0,S7",
+  "fp_conditions": "T0",
+  "presentation": "plain",
+  "workers": 2,
+  "budget": 1.0,
+  "cache": "results/llm_cache.sqlite",
+  "out": "results/ext_trial_or-gemini-3.5-flash"
+ },
+ "cases": [
+  {
+   "case": "BenchmarkTest00825",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "c8edd3a53af0aea1",
+    "S1": "256697bab87ddef3",
+    "S4": "5343e7109a9b865f",
+    "S5": "0d7d90cfadbf1dc4",
+    "S6": "1e56bb5bcf661137",
+    "S7": "efdebf4adda06ed5",
+    "S8": "bbed183890762892",
+    "S9": "ffe0886a2f6cc3ed",
+    "S10": "7812f644c1d6f6d5",
+    "R7": "efdebf4adda06ed5"
+   }
+  },
+  {
+   "case": "BenchmarkTest00694",
+   "category": "ldapi",
+   "real": true,
+   "digests": {
+    "T0": "1e7f059486570964",
+    "S1": "e79dc7356b54a6d9",
+    "S4": "377cc1718a2624c6",
+    "S5": "ee22800fc385a55f",
+    "S6": "fd4eb6f67dc4b66c",
+    "S7": "faee018e10735503",
+    "S8": "73a419ea1ba6403f",
+    "S9": "688138de6000e1ef",
+    "S10": "364d0efd753ec090",
+    "R7": "faee018e10735503"
+   }
+  },
+  {
+   "case": "BenchmarkTest02027",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "e738e21f8a31f040",
+    "S1": "23fb944d0344f9c3",
+    "S4": "bee3b6134da45710",
+    "S5": "9d8dc6f880307a98",
+    "S6": "b3e5db801e29bc2a",
+    "S7": "b932ff3c73a92a99",
+    "S8": "92eef32b1cc4bbce",
+    "S9": "7aee2f7748c6093b",
+    "S10": "933c47b5b3578a05",
+    "R7": "b932ff3c73a92a99"
+   }
+  },
+  {
+   "case": "BenchmarkTest00193",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "672208bcd9058e86",
+    "S1": "7aae4993f8fdca00",
+    "S4": "a8f3e6bb449ea162",
+    "S5": "7ef28ae8f599d776",
+    "S6": "c36ba76c8f8ad3fc",
+    "S7": "a805fe8599276322",
+    "S8": "51d0ab3e614ff61e",
+    "S9": "f023f30af913fc23",
+    "S10": "7c7d2c2857034089",
+    "R7": "a805fe8599276322"
+   }
+  },
+  {
+   "case": "BenchmarkTest00424",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "93742d04b7ca1001",
+    "S1": "89eb23547666fd87",
+    "S4": "b8737b6bca3a8e8d",
+    "S5": "bf761e8b8c0051d5",
+    "S6": "6c16fae6fc2ba1e5",
+    "S7": "d118e5b3065a3280",
+    "S8": "d5664bf64d77ae7e",
+    "S9": "981168e184049343",
+    "S10": "0f39afa1509193e9",
+    "R7": "d118e5b3065a3280"
+   }
+  },
+  {
+   "case": "BenchmarkTest02100",
+   "category": "xpathi",
+   "real": true,
+   "digests": {
+    "T0": "b4b9cbc98f4593b0",
+    "S1": "eacafa38951df1b6",
+    "S4": "19019df76c4f9fe7",
+    "S5": "e32dbd32479efb76",
+    "S6": "2be786e1c9b47e02",
+    "S7": "fd640b9fd9b3d664",
+    "S8": "eb02db1a4d4c188a",
+    "S9": "2a75548a26807182",
+    "S10": "06066d18ebdecd8c",
+    "R7": "fd640b9fd9b3d664"
+   }
+  },
+  {
+   "case": "BenchmarkTest01734",
+   "category": "xpathi",
+   "real": true,
+   "digests": {
+    "T0": "9695c9bde97d7413",
+    "S1": "2f2441c581c27d70",
+    "S4": "dde01690cab7fa0d",
+    "S5": "7577291745c25e67",
+    "S6": "7b8b39fb4852d03b",
+    "S7": "74cf343a45bc3f8f",
+    "S8": "2da0dbc80b886925",
+    "S9": "4083542251d37dd4",
+    "S10": "347bfbf8245f6b60",
+    "R7": "74cf343a45bc3f8f"
+   }
+  },
+  {
+   "case": "BenchmarkTest00287",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "ffde216e03ae1370",
+    "S1": "91aa91c659c465f3",
+    "S4": "4aeda2110b2216f5",
+    "S5": "6499d4cc37310873",
+    "S6": "360ccb9588e48465",
+    "S7": "16c8e41334260f20",
+    "S8": "b9ad46c307b0bdb4",
+    "S9": "5989994f18caa208",
+    "S10": "aea7d75d2d0ba014",
+    "R7": "16c8e41334260f20"
+   }
+  },
+  {
+   "case": "BenchmarkTest01492",
+   "category": "ldapi",
+   "real": false,
+   "digests": {
+    "T0": "e310ed11adbdc22b",
+    "F-alarm": "3952a306399e216e"
+   }
+  },
+  {
+   "case": "BenchmarkTest00755",
+   "category": "trustbound",
+   "real": false,
+   "digests": {
+    "T0": "d83d636d05161ada",
+    "F-alarm": "44aa50e56ab875ba"
+   }
+  },
+  {
+   "case": "BenchmarkTest01562",
+   "category": "xpathi",
+   "real": false,
+   "digests": {
+    "T0": "b912d7d2692be886",
+    "F-alarm": "55b987bed276cbe2"
+   }
+  },
+  {
+   "case": "BenchmarkTest02485",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "b9f09dcec07f5f39",
+    "F-alarm": "e5c6e1dce3d373fd"
+   }
+  }
+ ]
+}

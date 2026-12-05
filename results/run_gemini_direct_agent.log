@@ -1,0 +1,155 @@
+or-gemini-3.5-flash: 1233 conversations to run
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+error: LLM request rejected: HTTP 400: [{
+  "error": {
+    "code": 400,
+    "message": "Function call is missing a thought_signature in functionCall parts. This is required for tools to work correctly, and m
+=== relaunch Sat Dec  5 11:01:48 KST 2026 after thought_signature fix
+or-gemini-3.5-flash: 1231 conversations to run
+or-gemini-3.5-flash: 1231 recorded, estimated spend this run 83.68 CNY
+or-gemini-3.5-flash: 0 conversations to run
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY
+ALL_DONE

@@ -1,0 +1,25 @@
+gemini-3.5-flash: 1240 calls to make
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+gemini-3.5-flash: 11 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi

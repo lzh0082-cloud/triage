@@ -1,0 +1,90 @@
+gpt-5.4-mini: 1240 calls to make
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+gpt-5.4-mini: 1220 recorded, estimated spend this run 15.88 CNY
+gpt-5.4-mini: 953 calls to make
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+gpt-5.4-mini: 952 recorded, estimated spend this run 8.13 CNY
+gpt-5.4-mini: 680 calls to make
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request rejected: HTTP 400: {"error":{"message":"Invalid prompt: your prompt was flagged as potentially violating our usage policy. Please try again with a different prompt: https://platform.opena
+gpt-5.4-mini: 673 recorded, estimated spend this run 8.58 CNY
+gpt-5.4-mini: 20 calls to make
+gpt-5.4-mini: 20 recorded, estimated spend this run 0.18 CNY
+gpt-5.4-mini: 1 calls to make
+gpt-5.4-mini: 1 recorded, estimated spend this run 0.01 CNY
+gpt-5.4-mini: 7 calls to make
+gpt-5.4-mini: 7 recorded, estimated spend this run 0.10 CNY
+gpt-5.4-mini: 1233 conversations to run
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+error: LLM request failed after 6 attempts: HTTP 429: {"error":{"message":"Rate limit exceeded: new-account-rpm/openai/gpt-5.4-mini-20260317. Rate limit reached: new accounts are limited to 20 requests per m
+gpt-5.4-mini: 1188 recorded, estimated spend this run 22.35 CNY
+gpt-5.4-mini: 45 conversations to run
+gpt-5.4-mini: 45 recorded, estimated spend this run 1.24 CNY
+ALL_DONE

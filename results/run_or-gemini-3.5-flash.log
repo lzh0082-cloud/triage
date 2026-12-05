@@ -1,0 +1,60 @@
+or-gemini-3.5-flash: 1240 calls to make
+=== resumed Fri Dec  4 22:14:52 KST 2026
+or-gemini-3.5-flash: 1120 calls to make
+or-gemini-3.5-flash: 1120 recorded, estimated spend this run 44.96 CNY
+or-gemini-3.5-flash: 273 calls to make
+or-gemini-3.5-flash: 273 recorded, estimated spend this run 0.00 CNY
+or-gemini-3.5-flash: 953 calls to make
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+or-gemini-3.5-flash: 671 recorded, estimated spend this run 18.40 CNY; STOPPED: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+or-gemini-3.5-flash: 680 calls to make
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+or-gemini-3.5-flash: 0 calls to make
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY
+or-gemini-3.5-flash: 0 calls to make
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY
+or-gemini-3.5-flash: 282 calls to make
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+or-gemini-3.5-flash: 680 calls to make
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+or-gemini-3.5-flash: 1233 conversations to run
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+or-gemini-3.5-flash: 1233 conversations to run
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+error: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request rejected: HTTP 403: {"error":{"message":"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/25d6f9bf4d88d106d71cd1fc6371a5893891124ed1aa2029373
+ALL_DONE
+=== resumed Sat Dec  5 10:08:45 KST 2026 (key limit raised to $40)
+or-gemini-3.5-flash: 0 calls to make
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY
+or-gemini-3.5-flash: 0 calls to make
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY
+or-gemini-3.5-flash: 282 calls to make
+or-gemini-3.5-flash: 282 recorded, estimated spend this run 4.32 CNY
+or-gemini-3.5-flash: 680 calls to make
+or-gemini-3.5-flash: 680 recorded, estimated spend this run 28.17 CNY
+or-gemini-3.5-flash: 0 calls to make
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY
+or-gemini-3.5-flash: 0 calls to make
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY
+or-gemini-3.5-flash: 0 calls to make
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY
+or-gemini-3.5-flash: 0 calls to make
+or-gemini-3.5-flash: 0 recorded, estimated spend this run 0.00 CNY
+or-gemini-3.5-flash: 1233 conversations to run

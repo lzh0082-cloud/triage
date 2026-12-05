@@ -1,0 +1,19 @@
+glm-5.2: 247 calls to make
+glm-5.2: 247 recorded, estimated spend this run 0.99 CNY
+glm-5.2: 273 calls to make
+glm-5.2: 273 recorded, estimated spend this run 0.00 CNY
+glm-5.2: 670 calls to make
+error: LLM request rejected: HTTP 400: {"error":{"message":"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-paym
+error: LLM request rejected: HTTP 400: {"error":{"message":"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-paym
+glm-5.2: 55 recorded, estimated spend this run 0.56 CNY; STOPPED: LLM request rejected: HTTP 400: {"error":{"message":"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-paym
+glm-5.2: 0 calls to make
+glm-5.2: 0 recorded, estimated spend this run 0.00 CNY
+glm-5.2: 680 calls to make
+error: LLM request rejected: HTTP 400: {"error":{"message":"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-paym
+error: LLM request rejected: HTTP 400: {"error":{"message":"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-paym
+error: LLM request rejected: HTTP 400: {"error":{"message":"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-paym
+error: LLM request rejected: HTTP 400: {"error":{"message":"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-paym
+error: LLM request rejected: HTTP 400: {"error":{"message":"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-paym
+error: LLM request rejected: HTTP 400: {"error":{"message":"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-paym
+error: LLM request rejected: HTTP 400: {"error":{"message":"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-paym
+glm-5.2: 0 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request rejected: HTTP 400: {"error":{"message":"Access denied, please make sure your account is in good standing. For details, see: https://help.aliyun.com/zh/model-studio/error-code#overdue-paym

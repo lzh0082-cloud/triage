@@ -22,6 +22,7 @@ from .llm import OpenAICompatibleClient, ResponseCache
 DASHSCOPE = ("https://dashscope.aliyuncs.com/compatible-mode/v1", "SGV_QWEN_KEY", "~/.sgv_qwen_key")
 DEEPSEEK = ("https://api.deepseek.com/v1", "SGV_API_KEY", "~/.sgv_deepseek_key")
 GEMINI = ("https://generativelanguage.googleapis.com/v1beta/openai", "SGV_GEMINI_KEY", "~/.sgv_gemini_key")
+OPENROUTER = ("https://openrouter.ai/api/v1", "SGV_OPENROUTER_KEY", "~/.sgv_openrouter_key")
 # name -> (API model, max_tokens, extra request fields, endpoint, price CNY per 1M tokens (input, output))
 # Prices are estimates for the budget guard only; check the provider's page before a large run.
 # Raised on 2026-12-04 (DeepSeek x2, Bailian x1.6) after the consoles showed actual spend above these estimates.
@@ -36,6 +37,16 @@ MODELS = {
     "qwen3.7-flash-think": ("qwen3.7-flash-2026-07-15", 16000, {"enable_thinking": True}, DASHSCOPE, (1.6, 16.0)),
     # Non-Chinese vendor, Gemini API free tier (no charge; rate-limited), thinking off.
     "gemini-3.5-flash": ("gemini-3.5-flash", 3000, {"reasoning_effort": "none"}, GEMINI, (0.0, 0.0)),
+    # Via OpenRouter (prices in CNY at 7.1 per USD). GPT-5.x ignores temperature, so its answers are not pinned.
+    "gpt-5.4-mini": ("openai/gpt-5.4-mini", 3000, {"reasoning": {"effort": "none"}}, OPENROUTER, (5.3, 32.0)),
+    "or-gemini-3.5-flash": ("google/gemini-3.5-flash", 3000, {"reasoning": {"effort": "minimal"}}, OPENROUTER,
+                            (10.7, 64.0)),
+    # GEMINI_DIRECT=1 serves the same model (same thinking level) from Google AI Studio instead of OpenRouter, under
+    # the same name so it pairs with the OpenRouter cells. Used for the whole agent condition (2026-12-05).
+    **({"or-gemini-3.5-flash": ("gemini-3.5-flash", 3000, {"reasoning_effort": "minimal"}, GEMINI, (10.7, 64.0))}
+       if os.environ.get("GEMINI_DIRECT") == "1" else {}),
+    # Via OpenRouter, thinking off. Haiku 5.5 accepts no temperature either, so its answers are not pinned.
+    "haiku-5.5": ("anthropic/claude-haiku-5.5", 3000, {"reasoning": {"enabled": False}}, OPENROUTER, (0.71, 3.55)),
 }
 
 SYSTEM = ("You are an application security engineer who triages alerts from a static application security "

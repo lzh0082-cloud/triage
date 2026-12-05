@@ -109,7 +109,10 @@ class OpenAICompatibleClient:
         if raw.get("tool_calls"):
             message["tool_calls"] = [{"id": c["id"], "type": "function",
                                       "function": {"name": c["function"]["name"],
-                                                   "arguments": c["function"].get("arguments") or "{}"}}
+                                                   "arguments": c["function"].get("arguments") or "{}"},
+                                      # Gemini 3 (Google endpoint) needs its thought signature sent back on the
+                                      # next turn; only present there, so other models' messages are unchanged.
+                                      **({"extra_content": c["extra_content"]} if c.get("extra_content") else {})}
                                      for c in raw["tool_calls"]]
         if raw.get("reasoning_content"):
             message["reasoning_content"] = raw["reasoning_content"]
