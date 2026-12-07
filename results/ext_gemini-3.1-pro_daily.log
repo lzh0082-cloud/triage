@@ -41,3 +41,204 @@ error: LLM request failed after 6 attempts: HTTP 429: [{
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+gemini-3.1-pro: 0 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+gemini-3.1-pro: 553 calls to make
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+gemini-3.1-pro: 0 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+records:      262
+missing: {('plain', 'T0', True): 229, ('plain', 'S7', True): 228, ('plain', 'T0', False): 120, ('plain', 'R7', False): 220, ('retrieve', 'S7', True): 280, ('retrieve', 'R7', False): 273}
+waiting 8285 s for the quota reset
+=== round 1 Mon Dec  7 15:00:33 KST 2026
+gemini-3.1-pro: 577 calls to make
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+gemini-3.1-pro: 0 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+gemini-3.1-pro: 220 calls to make
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+gemini-3.1-pro: 0 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+records:      312
+missing: {('plain', 'T0', True): 229, ('plain', 'S7', True): 228, ('plain', 'T0', False): 120, ('plain', 'R7', False): 220}
+waiting 7488 s for the quota reset
+=== round 1 Mon Dec  7 15:29:22 KST 2026
+gemini-3.1-pro: 577 calls to make
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+gemini-3.1-pro: 0 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+gemini-3.1-pro: 220 calls to make
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+gemini-3.1-pro: 0 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+gemini-3.1-pro: 364 calls to make
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+error: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+gemini-3.1-pro: 0 recorded, estimated spend this run 0.00 CNY; STOPPED: LLM request failed after 6 attempts: HTTP 429: [{
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on thi
+records:      451; estimated spend so far 0.00 of 50 CNY
+missing: {('plain', 'T0', True): 229, ('plain', 'S7', True): 228, ('plain', 'T0', False): 120, ('plain', 'R7', False): 220, ('retrieve', 'S7', True): 185, ('retrieve', 'R7', False): 179}
+waiting 5620 s for the quota reset
