@@ -12,3 +12,10 @@ data/cwebench/*/*
 data/cwebench_meta/repo/
 results/*.sqlite
 __pycache__/
+# Manuscript drafts are kept locally and not published here
+paper/
+paper_tse/
+paper_*.zip
+paper_*.pdf
+pack_paper*.py
+figures/

@@ -1,7 +1,6 @@
 # What the Model Cannot See: Name-Based Trust in LLM-Based Static-Analysis Triage
 
-Replication package for the paper (draft in `paper_tse/`, compiled preview in `paper_tse_preview.pdf` and
-`paper_tse_supplement_preview.pdf`).
+Replication package for the paper. The manuscript itself is not included in this repository.
 
 LLM triage of SAST alerts usually shows the model only the alerted file. A call to a method in another file whose
 name fits the vulnerability (e.g. `InputSanitizer.escapeSql(p)`) is then accepted as an effective sanitizer, even
@@ -34,7 +33,6 @@ Deviations from the registration are listed in the paper (Section "Deviations fr
 | `annotation/` | Coding guide and labels for the reasoning analysis (two LLM annotators and the first author) |
 | `data/codeql_owasp.sarif` | CodeQL 2.27.2 (`security-extended`) results on the original OWASP Benchmark v1.2 |
 | `data/cwebench/*/results.sarif` | CodeQL results for the 35 CWE-Bench-Java CVEs; `data/cwebench_meta/selected.csv` lists them |
-| `paper_tse/` | LaTeX source of the paper and supplement |
 
 Each `records.jsonl` line is one response: model, case, condition, presentation, verdict, full answer and token
 counts. The response cache (`results/llm_cache.sqlite`) is not published; every number is computed from the
@@ -60,10 +58,10 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m triage.annotate score annotation/labels_claude.csv annotation/labels_flash.csv
 # RQ5 prevalence
 .venv/bin/python -m triage.rq5 prevalence
-# Figures
-.venv/bin/python -m triage.figures --out paper_tse/figures
-.venv/bin/python -m triage.figures_ext --out paper_tse/figures
-.venv/bin/python -m triage.diagrams --out paper_tse/figures
+# Figures (written to the given directory)
+.venv/bin/python -m triage.figures --out figures
+.venv/bin/python -m triage.figures_ext --out figures
+.venv/bin/python -m triage.diagrams --out figures
 ```
 
 `model` names in the records: `flash` is `deepseek-chat`; `or-gemini-3.5-flash` is `gemini-3.5-flash`;
