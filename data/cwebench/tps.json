@@ -1,0 +1,6568 @@
+[
+ {
+  "rule": "java/zipslip",
+  "file": "src/main/java/com/diffplug/gradle/ZipMisc.java",
+  "line": 180,
+  "message": "Unsanitized archive entry, which may contain '..', is used in a [file system operation](1).\nUnsanitized archive entry, which may contain '..', is used in a [file system operation](2).",
+  "steps": [
+   [
+    "src/main/java/com/diffplug/gradle/ZipMisc.java",
+    180,
+    "getName(...) : String"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/ZipMisc.java",
+    182,
+    "dest : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    96,
+    "d : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    97,
+    "d : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    120,
+    "input : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    125,
+    "input : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    97,
+    "dir : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    98,
+    "dir : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    98,
+    "toPath(...)"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/ZipMisc.java",
+    180,
+    "getName(...) : String"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/ZipMisc.java",
+    184,
+    "dest : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/ZipMisc.java",
+    184,
+    "getParentFile(...) : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    96,
+    "d : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    97,
+    "d : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    120,
+    "input : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    125,
+    "input : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    97,
+    "dir : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    98,
+    "dir : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    98,
+    "toPath(...)"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/ZipMisc.java",
+    180,
+    "getName(...) : String"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/ZipMisc.java",
+    185,
+    "dest"
+   ]
+  ],
+  "first_flow": [
+   [
+    "src/main/java/com/diffplug/gradle/ZipMisc.java",
+    180,
+    "getName(...) : String"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/ZipMisc.java",
+    182,
+    "dest : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    96,
+    "d : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    97,
+    "d : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    120,
+    "input : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    125,
+    "input : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    97,
+    "dir : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    98,
+    "dir : File"
+   ],
+   [
+    "src/main/java/com/diffplug/gradle/FileMisc.java",
+    98,
+    "toPath(...)"
+   ]
+  ],
+  "slug": "diffplug__goomph_CVE-2022-26049_3.37.1",
+  "fix_method": "unzip"
+ },
+ {
+  "rule": "java/path-injection",
+  "file": "src/main/java/spark/resource/ClassPathResource.java",
+  "line": 120,
+  "message": "This path depends on a [user-provided value](1).\nThis path depends on a [user-provided value](2).\nThis path depends on a [user-provided value](3).\nThis path depends on a [user-provided value](4).\nThis path depends on a [user-provided value](5).",
+  "steps": [
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    50,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    73,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    117,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    120,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    120,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    51,
+    "getPathInfo(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "pathInfo : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    73,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    117,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    120,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    120,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    54,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    73,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    117,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    120,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    120,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    55,
+    "getPathInfo(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "pathInfo : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    73,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    117,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    120,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    120,
+    "this.path"
+   ]
+  ],
+  "first_flow": [
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    50,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    73,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    117,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    120,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    120,
+    "this.path"
+   ]
+  ],
+  "slug": "perwendel__spark_CVE-2018-9159_2.7.1",
+  "fix_method": "exists"
+ },
+ {
+  "rule": "java/path-injection",
+  "file": "src/main/java/spark/resource/ClassPathResource.java",
+  "line": 122,
+  "message": "This path depends on a [user-provided value](1).\nThis path depends on a [user-provided value](2).\nThis path depends on a [user-provided value](3).\nThis path depends on a [user-provided value](4).\nThis path depends on a [user-provided value](5).",
+  "steps": [
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    50,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    73,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    117,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    122,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    122,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    51,
+    "getPathInfo(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "pathInfo : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    73,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    117,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    122,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    122,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    54,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    73,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    117,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    122,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    122,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    55,
+    "getPathInfo(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "pathInfo : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    73,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    117,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    122,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    122,
+    "this.path"
+   ]
+  ],
+  "first_flow": [
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    50,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    73,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    117,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    122,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    122,
+    "this.path"
+   ]
+  ],
+  "slug": "perwendel__spark_CVE-2018-9159_2.7.1",
+  "fix_method": "exists"
+ },
+ {
+  "rule": "java/path-injection",
+  "file": "src/main/java/spark/resource/ClassPathResource.java",
+  "line": 139,
+  "message": "This path depends on a [user-provided value](1).\nThis path depends on a [user-provided value](2).\nThis path depends on a [user-provided value](3).\nThis path depends on a [user-provided value](4).\nThis path depends on a [user-provided value](5).",
+  "steps": [
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    50,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    100,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    136,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    139,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    139,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    51,
+    "getPathInfo(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "pathInfo : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    100,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    136,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    139,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    139,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    54,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    100,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    136,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    139,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    139,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    55,
+    "getPathInfo(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "pathInfo : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    100,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    136,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    139,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    139,
+    "this.path"
+   ]
+  ],
+  "first_flow": [
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    50,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    100,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    136,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    139,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    139,
+    "this.path"
+   ]
+  ],
+  "slug": "perwendel__spark_CVE-2018-9159_2.7.1",
+  "fix_method": "getInputStream"
+ },
+ {
+  "rule": "java/path-injection",
+  "file": "src/main/java/spark/resource/ClassPathResource.java",
+  "line": 141,
+  "message": "This path depends on a [user-provided value](1).\nThis path depends on a [user-provided value](2).\nThis path depends on a [user-provided value](3).\nThis path depends on a [user-provided value](4).\nThis path depends on a [user-provided value](5).",
+  "steps": [
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    50,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    100,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    136,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    141,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    141,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    51,
+    "getPathInfo(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "pathInfo : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    100,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    136,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    141,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    141,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    54,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    100,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    136,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    141,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    141,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    55,
+    "getPathInfo(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "pathInfo : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    100,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    136,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    141,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    141,
+    "this.path"
+   ]
+  ],
+  "first_flow": [
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    50,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    100,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    136,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    141,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    141,
+    "this.path"
+   ]
+  ],
+  "slug": "perwendel__spark_CVE-2018-9159_2.7.1",
+  "fix_method": "getInputStream"
+ },
+ {
+  "rule": "java/path-injection",
+  "file": "src/main/java/spark/resource/ClassPathResource.java",
+  "line": 161,
+  "message": "This path depends on a [user-provided value](1).\nThis path depends on a [user-provided value](2).\nThis path depends on a [user-provided value](3).\nThis path depends on a [user-provided value](4).\nThis path depends on a [user-provided value](5).",
+  "steps": [
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    50,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    93,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    106,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    108,
+    "this <.method> : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    158,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    161,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    161,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    51,
+    "getPathInfo(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "pathInfo : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    93,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    106,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    108,
+    "this <.method> : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    158,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    161,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    161,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    54,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    93,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    106,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    108,
+    "this <.method> : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    158,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    161,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    161,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    55,
+    "getPathInfo(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "pathInfo : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    93,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    106,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    108,
+    "this <.method> : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    158,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    161,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    161,
+    "this.path"
+   ]
+  ],
+  "first_flow": [
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    50,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    93,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    106,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    108,
+    "this <.method> : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    158,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    161,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    161,
+    "this.path"
+   ]
+  ],
+  "slug": "perwendel__spark_CVE-2018-9159_2.7.1",
+  "fix_method": "getURL"
+ },
+ {
+  "rule": "java/path-injection",
+  "file": "src/main/java/spark/resource/ClassPathResource.java",
+  "line": 163,
+  "message": "This path depends on a [user-provided value](1).\nThis path depends on a [user-provided value](2).\nThis path depends on a [user-provided value](3).\nThis path depends on a [user-provided value](4).\nThis path depends on a [user-provided value](5).",
+  "steps": [
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    50,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    93,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    106,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    108,
+    "this <.method> : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    158,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    163,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    163,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    51,
+    "getPathInfo(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "pathInfo : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    93,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    106,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    108,
+    "this <.method> : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    158,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    163,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    163,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    54,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    93,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    106,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    108,
+    "this <.method> : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    158,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    163,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    163,
+    "this.path"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    55,
+    "getPathInfo(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "pathInfo : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    93,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    106,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    108,
+    "this <.method> : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    158,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    163,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    163,
+    "this.path"
+   ]
+  ],
+  "first_flow": [
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    50,
+    "getServletPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "servletPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    83,
+    "segment1 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    58,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "pathInContext : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    32,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/UriPath.java",
+    34,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    67,
+    "canonical(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    80,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    85,
+    "segment2 : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    69,
+    "addPaths(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "addedPath : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    218,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "path : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    131,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    133,
+    "inString : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    222,
+    "replace(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    231,
+    "substring(...) : String"
+   ],
+   [
+    "src/main/java/spark/utils/StringUtils.java",
+    266,
+    "... + ... : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    77,
+    "cleanPath(...) : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "pathToUse : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    81,
+    "this [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    75,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    62,
+    "this <constr(this)> [post update] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    61,
+    "parameter this [Return] : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    71,
+    "new ClassPathResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResourceHandler.java",
+    84,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractResourceHandler.java",
+    59,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    91,
+    "getResource(...) : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/staticfiles/StaticFilesConfiguration.java",
+    93,
+    "resource : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    106,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/AbstractFileResolvingResource.java",
+    108,
+    "this <.method> : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    158,
+    "parameter this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    163,
+    "this : ClassPathResource [path] : String"
+   ],
+   [
+    "src/main/java/spark/resource/ClassPathResource.java",
+    163,
+    "this.path"
+   ]
+  ],
+  "slug": "perwendel__spark_CVE-2018-9159_2.7.1",
+  "fix_method": "getURL"
+ },
+ {
+  "rule": "java/zipslip",
+  "file": "testng-core/src/main/java/org/testng/JarFileUtils.java",
+  "line": 75,
+  "message": "Unsanitized archive entry, which may contain '..', is used in a [file system operation](1).\nUnsanitized archive entry, which may contain '..', is used in a [file system operation](2).",
+  "steps": [
+   [
+    "testng-core/src/main/java/org/testng/JarFileUtils.java",
+    75,
+    "getName(...) : String"
+   ],
+   [
+    "testng-core/src/main/java/org/testng/JarFileUtils.java",
+    79,
+    "copyFile : File"
+   ],
+   [
+    "testng-core/src/main/java/org/testng/reporters/Files.java",
+    45,
+    "to : File"
+   ],
+   [
+    "testng-core/src/main/java/org/testng/reporters/Files.java",
+    47,
+    "to : File"
+   ],
+   [
+    "testng-core/src/main/java/org/testng/reporters/Files.java",
+    47,
+    "getParentFile(...)"
+   ],
+   [
+    "testng-core/src/main/java/org/testng/JarFileUtils.java",
+    75,
+    "getName(...) : String"
+   ],
+   [
+    "testng-core/src/main/java/org/testng/JarFileUtils.java",
+    79,
+    "copyFile : File"
+   ],
+   [
+    "testng-core/src/main/java/org/testng/reporters/Files.java",
+    45,
+    "to : File"
+   ],
+   [
+    "testng-core/src/main/java/org/testng/reporters/Files.java",
+    50,
+    "to"
+   ]
+  ],
+  "first_flow": [
+   [
+    "testng-core/src/main/java/org/testng/JarFileUtils.java",
+    75,
+    "getName(...) : String"
+   ],
+   [
+    "testng-core/src/main/java/org/testng/JarFileUtils.java",
+    79,
+    "copyFile : File"
+   ],
+   [
+    "testng-core/src/main/java/org/testng/reporters/Files.java",
+    45,
+    "to : File"
+   ],
+   [
+    "testng-core/src/main/java/org/testng/reporters/Files.java",
+    47,
+    "to : File"
+   ],
+   [
+    "testng-core/src/main/java/org/testng/reporters/Files.java",
+    47,
+    "getParentFile(...)"
+   ]
+  ],
+  "slug": "testng-team__testng_CVE-2022-4065_7.5",
+  "fix_method": "testngXmlExistsInJar"
+ }
+]

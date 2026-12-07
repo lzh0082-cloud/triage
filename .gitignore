@@ -1,6 +1,14 @@
 .venv/
 .venv_windows/
 tools/
-data/
+data/*
+# Published analysis outputs (third-party sources and CodeQL databases are re-created by the scripts)
+!data/codeql_owasp.sarif
+!data/cwebench/
+data/cwebench/*/*
+!data/cwebench/*/results.sarif
+!data/cwebench/tps.json
+!data/cwebench_meta/
+data/cwebench_meta/repo/
 results/*.sqlite
 __pycache__/
