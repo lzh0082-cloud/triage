@@ -79,7 +79,9 @@ class OpenAICompatibleClient:
         message = data["choices"][0]["message"]
         result = {"text": message.get("content") or "",
                   "prompt_tokens": usage.get("prompt_tokens", 0),
-                  "completion_tokens": usage.get("completion_tokens", 0)}
+                  # Gemini reports thinking tokens only in total_tokens; they are billed as output.
+                  "completion_tokens": max(usage.get("completion_tokens", 0),
+                                           usage.get("total_tokens", 0) - usage.get("prompt_tokens", 0))}
         if message.get("reasoning_content"):
             result["reasoning"] = message["reasoning_content"]
         if self.cache:
@@ -117,7 +119,8 @@ class OpenAICompatibleClient:
         if raw.get("reasoning_content"):
             message["reasoning_content"] = raw["reasoning_content"]
         result = {"message": message, "prompt_tokens": usage.get("prompt_tokens", 0),
-                  "completion_tokens": usage.get("completion_tokens", 0)}
+                  "completion_tokens": max(usage.get("completion_tokens", 0),
+                                           usage.get("total_tokens", 0) - usage.get("prompt_tokens", 0))}
         if self.cache:
             self.cache.put(key, result)
         return message, result["prompt_tokens"], result["completion_tokens"], False

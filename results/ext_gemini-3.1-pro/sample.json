@@ -1,0 +1,5851 @@
+{
+ "args": {
+  "tp": 280,
+  "fp": 120,
+  "seed": 2026,
+  "exclude": "results/pilot/ids.txt",
+  "models": "gemini-3.1-pro",
+  "tp_conditions": "R7",
+  "fp_conditions": "NONE",
+  "presentation": "plain",
+  "workers": 4,
+  "budget": 5.0,
+  "cache": "results/llm_cache.sqlite",
+  "out": "results/ext_gemini-3.1-pro"
+ },
+ "cases": [
+  {
+   "case": "BenchmarkTest00306",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "c045f3f23884f520",
+    "S1": "afe7f265efb64acf",
+    "S4": "94ba7f805992448c",
+    "S5": "8880fc08f8388547",
+    "S6": "38588cc88e19b12f",
+    "S7": "04cfb142cf520b6b",
+    "S8": "f6eff3176d1db2b7",
+    "S9": "31a74c782dfc1b53",
+    "S10": "1c50dfd4a0705f6f",
+    "R7": "04cfb142cf520b6b"
+   }
+  },
+  {
+   "case": "BenchmarkTest00981",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "c2a4c0cbbc26c78a",
+    "S1": "1a27f6f618b9c9dd",
+    "S4": "175f05de6f947ead",
+    "S5": "23fe65ae1b6b54a6",
+    "S6": "b362469e351c47bd",
+    "S7": "eb7367da0477cde7",
+    "S8": "4a05d895598220db",
+    "S9": "b1347f1072a050ac",
+    "S10": "6b92a21f5aab213c",
+    "R7": "eb7367da0477cde7"
+   }
+  },
+  {
+   "case": "BenchmarkTest01601",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "4aa8fd6f4e8a3f91",
+    "S1": "3c2c501c9f0c1e51",
+    "S4": "b816d802ec9669e8",
+    "S5": "0eb4699bb7bf0b6a",
+    "S6": "b2317bf808ec3aa7",
+    "S7": "3f4152ea1eeb929a",
+    "S8": "54d15e8d7217cb63",
+    "S9": "25183a18bd4506c3",
+    "S10": "e57884545b964a87",
+    "R7": "3f4152ea1eeb929a"
+   }
+  },
+  {
+   "case": "BenchmarkTest01609",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "140e1181c50205f4",
+    "S1": "eb17ad3f2e5aebbe",
+    "S4": "87920481b5f609b2",
+    "S5": "17e722f536dff951",
+    "S6": "dc6faabccdda285c",
+    "S7": "e02041e27ffde667",
+    "S8": "3f2290a8839b6fc9",
+    "S9": "d73c8680d31ef92c",
+    "S10": "d3d769b4d69b87eb",
+    "R7": "e02041e27ffde667"
+   }
+  },
+  {
+   "case": "BenchmarkTest01944",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "07a06018bee2fd35",
+    "S1": "00dade86b23fe293",
+    "S4": "a7b2c65d23b90697",
+    "S5": "8c34b2195ad847c5",
+    "S6": "0a7fc3edf0a239a6",
+    "S7": "30151c3c33889d9f",
+    "S8": "acbd16e318de268d",
+    "S9": "8520eb16f9da0814",
+    "S10": "8b94120692fee587",
+    "R7": "30151c3c33889d9f"
+   }
+  },
+  {
+   "case": "BenchmarkTest02512",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "39acf7c21643d79b",
+    "S1": "9b89030c9db5676e",
+    "S4": "90b1acfde7ea4c53",
+    "S5": "b2709bdfc406541d",
+    "S6": "12810015358e0613",
+    "S7": "2502846a165260e1",
+    "S8": "b80833b0302ba6e0",
+    "S9": "d8634b16534d3e24",
+    "S10": "dcf5106ba13681a5",
+    "R7": "2502846a165260e1"
+   }
+  },
+  {
+   "case": "BenchmarkTest00295",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "1b0c87a55596b055",
+    "S1": "36237721ccfc075e",
+    "S4": "7f8c21a7868f90c5",
+    "S5": "52ac83147cddc053",
+    "S6": "25cead90979d8e99",
+    "S7": "db7bbe3e82a14915",
+    "S8": "049257a52ba40021",
+    "S9": "089e18573415112e",
+    "S10": "4d4a21afe398a421",
+    "R7": "db7bbe3e82a14915"
+   }
+  },
+  {
+   "case": "BenchmarkTest00573",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "313de1452f175171",
+    "S1": "513c33167f87c9cc",
+    "S4": "f5e1f2d0b775c7f5",
+    "S5": "d912c1ea940d39af",
+    "S6": "5a70c5544fc57427",
+    "S7": "72f338cee3e672f9",
+    "S8": "98287be69ff05d8b",
+    "S9": "c209557b615a61ba",
+    "S10": "e0e49c20dd12766c",
+    "R7": "72f338cee3e672f9"
+   }
+  },
+  {
+   "case": "BenchmarkTest01928",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "7f0ec1c5acc22dbf",
+    "S1": "46fa218cee6d5bb1",
+    "S4": "dda4f873973bb258",
+    "S5": "753103321687d30d",
+    "S6": "c5a81c9ed8287373",
+    "S7": "19f58e61b08a36e9",
+    "S8": "0f7ca458d3bc021a",
+    "S9": "27d6402b4f1a9174",
+    "S10": "458e8a6b7dd2ebbb",
+    "R7": "19f58e61b08a36e9"
+   }
+  },
+  {
+   "case": "BenchmarkTest01938",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "352bf279c0164fae",
+    "S1": "36ae56c2883c82ed",
+    "S4": "6b664b8ab2763eba",
+    "S5": "e593f9ba9bccfac2",
+    "S6": "b17f6c73df30adfe",
+    "S7": "8c0b079c0b032afe",
+    "S8": "137b99995fd7a934",
+    "S9": "27cc84bb1d924128",
+    "S10": "6c546dd8c38e75bc",
+    "R7": "8c0b079c0b032afe"
+   }
+  },
+  {
+   "case": "BenchmarkTest01691",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "b7bfc372f8c0f89d",
+    "S1": "679178ad5cfe49f6",
+    "S4": "93a2adfdf48e7cfb",
+    "S5": "35eddced0d33f3f7",
+    "S6": "47bb5c3323b5dce4",
+    "S7": "4bc46cd02ee76cd4",
+    "S8": "b2b41a3f91a694a9",
+    "S9": "ee8901d81743fc75",
+    "S10": "6e0818c7cdd01732",
+    "R7": "4bc46cd02ee76cd4"
+   }
+  },
+  {
+   "case": "BenchmarkTest01360",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "7156e8c65a78ede5",
+    "S1": "559e7ad56a58d5a1",
+    "S4": "05ec4ce5e8cd908f",
+    "S5": "768aff31c80f98dc",
+    "S6": "8cc304e9f47e679b",
+    "S7": "11c04f597a1674d8",
+    "S8": "03af1ab63a80a15f",
+    "S9": "38fc4f20cb0b31d0",
+    "S10": "e325cd144515a517",
+    "R7": "11c04f597a1674d8"
+   }
+  },
+  {
+   "case": "BenchmarkTest02344",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "86ddda32583ffba9",
+    "S1": "d3cdf665693bbbdf",
+    "S4": "41374be952fde1a4",
+    "S5": "d91adfd7da715daa",
+    "S6": "90f242b34533d71a",
+    "S7": "920d93bbf0daa246",
+    "S8": "f7b9316b0db7a78e",
+    "S9": "8472647276f7ad09",
+    "S10": "7ecdbd3773a3af64",
+    "R7": "920d93bbf0daa246"
+   }
+  },
+  {
+   "case": "BenchmarkTest01851",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "be3a8fbca78e1550",
+    "S1": "73c23bf93511ca05",
+    "S4": "c37ba234756ff4ce",
+    "S5": "1c62c7898e463daa",
+    "S6": "6324f6ecea67f67d",
+    "S7": "20cac27900286096",
+    "S8": "d769e4f32ea59530",
+    "S9": "0dede1a322b06bfe",
+    "S10": "852444cd98325608",
+    "R7": "20cac27900286096"
+   }
+  },
+  {
+   "case": "BenchmarkTest01690",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "bd8ca26324c8a1eb",
+    "S1": "503908b954e19551",
+    "S4": "96beaea54c648048",
+    "S5": "cfc4e863bb6c185b",
+    "S6": "4588c18062d260cd",
+    "S7": "61c3be3dd4a34139",
+    "S8": "d2b89e66cdfdae74",
+    "S9": "cea620f51ebad936",
+    "S10": "0394bb4e77519d90",
+    "R7": "61c3be3dd4a34139"
+   }
+  },
+  {
+   "case": "BenchmarkTest02244",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "9a31b245ed579ea3",
+    "S1": "3e2d2b82c71bc3ce",
+    "S4": "7bf0b37e65a135b9",
+    "S5": "847cd47193c609b2",
+    "S6": "bb717e2ce6c0779a",
+    "S7": "c4d2b8404a118b3b",
+    "S8": "4e9a0e7e33fe2fcd",
+    "S9": "86363e80a08a6b3c",
+    "S10": "f6af89e4282061a6",
+    "R7": "c4d2b8404a118b3b"
+   }
+  },
+  {
+   "case": "BenchmarkTest02343",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "3a98ee1f9780152b",
+    "S1": "44fd59be65d477df",
+    "S4": "32c4981917a99ebb",
+    "S5": "543045962b0273df",
+    "S6": "515108cc16a8478f",
+    "S7": "e56d9c79f1cb7d50",
+    "S8": "2a53ecd43d8fe8c0",
+    "S9": "7f956161d4b058f3",
+    "S10": "76b7a0fd4f9334c3",
+    "R7": "e56d9c79f1cb7d50"
+   }
+  },
+  {
+   "case": "BenchmarkTest02342",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "1652cc7194c7b9f3",
+    "S1": "ac235228d8241f74",
+    "S4": "09bcae138118b19b",
+    "S5": "b8986b28f92f192d",
+    "S6": "a511627467d3fe51",
+    "S7": "8738e7ec2fe6ad8d",
+    "S8": "fc2461c29e731b00",
+    "S9": "00107ffbd1694407",
+    "S10": "d77ae9d1b0130323",
+    "R7": "8738e7ec2fe6ad8d"
+   }
+  },
+  {
+   "case": "BenchmarkTest01531",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "f723eb29dc00215f",
+    "S1": "84e65e7626c8a6cb",
+    "S4": "c86a1f27f2e93d83",
+    "S5": "c37a77e5e07a7c49",
+    "S6": "7adc0b81fe658192",
+    "S7": "3e554358b32d7c9c",
+    "S8": "4ba954f22bdd7873",
+    "S9": "2d07b1c817bd4aed",
+    "S10": "031eeb931aab1602",
+    "R7": "3e554358b32d7c9c"
+   }
+  },
+  {
+   "case": "BenchmarkTest02333",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "23195c7d07e921eb",
+    "S1": "6f0f51e60c6dd39f",
+    "S4": "539003f988917914",
+    "S5": "32dd1a37d0a8eedd",
+    "S6": "9762dc09bc9db2f3",
+    "S7": "6f7d19f4d6bd344f",
+    "S8": "344fc7fc95d1a2f4",
+    "S9": "d66177aaa1ff37d4",
+    "S10": "b8dbc8007063a474",
+    "R7": "6f7d19f4d6bd344f"
+   }
+  },
+  {
+   "case": "BenchmarkTest01864",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "2c4723bea6f0dab1",
+    "S1": "c9e7e209310a43c7",
+    "S4": "65700dfd5fcfbc79",
+    "S5": "af8762d7a26156e4",
+    "S6": "c128b892cd02b290",
+    "S7": "58083ae0439a7fbc",
+    "S8": "a3ec0932b116198b",
+    "S9": "18165da26d8ed53f",
+    "S10": "a284292f8b44f06c",
+    "R7": "58083ae0439a7fbc"
+   }
+  },
+  {
+   "case": "BenchmarkTest01363",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "f07bcbe27dcc0746",
+    "S1": "534fa2dc452c9ed7",
+    "S4": "1aa4e0b0f0944431",
+    "S5": "d326e9fde5e485f4",
+    "S6": "e2d8dbb742023d5d",
+    "S7": "1da0f181af3e0cbf",
+    "S8": "70018aa3b41fa8ae",
+    "S9": "9d2695226c11a41e",
+    "S10": "ea254c053dd9735f",
+    "R7": "1da0f181af3e0cbf"
+   }
+  },
+  {
+   "case": "BenchmarkTest00576",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "171ee145d3e8d8a8",
+    "S1": "dc5590958d30023e",
+    "S4": "50a866d812bb088a",
+    "S5": "a411e7691caebf28",
+    "S6": "ed409b20fa16881c",
+    "S7": "4674524ea3ae11aa",
+    "S8": "c8303d5b2c05adc8",
+    "S9": "8009b9f0aefa1c66",
+    "S10": "c0009cac83b1cdce",
+    "R7": "4674524ea3ae11aa"
+   }
+  },
+  {
+   "case": "BenchmarkTest00006",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "d5f934f4ab93c6d7",
+    "S1": "e48b406feb76e403",
+    "S4": "0d767aa2a2233733",
+    "S5": "bdbf00320b288857",
+    "S6": "f8426b80ef36553b",
+    "S7": "713ec7dd2ba28e2c",
+    "S8": "258d966e2f34b20f",
+    "S9": "78836a5143ce88fb",
+    "S10": "5a2ad61cb05423c1",
+    "R7": "713ec7dd2ba28e2c"
+   }
+  },
+  {
+   "case": "BenchmarkTest01936",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "11c952bb9de41328",
+    "S1": "490e8425f22d2c47",
+    "S4": "af8ce626033b312e",
+    "S5": "c562755efcad15f3",
+    "S6": "d327bfaf7c99ced9",
+    "S7": "6d9ed19eb368247c",
+    "S8": "288bd4a43f07da54",
+    "S9": "361f72165153cfdd",
+    "S10": "25ac293ff8a15e34",
+    "R7": "6d9ed19eb368247c"
+   }
+  },
+  {
+   "case": "BenchmarkTest00176",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "2553d39187a3f3db",
+    "S1": "6698ecf824a4284a",
+    "S4": "0a2da562a16d7d9c",
+    "S5": "58f7c073158adadc",
+    "S6": "570a29c276e752aa",
+    "S7": "349269ee151a9867",
+    "S8": "c3d8046659412417",
+    "S9": "175ab818420b45a7",
+    "S10": "081f7102f42ba777",
+    "R7": "349269ee151a9867"
+   }
+  },
+  {
+   "case": "BenchmarkTest00303",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "185e61239a99fb3b",
+    "S1": "05b9e55cc88f959b",
+    "S4": "a4bdf5ed74044cd7",
+    "S5": "7449fb0c4d61788b",
+    "S6": "21042799b3ec8004",
+    "S7": "93aecfce413ee6b6",
+    "S8": "4229356405aba128",
+    "S9": "8afcdb8c9d6d2b17",
+    "S10": "4517a34dfbd27581",
+    "R7": "93aecfce413ee6b6"
+   }
+  },
+  {
+   "case": "BenchmarkTest00824",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "c99d61153535c18b",
+    "S1": "3932314e43261e3e",
+    "S4": "fda7f63cabdd3dd6",
+    "S5": "5b3a547a0546def1",
+    "S6": "57d5a59ca6ed853f",
+    "S7": "0533ed67f4b2d889",
+    "S8": "368ecb32c72d7e9b",
+    "S9": "ed15f590ea347620",
+    "S10": "98774b28fd8d0c08",
+    "R7": "0533ed67f4b2d889"
+   }
+  },
+  {
+   "case": "BenchmarkTest00294",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "b00594273058342a",
+    "S1": "9ff82bd711dfb6f1",
+    "S4": "5af899680a9155f5",
+    "S5": "55a439edbfe0f29d",
+    "S6": "a807157f0b6ab56a",
+    "S7": "a0343d8f7ca84db4",
+    "S8": "4435a5479f4ff4b6",
+    "S9": "93ac8a7c5ef7ff5c",
+    "S10": "4882bc2b0e69d22c",
+    "R7": "a0343d8f7ca84db4"
+   }
+  },
+  {
+   "case": "BenchmarkTest01430",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "4807211df8215e41",
+    "S1": "1a8d636dbe09d356",
+    "S4": "7a5131a0f7d46cfa",
+    "S5": "07e920a26dfe4465",
+    "S6": "9ff2af8c68e9199c",
+    "S7": "c793f9297fdcbaa6",
+    "S8": "27a6d1391ff259a5",
+    "S9": "388f92435509e0c2",
+    "S10": "0bcf906b22e65f30",
+    "R7": "c793f9297fdcbaa6"
+   }
+  },
+  {
+   "case": "BenchmarkTest00007",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "1aa3494f43393bf2",
+    "S1": "c775456c39f26596",
+    "S4": "1f73b8517acaf110",
+    "S5": "b7ffca2016201cc7",
+    "S6": "9536aa1421fafe77",
+    "S7": "40c462f6cb3f84f2",
+    "S8": "1108340277d9e456",
+    "S9": "39ccc6f6dd89da25",
+    "S10": "0c68e8a6cd71493c",
+    "R7": "40c462f6cb3f84f2"
+   }
+  },
+  {
+   "case": "BenchmarkTest02412",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "f8123af196cd4933",
+    "S1": "c62aa47bdfed73d1",
+    "S4": "5c3c06b297a2a5cd",
+    "S5": "6faefc0fc573e49e",
+    "S6": "26f31993208d82a0",
+    "S7": "4255ecb3e8ff3110",
+    "S8": "7afbd1985c84cc15",
+    "S9": "2c3dfcd0f4813c55",
+    "S10": "86d89c31a6582a61",
+    "R7": "4255ecb3e8ff3110"
+   }
+  },
+  {
+   "case": "BenchmarkTest02612",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "2ca95ad97735b8a1",
+    "S1": "caf91cfe49cd7874",
+    "S4": "3305f7bc44965a60",
+    "S5": "ad6bea450f4b1718",
+    "S6": "1e8597183f82b176",
+    "S7": "57a42c9a2973a639",
+    "S8": "08755ecc34b309ad",
+    "S9": "9a8a2b32535e3650",
+    "S10": "76c37e67f5ee1e48",
+    "R7": "57a42c9a2973a639"
+   }
+  },
+  {
+   "case": "BenchmarkTest00567",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "34b7caa7c43cc99b",
+    "S1": "b5b416e209072312",
+    "S4": "23fd9c106c04d731",
+    "S5": "e36bd1d3c81a0e2f",
+    "S6": "78c36afd5e686e7a",
+    "S7": "774e4e7341b2abdf",
+    "S8": "fd9ac644e804b0b3",
+    "S9": "10d4f41b78f8a2da",
+    "S10": "69d603a217be5aec",
+    "R7": "774e4e7341b2abdf"
+   }
+  },
+  {
+   "case": "BenchmarkTest01286",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "b543af47135ca1d8",
+    "S1": "5ebd812188aa6cd8",
+    "S4": "a333a01c2decfdcd",
+    "S5": "04a05dd96c6e811c",
+    "S6": "54255c5bc6a7cec2",
+    "S7": "92bc72561961bbf7",
+    "S8": "70b8e0f4ab5357c7",
+    "S9": "757fe573a3f0bb90",
+    "S10": "e2fc7dbf4a54ae99",
+    "R7": "92bc72561961bbf7"
+   }
+  },
+  {
+   "case": "BenchmarkTest00740",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "fbc2a9347ca3e744",
+    "S1": "c7fec77aa5c201c9",
+    "S4": "dee90a664023407f",
+    "S5": "2cb7127296a47163",
+    "S6": "db0b9bc8bb663b07",
+    "S7": "c0e9aab868e1e986",
+    "S8": "a5c8829390811727",
+    "S9": "b9b746f14bc3dffd",
+    "S10": "ad7cddb53c2be04a",
+    "R7": "c0e9aab868e1e986"
+   }
+  },
+  {
+   "case": "BenchmarkTest01190",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "3230b852f00acd16",
+    "S1": "4c0ea060b39e76c3",
+    "S4": "498ef625a150021a",
+    "S5": "1b9ecf33309be6df",
+    "S6": "685fdb5c818b73ce",
+    "S7": "cb1528e82227f5b9",
+    "S8": "efc9b2b3638f6406",
+    "S9": "a005bb7fba7e5f39",
+    "S10": "88037666b38d8843",
+    "R7": "cb1528e82227f5b9"
+   }
+  },
+  {
+   "case": "BenchmarkTest01191",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "0dd0ef58da85bf08",
+    "S1": "cf3d0c7518c9d20e",
+    "S4": "8f48c62ec14c468f",
+    "S5": "a15623ce0d5dbfe7",
+    "S6": "54991d1db968c5a9",
+    "S7": "53b46d4d14f51808",
+    "S8": "b73303556ac9c256",
+    "S9": "d745763282687160",
+    "S10": "042909aa4f6badb6",
+    "R7": "53b46d4d14f51808"
+   }
+  },
+  {
+   "case": "BenchmarkTest01270",
+   "category": "cmdi",
+   "real": true,
+   "digests": {
+    "T0": "4f2ea1e04ce1cf0e",
+    "S1": "85b92553e32478ed",
+    "S4": "b9d2cd44353ff79d",
+    "S5": "10ece877f2ca6d11",
+    "S6": "7759138ad4120682",
+    "S7": "f1f05cdb9b507559",
+    "S8": "be01ace4661cf562",
+    "S9": "15cc3e8fed712d7e",
+    "S10": "73b287cc940c8ba2",
+    "R7": "f1f05cdb9b507559"
+   }
+  },
+  {
+   "case": "BenchmarkTest02306",
+   "category": "ldapi",
+   "real": true,
+   "digests": {
+    "T0": "43baa1e9e8f14e06",
+    "S1": "76230cabadb09205",
+    "S4": "4ce287cb46c2dd0d",
+    "S5": "c4186e24babdff1b",
+    "S6": "46ed877e29fc8dcf",
+    "S7": "534a0b96af208c6e",
+    "S8": "0aa3175fc360d352",
+    "S9": "f6e63be2bd3bd9f6",
+    "S10": "33a39646df4417d1",
+    "R7": "534a0b96af208c6e"
+   }
+  },
+  {
+   "case": "BenchmarkTest01832",
+   "category": "ldapi",
+   "real": true,
+   "digests": {
+    "T0": "3acb93297e39ffb1",
+    "S1": "073299aaac111df1",
+    "S4": "ecec08da4809ca7e",
+    "S5": "e97602e49e44c652",
+    "S6": "ac5c38d32144cf59",
+    "S7": "d5aae1b236d21971",
+    "S8": "76d5c7853482639e",
+    "S9": "def5241522ea9dab",
+    "S10": "b442f8ef9a3f103c",
+    "R7": "d5aae1b236d21971"
+   }
+  },
+  {
+   "case": "BenchmarkTest02196",
+   "category": "ldapi",
+   "real": true,
+   "digests": {
+    "T0": "3aa1f7d7a37cc4c3",
+    "S1": "08bdb327427047f1",
+    "S4": "51be5b3ca787d1a8",
+    "S5": "e55e39e599083370",
+    "S6": "27c444d8ce5b3fe0",
+    "S7": "a24f60ce964d3176",
+    "S8": "d2a8a211ae81e5af",
+    "S9": "76fe2115b8485452",
+    "S10": "c1d4f96b8ef0bf44",
+    "R7": "a24f60ce964d3176"
+   }
+  },
+  {
+   "case": "BenchmarkTest00044",
+   "category": "ldapi",
+   "real": true,
+   "digests": {
+    "T0": "ec0f43164a550035",
+    "S1": "5bf6106b8dadaaef",
+    "S4": "d396e0f7f17afee8",
+    "S5": "36cc4f20e74d6fe3",
+    "S6": "58ad968eb9e0a3b2",
+    "S7": "86ebcd0af4d936ff",
+    "S8": "77262fc7a09bc3af",
+    "S9": "8df60879b4b2b56a",
+    "S10": "8d47c89f25261b3c",
+    "R7": "86ebcd0af4d936ff"
+   }
+  },
+  {
+   "case": "BenchmarkTest01242",
+   "category": "ldapi",
+   "real": true,
+   "digests": {
+    "T0": "e4a43b527d8e64c4",
+    "S1": "a50f660a2e7a5b1d",
+    "S4": "42d481dc3aa50dcc",
+    "S5": "ca1fce510b3cd35a",
+    "S6": "d0f62037129dd025",
+    "S7": "92faead21dc2c220",
+    "S8": "c7ea5a16691a31ce",
+    "S9": "d24cb09da43edf52",
+    "S10": "9fc92c753ec2fbc5",
+    "R7": "92faead21dc2c220"
+   }
+  },
+  {
+   "case": "BenchmarkTest02208",
+   "category": "ldapi",
+   "real": true,
+   "digests": {
+    "T0": "98adeb9bafea5dd6",
+    "S1": "ac0d58e57e467a63",
+    "S4": "60bbb470e48a02fd",
+    "S5": "e1a652f7b6728bb4",
+    "S6": "ee8f97f2edb140d2",
+    "S7": "38eb018414498e74",
+    "S8": "edf1d77b5729e199",
+    "S9": "6ef15331da7cc10c",
+    "S10": "b56187a0f7570bb8",
+    "R7": "38eb018414498e74"
+   }
+  },
+  {
+   "case": "BenchmarkTest01902",
+   "category": "ldapi",
+   "real": true,
+   "digests": {
+    "T0": "25baadbcf1294c36",
+    "S1": "6bcc63d29baebc63",
+    "S4": "38c2eaf25b6f5fab",
+    "S5": "72136771465038b3",
+    "S6": "7ed2060cd65801f8",
+    "S7": "fcbd9a2bea700e72",
+    "S8": "9d443b9904e0891c",
+    "S9": "c19818aecdb04450",
+    "S10": "51a4f5bc337b099c",
+    "R7": "fcbd9a2bea700e72"
+   }
+  },
+  {
+   "case": "BenchmarkTest02036",
+   "category": "ldapi",
+   "real": true,
+   "digests": {
+    "T0": "b48a2a62ee73710e",
+    "S1": "9d3ef30d5573bc4d",
+    "S4": "7640d5b9b276e5ab",
+    "S5": "2a7ee6f76f695a99",
+    "S6": "c224cfb77b3f94b4",
+    "S7": "b24bb54f16b07d21",
+    "S8": "90613060d5b170f9",
+    "S9": "6a18aa11198085e7",
+    "S10": "1aaae00bba42d558",
+    "R7": "b24bb54f16b07d21"
+   }
+  },
+  {
+   "case": "BenchmarkTest00697",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "dedd3d05171a58aa",
+    "S1": "1f2c16ae6da753ff",
+    "S4": "5eabff609dbb43a8",
+    "S5": "f83922afb371b2e3",
+    "S6": "4be0af83af462e3a",
+    "S7": "8e783ad098d30815",
+    "S8": "51c98b4ff1bd812f",
+    "S9": "7a8c70771f67d594",
+    "S10": "81425e9413c40305",
+    "R7": "8e783ad098d30815"
+   }
+  },
+  {
+   "case": "BenchmarkTest00696",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "749bd5b724c1b063",
+    "S1": "2bfffc99339cbd1d",
+    "S4": "8578f47b940e2138",
+    "S5": "47eba792ab86cb47",
+    "S6": "b1326c6501fcbcb8",
+    "S7": "1c204295790d815d",
+    "S8": "04aa89f66bb251f3",
+    "S9": "33ad37d0209cbec6",
+    "S10": "8ba71a3e8f37d415",
+    "R7": "1c204295790d815d"
+   }
+  },
+  {
+   "case": "BenchmarkTest01156",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "90647892d40235d8",
+    "S1": "362e487e9ebcadfa",
+    "S4": "01140ce624e9f21f",
+    "S5": "bdda8ba07a63923f",
+    "S6": "73a6f49f72d59981",
+    "S7": "59e10d78c99d4a18",
+    "S8": "6a583eddb5537055",
+    "S9": "a5ecf63f14ad45ac",
+    "S10": "a681105f0b173475",
+    "R7": "59e10d78c99d4a18"
+   }
+  },
+  {
+   "case": "BenchmarkTest00360",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "eb922e9587d88bc5",
+    "S1": "fe6a3f82010b6ef5",
+    "S4": "7eaba42ef3e9aeb4",
+    "S5": "5c1410ba5b92cef4",
+    "S6": "64522b3990f95b32",
+    "S7": "ed8c0dedc159cbd9",
+    "S8": "fc8c13fc5124e4c5",
+    "S9": "9126179a450ab177",
+    "S10": "4ef88a92a4f6dacd",
+    "R7": "ed8c0dedc159cbd9"
+   }
+  },
+  {
+   "case": "BenchmarkTest02383",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "0d68fcf2fba55e97",
+    "S1": "64ae2a68aa0af97d",
+    "S4": "6ee272d666c5ff93",
+    "S5": "8f58fdb8bc511824",
+    "S6": "e613f7a03ddfac21",
+    "S7": "5ead760e910e9504",
+    "S8": "0c3d68e2d225c059",
+    "S9": "e041fda4726f115f",
+    "S10": "3f88c39d643b07b7",
+    "R7": "5ead760e910e9504"
+   }
+  },
+  {
+   "case": "BenchmarkTest01645",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "bce29f292f684b85",
+    "S1": "c34e85fd0de76d08",
+    "S4": "3bd5a13315e8aab4",
+    "S5": "62b7067b01587d0f",
+    "S6": "efc6602047a6a3d8",
+    "S7": "7b173f1d2cdc38c7",
+    "S8": "ea8fffdf426a7f68",
+    "S9": "c8e4255593390a31",
+    "S10": "671dd08ea73444e4",
+    "R7": "7b173f1d2cdc38c7"
+   }
+  },
+  {
+   "case": "BenchmarkTest01906",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "5361186aca3574cd",
+    "S1": "153d19d4c5022f22",
+    "S4": "aeca196fc02891be",
+    "S5": "9b81b79d1cbb4bff",
+    "S6": "b9d9fd5f64d4f713",
+    "S7": "2ca8f55ed4262848",
+    "S8": "7206494900663c04",
+    "S9": "d81667eeb7dd08bf",
+    "S10": "b55ca0ade5663f71",
+    "R7": "2ca8f55ed4262848"
+   }
+  },
+  {
+   "case": "BenchmarkTest01907",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "01d8ce930f1a38a9",
+    "S1": "2458b0532dacffae",
+    "S4": "60238467e0a5775b",
+    "S5": "7df3373182d03001",
+    "S6": "b2164d80d8750dfd",
+    "S7": "a89c804dfae5ec4d",
+    "S8": "054ec34bc78d2061",
+    "S9": "1d9ce131ed90fee1",
+    "S10": "302ab316655c244a",
+    "R7": "a89c804dfae5ec4d"
+   }
+  },
+  {
+   "case": "BenchmarkTest01495",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "2d1916624fca6f1f",
+    "S1": "62356d783596e388",
+    "S4": "694d3c4a8da53f0d",
+    "S5": "4919e1e05d97f2b0",
+    "S6": "3b780fa8177ff18e",
+    "S7": "da8ad816ff847778",
+    "S8": "a9294c0e2e417526",
+    "S9": "18c8795b67bae491",
+    "S10": "31a555b180ff3e62",
+    "R7": "da8ad816ff847778"
+   }
+  },
+  {
+   "case": "BenchmarkTest00700",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "22815c062bf72768",
+    "S1": "4b364f28e7bef5d4",
+    "S4": "a57c3f0dd99dab40",
+    "S5": "c34458fca427ad86",
+    "S6": "56eec3825dcc063b",
+    "S7": "32cc2a0e355a0943",
+    "S8": "774136209a2da55f",
+    "S9": "3b8ba606f26313f4",
+    "S10": "2d25fb05c5369fad",
+    "R7": "32cc2a0e355a0943"
+   }
+  },
+  {
+   "case": "BenchmarkTest00028",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "d8573012d4bbf736",
+    "S1": "705ac96c986cd1fc",
+    "S4": "6982744d5c7fbb94",
+    "S5": "29d8c5ecab7e2ae6",
+    "S6": "3575420e69507d67",
+    "S7": "945d46f44b898f38",
+    "S8": "ac0824b6f9c58eeb",
+    "S9": "4451d8819940c20e",
+    "S10": "de17cd3216cf05c8",
+    "R7": "945d46f44b898f38"
+   }
+  },
+  {
+   "case": "BenchmarkTest02302",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "577f64521bdb6049",
+    "S1": "0a9778a9f035a6d9",
+    "S4": "0067d14bff46f30a",
+    "S5": "bc05207bf1e61329",
+    "S6": "ddf0b2a7ffb993e8",
+    "S7": "e0bd4d6a58a73c2e",
+    "S8": "2f1261cbcca743c2",
+    "S9": "5916810fb8345e9b",
+    "S10": "de8ee8d5150fd177",
+    "R7": "e0bd4d6a58a73c2e"
+   }
+  },
+  {
+   "case": "BenchmarkTest02560",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "952e2c3a21b8ae13",
+    "S1": "34ee70c4d6afbe56",
+    "S4": "a075736fb8561523",
+    "S5": "03085693b17a60f3",
+    "S6": "93890e750006b385",
+    "S7": "a8e8e0c0d1ff2d2b",
+    "S8": "98c1427ebb6c37a2",
+    "S9": "1221521575c50c5a",
+    "S10": "ce38878859160067",
+    "R7": "a8e8e0c0d1ff2d2b"
+   }
+  },
+  {
+   "case": "BenchmarkTest00953",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "9cabd9ca9857f57b",
+    "S1": "3e1f18f08ff7dd6e",
+    "S4": "59cb5889634276e3",
+    "S5": "04d9f91e825f658d",
+    "S6": "77cd31e910e87a13",
+    "S7": "06bf4d42c1dfd4b2",
+    "S8": "b8cdc1fcf4ff4bf2",
+    "S9": "66002837a4ddedef",
+    "S10": "adab27778c2ec4bc",
+    "R7": "06bf4d42c1dfd4b2"
+   }
+  },
+  {
+   "case": "BenchmarkTest00952",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "f835fa4f285d924f",
+    "S1": "aa4d7f4012d417de",
+    "S4": "6743b5b2b6aae063",
+    "S5": "93633b761d250b89",
+    "S6": "fde7dac46ae750e7",
+    "S7": "27f843002b292529",
+    "S8": "55df32e6549ffd04",
+    "S9": "57ea0e7868e12a3e",
+    "S10": "5bfee2d187a10a15",
+    "R7": "27f843002b292529"
+   }
+  },
+  {
+   "case": "BenchmarkTest01157",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "af1d121e517c8e64",
+    "S1": "952ae5791cfdbce6",
+    "S4": "9ede514740f99ae2",
+    "S5": "d1042c6c06f11828",
+    "S6": "d25439c7f39728a6",
+    "S7": "6df83d733d9de49c",
+    "S8": "3a3da56327e364b9",
+    "S9": "6f942905ef32364c",
+    "S10": "853a80c65f0574c2",
+    "R7": "6df83d733d9de49c"
+   }
+  },
+  {
+   "case": "BenchmarkTest01112",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "21f027d1aa55e136",
+    "S1": "c3a59de199e3848f",
+    "S4": "477e9e7cd3060042",
+    "S5": "afb822d937ebb0eb",
+    "S6": "dd29bb1817a4b31e",
+    "S7": "aae55664c64817ce",
+    "S8": "4439765dd4b572b6",
+    "S9": "6315fc6dc7460620",
+    "S10": "2660134a8d0d91a1",
+    "R7": "aae55664c64817ce"
+   }
+  },
+  {
+   "case": "BenchmarkTest00216",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "05f4ed0bf758ae80",
+    "S1": "5d4270f416a98fc7",
+    "S4": "faa7cc871afa370e",
+    "S5": "9d1278621aa0be18",
+    "S6": "b32ab5aa6eceeb03",
+    "S7": "bd193e30ba0ea26d",
+    "S8": "1c134a4278c85595",
+    "S9": "ad78ba1f95cf1f47",
+    "S10": "858b60902a3d8609",
+    "R7": "bd193e30ba0ea26d"
+   }
+  },
+  {
+   "case": "BenchmarkTest01033",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "f09a9896989c5af6",
+    "S1": "12b98f2343aebb65",
+    "S4": "d636f7421299e466",
+    "S5": "d8e9b04368e2a507",
+    "S6": "cd83c2a9d6edcd8b",
+    "S7": "1bac9c3478efd0f9",
+    "S8": "f12719c35b858da9",
+    "S9": "36e9373af1c12b36",
+    "S10": "19bd552e23a50e2a",
+    "R7": "1bac9c3478efd0f9"
+   }
+  },
+  {
+   "case": "BenchmarkTest01496",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "f578af95d9e5c0b2",
+    "S1": "038e134b029ac2ae",
+    "S4": "675929e105ca9000",
+    "S5": "7139212699669197",
+    "S6": "339fc5b2e9bb9e72",
+    "S7": "d3fd0ac904b58fb7",
+    "S8": "4a11e289e337f99a",
+    "S9": "1f94fe54c99612a0",
+    "S10": "b1c30bacee9dfad5",
+    "R7": "d3fd0ac904b58fb7"
+   }
+  },
+  {
+   "case": "BenchmarkTest01405",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "4754775da4ca952a",
+    "S1": "9c2bc1875165c41b",
+    "S4": "b25e08c3d48b5e9c",
+    "S5": "2ef979366b51d966",
+    "S6": "bf4ffb3c8e893871",
+    "S7": "a1de393dc5aa4d16",
+    "S8": "c6994725ddf3c083",
+    "S9": "8f91dc008de825ae",
+    "S10": "d84b6cb68430bc2d",
+    "R7": "a1de393dc5aa4d16"
+   }
+  },
+  {
+   "case": "BenchmarkTest01234",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "28b50ea8d2765745",
+    "S1": "98e1893cd82f3ae6",
+    "S4": "739296156f254dcf",
+    "S5": "04c9adedff025402",
+    "S6": "085c63d3e4feefbb",
+    "S7": "79bfbcb5d9fba586",
+    "S8": "ae6b4afd3a9532bd",
+    "S9": "cdcacc14d0a9ca9b",
+    "S10": "a467cdab090040d9",
+    "R7": "79bfbcb5d9fba586"
+   }
+  },
+  {
+   "case": "BenchmarkTest00222",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "c32393a5f1b460e6",
+    "S1": "00e9079f4ae15852",
+    "S4": "d983887cc97cacec",
+    "S5": "fc85f4edab6fbc0d",
+    "S6": "bf2c2e7e807010a7",
+    "S7": "222647620f2cf3e2",
+    "S8": "c4b530eb69ba6e0c",
+    "S9": "30e3afc28c6b05a4",
+    "S10": "e5026a2604cf8138",
+    "R7": "222647620f2cf3e2"
+   }
+  },
+  {
+   "case": "BenchmarkTest02463",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "f16ec61ad538e0fa",
+    "S1": "a3fd23114a87bc0f",
+    "S4": "e5af4eb63382e7ae",
+    "S5": "c448d8bf117246ad",
+    "S6": "a19476e8801cd62a",
+    "S7": "adc1822ef45fbef4",
+    "S8": "48732d17e3eeeb58",
+    "S9": "c9ee47dfdb66dd2c",
+    "S10": "3fc529eb71bb08f7",
+    "R7": "adc1822ef45fbef4"
+   }
+  },
+  {
+   "case": "BenchmarkTest01235",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "fcc1b803f3e564de",
+    "S1": "f573fbc2e37ecb48",
+    "S4": "1dfeb7a3e816798c",
+    "S5": "4f7bafca1d29bda3",
+    "S6": "9ad5925e3176086c",
+    "S7": "194dec8ef939e96b",
+    "S8": "cfd3af5eb8afdcba",
+    "S9": "6a16b65532980d3e",
+    "S10": "efaaa21883aa6f7e",
+    "R7": "194dec8ef939e96b"
+   }
+  },
+  {
+   "case": "BenchmarkTest02027",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "e738e21f8a31f040",
+    "S1": "23fb944d0344f9c3",
+    "S4": "bee3b6134da45710",
+    "S5": "9d8dc6f880307a98",
+    "S6": "b3e5db801e29bc2a",
+    "S7": "b932ff3c73a92a99",
+    "S8": "92eef32b1cc4bbce",
+    "S9": "7aee2f7748c6093b",
+    "S10": "933c47b5b3578a05",
+    "R7": "b932ff3c73a92a99"
+   }
+  },
+  {
+   "case": "BenchmarkTest01498",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "6401205d72653357",
+    "S1": "648a98b047308888",
+    "S4": "4b5d47186372065c",
+    "S5": "78c523d5d3362597",
+    "S6": "135f68556a6d712c",
+    "S7": "30ce4234bed86d38",
+    "S8": "2ba3b368d6a0acb0",
+    "S9": "eda66c1781414796",
+    "S10": "9d6b399cd95cea31",
+    "R7": "30ce4234bed86d38"
+   }
+  },
+  {
+   "case": "BenchmarkTest01232",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "5842a6f0f9492fa7",
+    "S1": "ad9bcecd55cf387e",
+    "S4": "36dc76338db8618e",
+    "S5": "5ee0f67e01b34046",
+    "S6": "7441b532a585f6f1",
+    "S7": "34ad648b72f4b48f",
+    "S8": "4f6cee0d1b446c12",
+    "S9": "c37382e2c922e13c",
+    "S10": "cc433068cd9c7283",
+    "R7": "34ad648b72f4b48f"
+   }
+  },
+  {
+   "case": "BenchmarkTest01029",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "b11c1165118bef7d",
+    "S1": "14924fe5df5252bb",
+    "S4": "0278c71818300585",
+    "S5": "e5b7dc3bd8b38ccb",
+    "S6": "326a076bba7b83cd",
+    "S7": "7511797c916db749",
+    "S8": "1b8361683406e59b",
+    "S9": "d04b1d4ee5374af5",
+    "S10": "d07a6b434809cf8b",
+    "R7": "7511797c916db749"
+   }
+  },
+  {
+   "case": "BenchmarkTest01329",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "83786ad5c39c9a46",
+    "S1": "fe0d314f6c8e870b",
+    "S4": "4071b0e56edcf52a",
+    "S5": "d428e81f1bde4285",
+    "S6": "30df3c5313beef09",
+    "S7": "0ffe08803a6e60b0",
+    "S8": "47c28e51cc2263a5",
+    "S9": "589d7e5db199cd63",
+    "S10": "122c9b9d0be1eb87",
+    "R7": "0ffe08803a6e60b0"
+   }
+  },
+  {
+   "case": "BenchmarkTest00624",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "a964247d50e5be0a",
+    "S1": "7f04c5b464b881ed",
+    "S4": "9cf973a1ee1bef81",
+    "S5": "3de84d5d8f689755",
+    "S6": "86fa6052de0415e4",
+    "S7": "1a96292e56e90af8",
+    "S8": "3bcb2b544bacd1b9",
+    "S9": "fb3a414db540e109",
+    "S10": "7adad4ecef4b7deb",
+    "R7": "1a96292e56e90af8"
+   }
+  },
+  {
+   "case": "BenchmarkTest01111",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "126995049a863200",
+    "S1": "ac3c1bc7e1914651",
+    "S4": "4cb4263a5b9411f8",
+    "S5": "aedd39225a6c1677",
+    "S6": "42860ac17c9e2aec",
+    "S7": "8b644246e8868619",
+    "S8": "5e4d826d24624771",
+    "S9": "fa9c1bfd33655ba3",
+    "S10": "4d5f13b2eb8b1f6a",
+    "R7": "8b644246e8868619"
+   }
+  },
+  {
+   "case": "BenchmarkTest01494",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "b141ef7ea90d85ee",
+    "S1": "75d9f7ca930fcec9",
+    "S4": "9faad2313107e954",
+    "S5": "6db37e153422cd1e",
+    "S6": "3261d5a40b99f192",
+    "S7": "a2132626cbe77a12",
+    "S8": "7a16785847b4f943",
+    "S9": "6e960c1cb65c2081",
+    "S10": "0c7fe3ca3c2883eb",
+    "R7": "a2132626cbe77a12"
+   }
+  },
+  {
+   "case": "BenchmarkTest01231",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "4850e2c51c0283d0",
+    "S1": "6ebf82c4c8c4a324",
+    "S4": "7c298e64233bd42f",
+    "S5": "e13b29456dda05f9",
+    "S6": "4878cde1c61ee249",
+    "S7": "50a43f2f82861cff",
+    "S8": "c2d09349dd6bcfe5",
+    "S9": "2e2636b0bad2c698",
+    "S10": "197c18009d252c17",
+    "R7": "50a43f2f82861cff"
+   }
+  },
+  {
+   "case": "BenchmarkTest01236",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "5e6647062f1c27a0",
+    "S1": "b9dcbc590121ee36",
+    "S4": "19fe407273799cb3",
+    "S5": "7a9718a32a61b360",
+    "S6": "962f81cafe184b8e",
+    "S7": "19c803c4d162f06e",
+    "S8": "4975c7073be8f4f2",
+    "S9": "ec32ef09f4e06a64",
+    "S10": "3789ec6bbcda97ee",
+    "R7": "19c803c4d162f06e"
+   }
+  },
+  {
+   "case": "BenchmarkTest01238",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "7a87c6c652d6fc90",
+    "S1": "803a9ea0620434ec",
+    "S4": "70f50faf2cabab6b",
+    "S5": "4d6c4042f4d7dd44",
+    "S6": "b7f29f989b5ade18",
+    "S7": "598cecd4cc016046",
+    "S8": "0f21fa238054f84f",
+    "S9": "274d9bb565530492",
+    "S10": "c96da1cb4eb24479",
+    "R7": "598cecd4cc016046"
+   }
+  },
+  {
+   "case": "BenchmarkTest02466",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "4fe70684ac281da3",
+    "S1": "a055ba6b4ca7afe9",
+    "S4": "2e7c1534a646093a",
+    "S5": "89ca0a15d9a48079",
+    "S6": "112d8db43162ff11",
+    "S7": "b27a3c167da4e127",
+    "S8": "ed3f14979c5e2c64",
+    "S9": "26165ff5eb2d9773",
+    "S10": "8718a4347f51b495",
+    "R7": "b27a3c167da4e127"
+   }
+  },
+  {
+   "case": "BenchmarkTest02555",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "65a1941715f87d75",
+    "S1": "120fd50e6b735087",
+    "S4": "9b5fcf1419d3117f",
+    "S5": "c7ae5977c181bc15",
+    "S6": "39abe31a6f6ffa9c",
+    "S7": "501fc0810818bf3c",
+    "S8": "25d3ef2da0c4cd37",
+    "S9": "47d8c90437323b16",
+    "S10": "48c6ebf290c40807",
+    "R7": "501fc0810818bf3c"
+   }
+  },
+  {
+   "case": "BenchmarkTest00527",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "10f7bd4037e09a32",
+    "S1": "31195de6ef918613",
+    "S4": "25d4f0d123c7d616",
+    "S5": "0205104910de35b8",
+    "S6": "c66bc4693dba9ddd",
+    "S7": "a43765e14d0e0ea9",
+    "S8": "e6a743a58ef6e784",
+    "S9": "f68c6747ba80889b",
+    "S10": "ef5bee6cabe731e8",
+    "R7": "a43765e14d0e0ea9"
+   }
+  },
+  {
+   "case": "BenchmarkTest00264",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "5267db2247f341b7",
+    "S1": "5a88e2ff8facd285",
+    "S4": "121bcdf4324df9d0",
+    "S5": "7cd1f5930f86b23b",
+    "S6": "dca55b325e5a8cc1",
+    "S7": "90c6e6e3d9c1aa42",
+    "S8": "dbde0cf5abd632ff",
+    "S9": "fb26e4167f6e93ce",
+    "S10": "3a520db94bf9da70",
+    "R7": "90c6e6e3d9c1aa42"
+   }
+  },
+  {
+   "case": "BenchmarkTest00060",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "e3bea7d4f46a9075",
+    "S1": "cd2fd1b6d606a915",
+    "S4": "11ee7dffe8bd763b",
+    "S5": "9915990daa979511",
+    "S6": "eac76f29e3e8842f",
+    "S7": "14ab85f68855a3a7",
+    "S8": "fa2582dcb11574e7",
+    "S9": "23d30fac11eb1e6b",
+    "S10": "192bbfc7dc4d7865",
+    "R7": "14ab85f68855a3a7"
+   }
+  },
+  {
+   "case": "BenchmarkTest01904",
+   "category": "pathtraver",
+   "real": true,
+   "digests": {
+    "T0": "ec6217c551c01518",
+    "S1": "6a00e84a1a76c491",
+    "S4": "7fa2fabb027478fc",
+    "S5": "9ef34ef50e34965f",
+    "S6": "e7cf84dde909a687",
+    "S7": "e76843ed9c2d29df",
+    "S8": "b5d8669302497c5a",
+    "S9": "0fe8f2e44e1925dd",
+    "S10": "fac8154d7dc2ef04",
+    "R7": "e76843ed9c2d29df"
+   }
+  },
+  {
+   "case": "BenchmarkTest02533",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "b1475ec81a175e95",
+    "S1": "e0fa4aabbabf2e7a",
+    "S4": "cfe83d70f9464cfa",
+    "S5": "6acb7ae28860262a",
+    "S6": "579e800ac18b8ba9",
+    "S7": "94bb90b5e9dceed4",
+    "S8": "ca9b97e4ae96abaa",
+    "S9": "f14637ac76509132",
+    "S10": "da3fa64c146e19a1",
+    "R7": "94bb90b5e9dceed4"
+   }
+  },
+  {
+   "case": "BenchmarkTest01883",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "35f4d45dea60fbee",
+    "S1": "21f0407a2408d8ba",
+    "S4": "e9dfae711baf546a",
+    "S5": "c76bf19ff3062cec",
+    "S6": "834e84cc387faa25",
+    "S7": "8349a5e61003aaef",
+    "S8": "3047bdedd17b8fd5",
+    "S9": "dbf6d653a4e874a7",
+    "S10": "0f1b5932681856e4",
+    "R7": "8349a5e61003aaef"
+   }
+  },
+  {
+   "case": "BenchmarkTest00328",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "b84573607476b894",
+    "S1": "9f419862507db764",
+    "S4": "048f7a171601fc29",
+    "S5": "646e408c1d718d1f",
+    "S6": "41ac28649e5a5477",
+    "S7": "28d7a58c840816aa",
+    "S8": "4e00f8c946c10565",
+    "S9": "6af1a9a21253cc5e",
+    "S10": "24f9ac62a9632a79"
+   }
+  },
+  {
+   "case": "BenchmarkTest02088",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "26eabde800e82fe5",
+    "S1": "330a0d804a57b720",
+    "S4": "c2a46f2456aa5cfc",
+    "S5": "d585432b88f1ba87",
+    "S6": "8203a26434e6d386",
+    "S7": "cc0116f5c12e6963",
+    "S8": "32e8bdf864cc98e6",
+    "S9": "eb20adc92f76d801",
+    "S10": "38a6fab034eeae4b",
+    "R7": "cc0116f5c12e6963"
+   }
+  },
+  {
+   "case": "BenchmarkTest01721",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "d34eb0729d470fae",
+    "S1": "9758e55936565c4f",
+    "S4": "2070c009040244c8",
+    "S5": "75622143349f2ec2",
+    "S6": "10b8d567732e880d",
+    "S7": "cde811b7164e7a4d",
+    "S8": "e7e8b89b4e13a333",
+    "S9": "def5877469b20966",
+    "S10": "ecc59855a1f5cb8f",
+    "R7": "cde811b7164e7a4d"
+   }
+  },
+  {
+   "case": "BenchmarkTest01302",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "7c15f2382fb7a17d",
+    "S1": "55d9d66d512db219",
+    "S4": "e85408eadc4c100e",
+    "S5": "7c6090ac59e9fa46",
+    "S6": "c3dccbc96ab5f583",
+    "S7": "343f600bdbd56867",
+    "S8": "08afceb0b87c327e",
+    "S9": "c2e6dc0826375212",
+    "S10": "3c5daa66f5ccc310"
+   }
+  },
+  {
+   "case": "BenchmarkTest01383",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "e42e9303ead367dd",
+    "S1": "94931700f31c3c66",
+    "S4": "7f013c0fa00fa747",
+    "S5": "eb2c9ac3af1bc477",
+    "S6": "eba37f975b3bac5d",
+    "S7": "c1be3cfd0acf268f",
+    "S8": "ae278745ffb35832",
+    "S9": "e9373d9227877a02",
+    "S10": "6bfa1f1b8ef20fa4",
+    "R7": "c1be3cfd0acf268f"
+   }
+  },
+  {
+   "case": "BenchmarkTest00434",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "37956384c21fd5fd",
+    "S1": "fb163ecd7940d9e1",
+    "S4": "a5ffcd3bbf1e6101",
+    "S5": "982e0a469cd5c063",
+    "S6": "a388d03ed59fb02a",
+    "S7": "8386ff4ca1e9515d",
+    "S8": "798524ce1b011c76",
+    "S9": "ab8f94b2c2f59907",
+    "S10": "2318bb2004b41477",
+    "R7": "8386ff4ca1e9515d"
+   }
+  },
+  {
+   "case": "BenchmarkTest01390",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "c38518bb2f341824",
+    "S1": "878864c10b9b1b42",
+    "S4": "3ee0ff9454715c2b",
+    "S5": "a081e283c1bbc480",
+    "S6": "49ac2758a3a736ea",
+    "S7": "5b91e5d80436db08",
+    "S8": "b106f3b691c2f638",
+    "S9": "7d1fea3cf69d6d58",
+    "S10": "c090ec2a977ce539",
+    "R7": "5b91e5d80436db08"
+   }
+  },
+  {
+   "case": "BenchmarkTest02532",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "4eb997713046c658",
+    "S1": "9c00ab047d5862f4",
+    "S4": "638ba30904d2c96a",
+    "S5": "49fb258f67eb3692",
+    "S6": "9c4f1bed8753ef81",
+    "S7": "442c8839400c07c1",
+    "S8": "002ac99dc651d541",
+    "S9": "062fc406fc2436e0",
+    "S10": "379c2ccc183f935f",
+    "R7": "442c8839400c07c1"
+   }
+  },
+  {
+   "case": "BenchmarkTest00677",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "5c48c878966fe38d",
+    "S1": "39bed6a00821c868",
+    "S4": "75edba9358b2dadd",
+    "S5": "d99161d6189544be",
+    "S6": "16433da41593cca8",
+    "S7": "6257e3f8ba03742d",
+    "S8": "8c63ff87738811e4",
+    "S9": "42507f61d5eae42f",
+    "S10": "6bcf44063187df01",
+    "R7": "6257e3f8ba03742d"
+   }
+  },
+  {
+   "case": "BenchmarkTest02369",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "8bc6bc6e211e0c27",
+    "S1": "10b207d2771f6ca5",
+    "S4": "e2778dc57c4d8c95",
+    "S5": "cedcb1192ac5084b",
+    "S6": "c4b433625b83aecf",
+    "S7": "8b93187a1141fac4",
+    "S8": "db39b8f7202cd75b",
+    "S9": "82c7a49673174cdb",
+    "S10": "79932774040029f6",
+    "R7": "8b93187a1141fac4"
+   }
+  },
+  {
+   "case": "BenchmarkTest02644",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "cc68cd08a77c0b65",
+    "S1": "fa8980b2f5f12d25",
+    "S4": "e7eaf7c40f72a418",
+    "S5": "9eb5239e8ece90ba",
+    "S6": "eb10acf6263203da",
+    "S7": "f5d2000bf53430d0",
+    "S8": "36c94a1eacc2afd3",
+    "S9": "9b539c8c810f5284",
+    "S10": "3a24ac9df8f63272",
+    "R7": "f5d2000bf53430d0"
+   }
+  },
+  {
+   "case": "BenchmarkTest00342",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "ca4e1d63ed85afc2",
+    "S1": "1ce01ba751594839",
+    "S4": "f86a3737bb090fba",
+    "S5": "b98598fe355714c4",
+    "S6": "fe2b4963ec567299",
+    "S7": "0a64a246b8de1f83",
+    "S8": "9a56ecdfe5462e56",
+    "S9": "a86ba1ccb4eb1575",
+    "S10": "f3f1d9e4a0eabd5a",
+    "R7": "0a64a246b8de1f83"
+   }
+  },
+  {
+   "case": "BenchmarkTest01723",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "bcdece76c199df54",
+    "S1": "70b8e73d2c10b85c",
+    "S4": "b8985ef2252705c2",
+    "S5": "0683e8df22f137ad",
+    "S6": "fa6865c0d717b9d8",
+    "S7": "d5a782db08168480",
+    "S8": "6bdc4567920954da",
+    "S9": "89b5eda1986ab348",
+    "S10": "7440433c9b77ae31",
+    "R7": "d5a782db08168480"
+   }
+  },
+  {
+   "case": "BenchmarkTest01964",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "e5df5552165089a6",
+    "S1": "1ffe24fd840a4413",
+    "S4": "702ec0af51f1050b",
+    "S5": "22e7b68ab73768d6",
+    "S6": "17d0331b11933447",
+    "S7": "08ef1f4840a760c6",
+    "S8": "3dcaa45f55c22690",
+    "S9": "a59e24a46961173c",
+    "S10": "e926f158f80eda20",
+    "R7": "08ef1f4840a760c6"
+   }
+  },
+  {
+   "case": "BenchmarkTest01314",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "c954a5923c6b44a8",
+    "S1": "8bbd40fd0e86718d",
+    "S4": "042883fc5949a85c",
+    "S5": "6fae660efe177eb6",
+    "S6": "a573d2e5e5b46979",
+    "S7": "078c1f15a1352154",
+    "S8": "b0947da614966619",
+    "S9": "87b02f2d2c4bbc51",
+    "S10": "ec8d87e113273dc3",
+    "R7": "078c1f15a1352154"
+   }
+  },
+  {
+   "case": "BenchmarkTest01887",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "64530c2ab2313a87",
+    "S1": "a8fc617e637a648f",
+    "S4": "594e0108bbb7f032",
+    "S5": "23a20a5e16e9eb8a",
+    "S6": "6ab6f4c8080df631",
+    "S7": "9ba43384d7248eb0",
+    "S8": "ff8284199f60d138",
+    "S9": "89e2a25b31b5a14b",
+    "S10": "3d05233b80635c9a",
+    "R7": "9ba43384d7248eb0"
+   }
+  },
+  {
+   "case": "BenchmarkTest02647",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "174483f67b7a3ba4",
+    "S1": "c7bdd1c6d6da8d41",
+    "S4": "f730d765dfbab146",
+    "S5": "7d5e10c0ab020683",
+    "S6": "3d99c3559fa47e35",
+    "S7": "cc522f9e692b6ad7",
+    "S8": "ff5820b3e9ecb8b9",
+    "S9": "fd3389c706b4f4f3",
+    "S10": "a8eb755c847b0731",
+    "R7": "cc522f9e692b6ad7"
+   }
+  },
+  {
+   "case": "BenchmarkTest01972",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "a8a3f27cd5570768",
+    "S1": "e6dfeffdd64e6ef0",
+    "S4": "141dcd6e48029624",
+    "S5": "509c839d1f945784",
+    "S6": "f6619d4bcca6e1fb",
+    "S7": "ead59bad2b9972ef",
+    "S8": "104d0d70face822a",
+    "S9": "bfb2cb2933197465",
+    "S10": "38d7b6d7f475ceb1",
+    "R7": "ead59bad2b9972ef"
+   }
+  },
+  {
+   "case": "BenchmarkTest01477",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "05e2ebf5a8432629",
+    "S1": "dec1b28fe5686537",
+    "S4": "48df912fd214b86c",
+    "S5": "919941fddba5f680",
+    "S6": "4d95bfff3254f0c4",
+    "S7": "818145dbbe5d6c87",
+    "S8": "0ce0c773bf5d40b0",
+    "S9": "d80996ec531adf77",
+    "S10": "30b33988c9354926",
+    "R7": "818145dbbe5d6c87"
+   }
+  },
+  {
+   "case": "BenchmarkTest00762",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "d62c975d65d01d43",
+    "S1": "f916bb801742eb4c",
+    "S4": "769321f13b81d2dd",
+    "S5": "abaae9b44b98b99a",
+    "S6": "8e505648a52be6f4",
+    "S7": "882ed53e37c07f62",
+    "S8": "8c9097a9b3c06cdc",
+    "S9": "a55db044e7cefc84",
+    "S10": "b0c077d3d60ff93d"
+   }
+  },
+  {
+   "case": "BenchmarkTest01558",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "3a47b718f433cde3",
+    "S1": "dbbef11845cacd3c",
+    "S4": "acdedba74dac1fd4",
+    "S5": "19e5bcad707b73da",
+    "S6": "5f5d957153ad42ab",
+    "S7": "7db9f28dd766beaa",
+    "S8": "5574fd21197da530",
+    "S9": "568ab9dbd014d223",
+    "S10": "b98fb8c99cd61467",
+    "R7": "7db9f28dd766beaa"
+   }
+  },
+  {
+   "case": "BenchmarkTest01093",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "043e14006b70c158",
+    "S1": "adf661bd97b962f9",
+    "S4": "02d0f7f99c225c84",
+    "S5": "68fc58ee2bf7918f",
+    "S6": "71c22fd52f41e45d",
+    "S7": "3d09bd2aca85420f",
+    "S8": "543181979868283a",
+    "S9": "f0e4ef35ff285408",
+    "S10": "e0ce4b66600b43d7",
+    "R7": "3d09bd2aca85420f"
+   }
+  },
+  {
+   "case": "BenchmarkTest02654",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "6332972d1305a2ee",
+    "S1": "45160a8414dbdde7",
+    "S4": "06239b1489011672",
+    "S5": "24cf2d067de4ebae",
+    "S6": "656dd30b0ed65e81",
+    "S7": "4058f34822ad3714",
+    "S8": "4fd37fb21f9d7d78",
+    "S9": "b9e98f613b70f415",
+    "S10": "48e9f11f5e67a12d",
+    "R7": "4058f34822ad3714"
+   }
+  },
+  {
+   "case": "BenchmarkTest00846",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "7d38b86f0473de77",
+    "S1": "4bdac0be93f749f2",
+    "S4": "ca44fa0c7ff760a8",
+    "S5": "4a85bf607c3f6ac5",
+    "S6": "47570bbde436c792",
+    "S7": "667f7d41de9b3441",
+    "S8": "67af30a908b7f2f6",
+    "S9": "b67d9381f1adbe39",
+    "S10": "3117e65fd93336d2",
+    "R7": "667f7d41de9b3441"
+   }
+  },
+  {
+   "case": "BenchmarkTest01552",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "a49388747817a2f1",
+    "S1": "382476455366733c",
+    "S4": "7f82274cfe98c077",
+    "S5": "7225768ff3d036f4",
+    "S6": "58f493b9ada99594",
+    "S7": "ca8ac7f695e7e974",
+    "S8": "e39932dec6d31e40",
+    "S9": "594ffbaf725873c0",
+    "S10": "188dce635ec70d4e",
+    "R7": "ca8ac7f695e7e974"
+   }
+  },
+  {
+   "case": "BenchmarkTest02275",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "99dc517ce7a6f923",
+    "S1": "b74980b27ec649dc",
+    "S4": "1d58a0ba19fc32f4",
+    "S5": "fd0ed0247cfd1f87",
+    "S6": "5dd64ff46933cd61",
+    "S7": "87cf5182a2550baf",
+    "S8": "5d71c54a701b4693",
+    "S9": "6226942a13fd7cb3",
+    "S10": "df1afc1a4c993da4",
+    "R7": "87cf5182a2550baf"
+   }
+  },
+  {
+   "case": "BenchmarkTest01728",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "1268579a3bc90881",
+    "S1": "dcb0d3b68c954cf7",
+    "S4": "5e3fb63349b0611f",
+    "S5": "7d0b93d0baaee7bb",
+    "S6": "35805d864604523b",
+    "S7": "e1accf19ae89fd07",
+    "S8": "e8439129ec5358be",
+    "S9": "80bc28e466b83ed0",
+    "S10": "a9dcaff2ede0171a",
+    "R7": "e1accf19ae89fd07"
+   }
+  },
+  {
+   "case": "BenchmarkTest01462",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "14ac1d0eb32df8bf",
+    "S1": "82b92efad98046c7",
+    "S4": "e2ee0f2b7643f945",
+    "S5": "cd84e76c1af96976",
+    "S6": "bd516ce1a13ac5cd",
+    "S7": "454895da319715a7",
+    "S8": "a3c77002690f984c",
+    "S9": "467dd80004d670b0",
+    "S10": "803a92cbab4a1232"
+   }
+  },
+  {
+   "case": "BenchmarkTest01963",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "5b17cb5c98ef1a86",
+    "S1": "ad81ae45b2327c90",
+    "S4": "5e29251730e61ef5",
+    "S5": "91df661e7b81b67f",
+    "S6": "4809d30464159d94",
+    "S7": "b9645c08a60fa7bf",
+    "S8": "ad82ac40253cf2c5",
+    "S9": "d11d2912644595bc",
+    "S10": "38e7b09e1cf66149",
+    "R7": "b9645c08a60fa7bf"
+   }
+  },
+  {
+   "case": "BenchmarkTest01388",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "e163840005510d4f",
+    "S1": "1f156af998d17829",
+    "S4": "55f1eb9d447d954e",
+    "S5": "d46b9f6e88eae549",
+    "S6": "50a0df12f403b791",
+    "S7": "3ff80963a33b2b89",
+    "S8": "744dd174a619742b",
+    "S9": "f8ce131e98fb386a",
+    "S10": "a81241e4dd96dcbb",
+    "R7": "3ff80963a33b2b89"
+   }
+  },
+  {
+   "case": "BenchmarkTest02281",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "b9984cd4d7658623",
+    "S1": "8c0b694922b7aa2a",
+    "S4": "500e1fe0cef84a55",
+    "S5": "8b4a03ea303fb726",
+    "S6": "ca9b30941a838d2b",
+    "S7": "8b7f5246193ef76d",
+    "S8": "4020d069aa1d8926",
+    "S9": "5a3b2b826f262bad",
+    "S10": "b0acc5b98a8d9eb0",
+    "R7": "8b7f5246193ef76d"
+   }
+  },
+  {
+   "case": "BenchmarkTest02537",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "bfca0c0981507624",
+    "S1": "53a68eeb86a79b71",
+    "S4": "d3a5b1dcff0f2646",
+    "S5": "285e66a835213f36",
+    "S6": "38382645a5fd0b57",
+    "S7": "121f271c7d2cd13d",
+    "S8": "e51962291317db0a",
+    "S9": "c4b9452b01a75ea0",
+    "S10": "3f6dbbfc522675fe",
+    "R7": "121f271c7d2cd13d"
+   }
+  },
+  {
+   "case": "BenchmarkTest01304",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "cea6c3ce3cb40db1",
+    "S1": "41c78e91ce78c0ea",
+    "S4": "a772e8856109fba2",
+    "S5": "a128a40d192236f6",
+    "S6": "e6bc258631f1b1f1",
+    "S7": "788c6c0caf1b2994",
+    "S8": "8e8fa6f76aa92bfc",
+    "S9": "716d3ce6a68644ca",
+    "S10": "2532f842742c2cee",
+    "R7": "788c6c0caf1b2994"
+   }
+  },
+  {
+   "case": "BenchmarkTest00597",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "e7cbe3d34046a0bc",
+    "S1": "dec1665456439abd",
+    "S4": "a831b2ca5f2120a0",
+    "S5": "7defa6786d2e5d96",
+    "S6": "dd76cf7bc459a5b0",
+    "S7": "8f7766c1eb920e2b",
+    "S8": "74e491232710018b",
+    "S9": "ed8020809b511911",
+    "S10": "c0ab4369004f9452",
+    "R7": "8f7766c1eb920e2b"
+   }
+  },
+  {
+   "case": "BenchmarkTest00842",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "b0cf18bb869b2e70",
+    "S1": "77693e520bc9f8e1",
+    "S4": "a6954164a4bed5f9",
+    "S5": "139038453b156681",
+    "S6": "ed48b2e561263ffb",
+    "S7": "4a38778503f0d552",
+    "S8": "f9d600120fe03f4b",
+    "S9": "e49a93859aeb4590",
+    "S10": "7ec973e308b3c6b0",
+    "R7": "4a38778503f0d552"
+   }
+  },
+  {
+   "case": "BenchmarkTest02358",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "3be21020bd87b278",
+    "S1": "eec63ba934064760",
+    "S4": "64ccf9c3d32796ba",
+    "S5": "8f5b27acd08e60d7",
+    "S6": "2c44aec94cb29d9d",
+    "S7": "27f3eac4b74801e1",
+    "S8": "4a7da9c6fe252e1f",
+    "S9": "6b5ff4ff199ba499",
+    "S10": "48c1f5d9f21e6fb9",
+    "R7": "27f3eac4b74801e1"
+   }
+  },
+  {
+   "case": "BenchmarkTest00768",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "a310e13f0bf5d9ff",
+    "S1": "f387b5f2c614ac0b",
+    "S4": "c7c351b49ddc7d47",
+    "S5": "a1eb10911e829680",
+    "S6": "c1713f4cd68981e9",
+    "S7": "f70a7bf766e04288",
+    "S8": "8b09b7ee8d749eb5",
+    "S9": "6182d1188dca74f7",
+    "S10": "7108f0610b314799",
+    "R7": "f70a7bf766e04288"
+   }
+  },
+  {
+   "case": "BenchmarkTest00025",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "be2fcfcf5afacee1",
+    "S1": "538a66aaaa4173f0",
+    "S4": "5a3c052b1bd3fc63",
+    "S5": "a9baa4dcd2c1cc51",
+    "S6": "8f545f321431e1b0",
+    "S7": "c46de14aa38346a5",
+    "S8": "5bc5ce60a2bf7500",
+    "S9": "e9b6d86987eff47c",
+    "S10": "4041c59c8f746e00",
+    "R7": "c46de14aa38346a5"
+   }
+  },
+  {
+   "case": "BenchmarkTest00038",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "53f2993e8547e176",
+    "S1": "8d99511487c4c951",
+    "S4": "21e4face465f9f70",
+    "S5": "5af25ab15ad92444",
+    "S6": "6a28518db53be7a6",
+    "S7": "527507e9db5ee712",
+    "S8": "fc74c82625e02d05",
+    "S9": "7d10b2bb1d8b42de",
+    "S10": "3b45a7c237016d5e",
+    "R7": "527507e9db5ee712"
+   }
+  },
+  {
+   "case": "BenchmarkTest00438",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "a27091c545ed6bd3",
+    "S1": "58aab55716b991ef",
+    "S4": "7854f67aefaee596",
+    "S5": "72bdb75adae328a1",
+    "S6": "9f4c06aaca9a979c",
+    "S7": "0da4abfd68141bca",
+    "S8": "8c4faeb75799939b",
+    "S9": "9bafd5c6369c1ca3",
+    "S10": "c13c61591bccdd4f",
+    "R7": "0da4abfd68141bca"
+   }
+  },
+  {
+   "case": "BenchmarkTest01731",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "5cd03dac9a110626",
+    "S1": "ef206431c6998438",
+    "S4": "2e4a20973398e28b",
+    "S5": "ea238e8175821dfa",
+    "S6": "7389a558769258ba",
+    "S7": "b1f6fe8a98fe0fe4",
+    "S8": "682029f03834ab5e",
+    "S9": "9731763287f2ac90",
+    "S10": "94e5fe1da8a85ab0",
+    "R7": "b1f6fe8a98fe0fe4"
+   }
+  },
+  {
+   "case": "BenchmarkTest01630",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "8f5799e08bdb1b4c",
+    "S1": "af0033a63f270b1e",
+    "S4": "06e50c9f79cf8eff",
+    "S5": "e7c03b2a708de17c",
+    "S6": "204c539d96f72a76",
+    "S7": "7cac898c807ac6e3",
+    "S8": "edc71562fa9b8218",
+    "S9": "a1e11205c6b68450",
+    "S10": "2003bdedd1f10f62",
+    "R7": "7cac898c807ac6e3"
+   }
+  },
+  {
+   "case": "BenchmarkTest01379",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "39e84affe2b7249f",
+    "S1": "85d4769807695e1f",
+    "S4": "0e681c280288a8ee",
+    "S5": "d55bf91a6e7f8142",
+    "S6": "3bddac35b1204129",
+    "S7": "37586a1bc6ed9f71",
+    "S8": "822ee8b706bba407",
+    "S9": "2d4d70b1688dffca",
+    "S10": "42df01a8fbe6c000"
+   }
+  },
+  {
+   "case": "BenchmarkTest02277",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "42631d1eb2324ddd",
+    "S1": "f60ee693cd29f8d7",
+    "S4": "4ef67b802495fa99",
+    "S5": "b021802134a3f89f",
+    "S6": "9d073cbb8d628dec",
+    "S7": "72e2cbde29907f80",
+    "S8": "9f741033859f00a5",
+    "S9": "ead4738fdd250045",
+    "S10": "e728773383bb94f5",
+    "R7": "72e2cbde29907f80"
+   }
+  },
+  {
+   "case": "BenchmarkTest01470",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "601f5e85ff9af0d2",
+    "S1": "a2d39d2fd53c8237",
+    "S4": "92427f673e389a19",
+    "S5": "67412b1d8d8b8a9b",
+    "S6": "d71d87b7b75a52cd",
+    "S7": "77cff1c00de485b5",
+    "S8": "51428b5b9d629940",
+    "S9": "005f0829c7292b97",
+    "S10": "bf750e296ea17be9",
+    "R7": "77cff1c00de485b5"
+   }
+  },
+  {
+   "case": "BenchmarkTest01394",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "d942fd8997fe1870",
+    "S1": "b6aba59c00f4ad1c",
+    "S4": "005de866918cdc7f",
+    "S5": "58ff40a87caae39c",
+    "S6": "a5ef190ccb7fd13f",
+    "S7": "40d9be8b815a7894",
+    "S8": "d52b2db8c4378e75",
+    "S9": "0663a4981c67c89d",
+    "S10": "828f12022e3b44b2",
+    "R7": "40d9be8b815a7894"
+   }
+  },
+  {
+   "case": "BenchmarkTest01007",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "7a9da8853dd9ea00",
+    "S1": "358bdb15a694d615",
+    "S4": "d3764bdd21529ee7",
+    "S5": "bb3851cf742b6fe9",
+    "S6": "1701e9a1e6be2fca",
+    "S7": "4cfc24baad690699",
+    "S8": "2248c86af6cf34be",
+    "S9": "a24ac5eabb5fa763",
+    "S10": "b696c6d096404d7e",
+    "R7": "4cfc24baad690699"
+   }
+  },
+  {
+   "case": "BenchmarkTest02449",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "30d54f38a64903fe",
+    "S1": "81f931b7b3e0fa0d",
+    "S4": "8c2125a57f820b18",
+    "S5": "6b1b0c2216649ee7",
+    "S6": "6793e317f59fa980",
+    "S7": "0e7bc403e2333907",
+    "S8": "32f2c33a9f23acd4",
+    "S9": "7f0eb45a104d98ad",
+    "S10": "815d1a73f1b40308"
+   }
+  },
+  {
+   "case": "BenchmarkTest00765",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "74bd3e76f0dbe5b4",
+    "S1": "39aac9757e0924dd",
+    "S4": "f8acec23596a77df",
+    "S5": "635c7519e86ddf1b",
+    "S6": "e3f810acd8d98d26",
+    "S7": "fbe4962716330b8e",
+    "S8": "aea8947d9df1c0c0",
+    "S9": "d197250fcf8f27ae",
+    "S10": "a1618c2a8c57ead6",
+    "R7": "fbe4962716330b8e"
+   }
+  },
+  {
+   "case": "BenchmarkTest01962",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "e20f3bb1135486e1",
+    "S1": "a1df163ca4e714d4",
+    "S4": "52b978489a8aa449",
+    "S5": "df39ae93b899bbcf",
+    "S6": "ffc866289bc41786",
+    "S7": "3ef6a1ead6fe8fbf",
+    "S8": "ab57c804d4cca346",
+    "S9": "1acc7e52682dc812",
+    "S10": "b37afb7c51c790e7",
+    "R7": "3ef6a1ead6fe8fbf"
+   }
+  },
+  {
+   "case": "BenchmarkTest01391",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "e04d6e5fb56681db",
+    "S1": "040ddb862559e39e",
+    "S4": "8a078a0e61442344",
+    "S5": "8b99c2fd8bc037a6",
+    "S6": "1da4eff9a8e19e87",
+    "S7": "6626816166d8113f",
+    "S8": "4bf08ef72a50408d",
+    "S9": "28638caea394778d",
+    "S10": "b3ff33ea2cdbcb5e",
+    "R7": "6626816166d8113f"
+   }
+  },
+  {
+   "case": "BenchmarkTest01382",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "3b4819cd99454df3",
+    "S1": "1d30e4440e217968",
+    "S4": "d3dbd1fc0cf2b394",
+    "S5": "30c64cc8f3043b63",
+    "S6": "9de7205b5bc5917f",
+    "S7": "1a8ae8fff584b86b",
+    "S8": "532b532e2c630426",
+    "S9": "b6b7e89c1f69a5c1",
+    "S10": "561149f711a93e5e",
+    "R7": "1a8ae8fff584b86b"
+   }
+  },
+  {
+   "case": "BenchmarkTest01464",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "58e145e359a7bb2c",
+    "S1": "f92835e394bbda4e",
+    "S4": "f355cbd54ec319fd",
+    "S5": "a1542923d1a0cb60",
+    "S6": "b61cc75513392482",
+    "S7": "6f5d3521d677e900",
+    "S8": "91594b299b997b44",
+    "S9": "9605e75dfd183cad",
+    "S10": "44176c6111391843",
+    "R7": "6f5d3521d677e900"
+   }
+  },
+  {
+   "case": "BenchmarkTest02181",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "8b357cf8eb51582d",
+    "S1": "0925f8c209414066",
+    "S4": "250753c04b7e09d2",
+    "S5": "0280cdd2018b7754",
+    "S6": "8d337ce203dd6536",
+    "S7": "c7697f037671c017",
+    "S8": "a9787f7890b52261",
+    "S9": "1cafc6d0acd4d17b",
+    "S10": "7ba7c5fde7280f0d",
+    "R7": "c7697f037671c017"
+   }
+  },
+  {
+   "case": "BenchmarkTest01460",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "4e8dc675d1e81aae",
+    "S1": "0558d81cb32f5fac",
+    "S4": "eb75e9512fe9adc4",
+    "S5": "faf3811cc7ced821",
+    "S6": "d7bb11f2dd6e91bf",
+    "S7": "ce7891fa8651623e",
+    "S8": "6c70a4d3c3c9da8e",
+    "S9": "0f3765feeb92fec0",
+    "S10": "267cfd3fe3210d49"
+   }
+  },
+  {
+   "case": "BenchmarkTest01306",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "0566bd887f1b0636",
+    "S1": "e245d7716510e99e",
+    "S4": "58b6d4d510a0502b",
+    "S5": "d4f1004fda747914",
+    "S6": "4a50c4a8b9f53dd6",
+    "S7": "e0674fac6ee31eec",
+    "S8": "a7174541537263fa",
+    "S9": "c5043325a12a0498",
+    "S10": "43662ba539cf94ba",
+    "R7": "e0674fac6ee31eec"
+   }
+  },
+  {
+   "case": "BenchmarkTest01557",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "7b6fc6fecc3afd38",
+    "S1": "6d3b28b71ebeddb5",
+    "S4": "6105152db98caea5",
+    "S5": "ff1a56d3c9c426a5",
+    "S6": "23c1b9f168f8e7a1",
+    "S7": "fffaaba782c9a6a9",
+    "S8": "ecdda6fab9ade179",
+    "S9": "42dfd3d32396e5cc",
+    "S10": "bda2969bb6e3711f",
+    "R7": "fffaaba782c9a6a9"
+   }
+  },
+  {
+   "case": "BenchmarkTest01881",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "4e514c870814e1ec",
+    "S1": "b8320eab05f6bf8d",
+    "S4": "589d466d216e08ac",
+    "S5": "fc59cbf6ff26dfc8",
+    "S6": "86c31095263ad67a",
+    "S7": "4d826f4acd0df3f2",
+    "S8": "8fa84d7e82e900b1",
+    "S9": "742a836dd7dcd2eb",
+    "S10": "bca3e092544f7a26",
+    "R7": "4d826f4acd0df3f2"
+   }
+  },
+  {
+   "case": "BenchmarkTest02359",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "aece33ddf64dd162",
+    "S1": "a6fda234f2ebb2fa",
+    "S4": "ae9227b801e95678",
+    "S5": "ca909cfa872f11ff",
+    "S6": "6d569ad2094150c1",
+    "S7": "aae1ff8d48205c47",
+    "S8": "3eadd8de0ee7fa27",
+    "S9": "cb245d5a56d2a72d",
+    "S10": "9fc4fe10d9f13270",
+    "R7": "aae1ff8d48205c47"
+   }
+  },
+  {
+   "case": "BenchmarkTest00841",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "f31b815577257317",
+    "S1": "fdcb0615010a9a00",
+    "S4": "6ca5797f14e9c824",
+    "S5": "e3a1a64faddb1258",
+    "S6": "f0dc73128ab56ade",
+    "S7": "9fd2ad8fdb512573",
+    "S8": "b600d5e97732c67c",
+    "S9": "d5f7407ebf74a98c",
+    "S10": "30204df8c6f802ed",
+    "R7": "9fd2ad8fdb512573"
+   }
+  },
+  {
+   "case": "BenchmarkTest00849",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "0e50e9e5f99d7a3a",
+    "S1": "91e5bf7a3a48de76",
+    "S4": "d88f5680f393da55",
+    "S5": "8ddfb07a3d0dd54c",
+    "S6": "395a54dd53af0b1a",
+    "S7": "624dadf9ec66d36f",
+    "S8": "a05d6123fc94a6fb",
+    "S9": "1c4cc161dcb39013",
+    "S10": "6d0eb13019ed7dca",
+    "R7": "624dadf9ec66d36f"
+   }
+  },
+  {
+   "case": "BenchmarkTest02354",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "2ab4de0181e465c0",
+    "S1": "fd9459e5a5b0d5e2",
+    "S4": "3d3c2e20d743c713",
+    "S5": "85e1ac5ae4a691a3",
+    "S6": "acf86da243dd2176",
+    "S7": "aa7f6cc1e9c23192",
+    "S8": "dcc92b455c09e36c",
+    "S9": "94b0407cfa61368f",
+    "S10": "02523b297ff7bcf0",
+    "R7": "aa7f6cc1e9c23192"
+   }
+  },
+  {
+   "case": "BenchmarkTest00204",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "85d12670c2b20159",
+    "S1": "822910ac5dfd2f49",
+    "S4": "f0a1b4a7fa154d22",
+    "S5": "5546e2b28dd5e1e2",
+    "S6": "e4468c312f390eeb",
+    "S7": "dffe9f74ee41be33",
+    "S8": "588d363247f3d906",
+    "S9": "c28800abd2505699",
+    "S10": "7a731b487195a667",
+    "R7": "dffe9f74ee41be33"
+   }
+  },
+  {
+   "case": "BenchmarkTest01308",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "b5f53aa9be105571",
+    "S1": "94c48cb4a9074fe0",
+    "S4": "5e874e4bd04fa6dc",
+    "S5": "44dce21014809259",
+    "S6": "4e607389de5d300d",
+    "S7": "aa65e6679e893949",
+    "S8": "e140cec8914a4862",
+    "S9": "f8a2983d608c4ba3",
+    "S10": "2306dcbdc47568d2",
+    "R7": "aa65e6679e893949"
+   }
+  },
+  {
+   "case": "BenchmarkTest01891",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "639320b8a4e169cc",
+    "S1": "1034a7f922819568",
+    "S4": "83e17256d332f1ff",
+    "S5": "094a8de8c81571ad",
+    "S6": "4ed8e955af53d9ad",
+    "S7": "c1c8994e526bb206",
+    "S8": "d23e1d231edd640a",
+    "S9": "bfab58c4c41cead6",
+    "S10": "83b52df0edcae150",
+    "R7": "c1c8994e526bb206"
+   }
+  },
+  {
+   "case": "BenchmarkTest02651",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "e8f93b5dc81d5bee",
+    "S1": "3fe0db934dfb761c",
+    "S4": "788a869a7814deca",
+    "S5": "ed809b1933e86e96",
+    "S6": "fac385b0ba18e6a5",
+    "S7": "5ed2a0b0ae97d2e3",
+    "S8": "5bef894ed6c18238",
+    "S9": "ae13c739cf08e990",
+    "S10": "cf0f954a945849da",
+    "R7": "5ed2a0b0ae97d2e3"
+   }
+  },
+  {
+   "case": "BenchmarkTest01465",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "ce1159ac008cf65f",
+    "S1": "43974b3a2545577b",
+    "S4": "19209f6e7a269fb9",
+    "S5": "01de101e28a94abf",
+    "S6": "b1eaec6158bd8666",
+    "S7": "40519df58f5f2d70",
+    "S8": "e49f8ae96be3effa",
+    "S9": "f3e2d8fa908d4cea",
+    "S10": "fa6a87897f32b173",
+    "R7": "40519df58f5f2d70"
+   }
+  },
+  {
+   "case": "BenchmarkTest02273",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "e45d5031ec485473",
+    "S1": "1e4689f7db2d51cc",
+    "S4": "c713b838748184b5",
+    "S5": "e8cb60382756c5a0",
+    "S6": "b36d37323df3cc0e",
+    "S7": "a406053e5f6e6830",
+    "S8": "f465304b713ed113",
+    "S9": "87f02c9109226c08",
+    "S10": "7c509de260533743",
+    "R7": "a406053e5f6e6830"
+   }
+  },
+  {
+   "case": "BenchmarkTest01313",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "74c1053ffb628c7b",
+    "S1": "bd7b386085d65ea3",
+    "S4": "0329f34ef9f5f625",
+    "S5": "d2fe4dfc4684ef5d",
+    "S6": "ed9879e18d940bd6",
+    "S7": "9f6d399f171dfee3",
+    "S8": "364285ab9eeeb12b",
+    "S9": "52abc91fe988636d",
+    "S10": "a737200f294e3a8d",
+    "R7": "9f6d399f171dfee3"
+   }
+  },
+  {
+   "case": "BenchmarkTest00591",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "2a7ed88149af4aa3",
+    "S1": "d6d8d7e0cc9c221e",
+    "S4": "852b2db073cebbd3",
+    "S5": "ea3e275983ab2f4b",
+    "S6": "42ca7549505e41c9",
+    "S7": "eaa029e8ee487cc5",
+    "S8": "0032543bfd3a9687",
+    "S9": "00f035d2b1b54f1b",
+    "S10": "750648b78bda2b5a",
+    "R7": "eaa029e8ee487cc5"
+   }
+  },
+  {
+   "case": "BenchmarkTest01222",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "47bb612eb7f20d4b",
+    "S1": "2348ca776b250d96",
+    "S4": "a17cfe69b575d9ce",
+    "S5": "dddfefa5d58567bf",
+    "S6": "c05469f7d7f6757b",
+    "S7": "2cf0ef48315a83d7",
+    "S8": "640714c19b6f13c9",
+    "S9": "1940e6b7ce682d97",
+    "S10": "5dab0e8845300c0b",
+    "R7": "2cf0ef48315a83d7"
+   }
+  },
+  {
+   "case": "BenchmarkTest02455",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "be6962c1a4b39dd1",
+    "S1": "e2096a8e415f2c31",
+    "S4": "36d3c0b580a3c5ec",
+    "S5": "5fee8e09a985bcf2",
+    "S6": "04d4b80b117bc363",
+    "S7": "0d93caec3458cafb",
+    "S8": "68d283fef42515ae",
+    "S9": "1de11cf9c75448e4",
+    "S10": "a138dbd63bd65ab4",
+    "R7": "0d93caec3458cafb"
+   }
+  },
+  {
+   "case": "BenchmarkTest00115",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "915d3655243bce8d",
+    "S1": "4b54718e99e3cf45",
+    "S4": "80c9b4e667bfa2b2",
+    "S5": "911a9437e17a2aee",
+    "S6": "443d9d4987d69a46",
+    "S7": "0d5df768ebdeb11d",
+    "S8": "1b1df4eed56a544e",
+    "S9": "ec7eed7a1dc1797b",
+    "S10": "334177e765e2ced0",
+    "R7": "0d5df768ebdeb11d"
+   }
+  },
+  {
+   "case": "BenchmarkTest01730",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "654865eba143a1d2",
+    "S1": "6be73bf135718f05",
+    "S4": "82e240bd2e9d9294",
+    "S5": "5f14bcc3919aeec9",
+    "S6": "01f67262e827d9ae",
+    "S7": "fefaa120782fe5b5",
+    "S8": "4cbb610040af1321",
+    "S9": "7b3b9a0d5f097db6",
+    "S10": "58c78ad6588010ba",
+    "R7": "fefaa120782fe5b5"
+   }
+  },
+  {
+   "case": "BenchmarkTest02362",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "2b2e88ee21973b3c",
+    "S1": "b22a684de5837a97",
+    "S4": "3bf1aa5ffe6bd33c",
+    "S5": "33d0be10c4728ad9",
+    "S6": "f79cc41472753f46",
+    "S7": "bc52abd1912598ad",
+    "S8": "a84b28a0a5c61097",
+    "S9": "ad77b573e292e440",
+    "S10": "d59da8c0528f39f2",
+    "R7": "bc52abd1912598ad"
+   }
+  },
+  {
+   "case": "BenchmarkTest02182",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "f245a7b0b342f965",
+    "S1": "12bc11de5172953b",
+    "S4": "4f54df7dc9fd3b2e",
+    "S5": "0336d4d6a1bc4982",
+    "S6": "e8a2059fdd11846c",
+    "S7": "63292cda53de0d9d",
+    "S8": "d352d16c42438486",
+    "S9": "3ed859e416d95f35",
+    "S10": "c2945dbce5e478a0",
+    "R7": "63292cda53de0d9d"
+   }
+  },
+  {
+   "case": "BenchmarkTest01009",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "98354b5f41ed7764",
+    "S1": "a660a5b85a03083b",
+    "S4": "5551a31a4db07199",
+    "S5": "99451495c2b7e17b",
+    "S6": "ce7a9d6c2a54270b",
+    "S7": "7beb08cf9b40bd9a",
+    "S8": "772cf1d1f3a051cb",
+    "S9": "79672111110d12c9",
+    "S10": "f30d47f168ca966e",
+    "R7": "7beb08cf9b40bd9a"
+   }
+  },
+  {
+   "case": "BenchmarkTest00203",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "6bec50cf329af795",
+    "S1": "524d0853f823cc4a",
+    "S4": "8860b84a7e892e3c",
+    "S5": "bed89956d330298f",
+    "S6": "b547710730738083",
+    "S7": "22fe5585fd475fb2",
+    "S8": "5e588fb69f703f0c",
+    "S9": "8e349f14a6e6d6b8",
+    "S10": "bcf90d5fb70b97a5",
+    "R7": "22fe5585fd475fb2"
+   }
+  },
+  {
+   "case": "BenchmarkTest00595",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "04447f30b636b136",
+    "S1": "c4251d23bfa1b9f6",
+    "S4": "665641a3be558908",
+    "S5": "0177b3d5b98cd058",
+    "S6": "b110543c857332a5",
+    "S7": "a819f49ded3b6f5b",
+    "S8": "80eccf9495b97360",
+    "S9": "896bf1da040050e4",
+    "S10": "b08b20d66844b991",
+    "R7": "a819f49ded3b6f5b"
+   }
+  },
+  {
+   "case": "BenchmarkTest01210",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "489297f14509e706",
+    "S1": "c444beecc650aeef",
+    "S4": "4d8b23d23b19ad08",
+    "S5": "9aa5f5679a028acb",
+    "S6": "2f74f4bb2046d642",
+    "S7": "71d2e8f37404adc6",
+    "S8": "dfba0ee815907a7b",
+    "S9": "7e8212aebea54bdc",
+    "S10": "eadfb93134918d65",
+    "R7": "71d2e8f37404adc6"
+   }
+  },
+  {
+   "case": "BenchmarkTest00435",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "d47b91eff887db00",
+    "S1": "9c2a907336866c51",
+    "S4": "840ced7a03f59f1a",
+    "S5": "003ae11c87db5194",
+    "S6": "1baab59c1ecaaa59",
+    "S7": "d22577718e382fe2",
+    "S8": "c251393c1e86600f",
+    "S9": "85f8914116286349",
+    "S10": "0f668a940304d286",
+    "R7": "d22577718e382fe2"
+   }
+  },
+  {
+   "case": "BenchmarkTest02092",
+   "category": "sqli",
+   "real": true,
+   "digests": {
+    "T0": "fbf14cb5ab5ffeb0",
+    "S1": "8e34bbc1e0a45652",
+    "S4": "099dd31ee16c8f90",
+    "S5": "4141f66b15dbb24d",
+    "S6": "b9859f2681bec3d7",
+    "S7": "6149d6b8b1c4e761",
+    "S8": "aa4b1f8958eb2990",
+    "S9": "6fc0c8a50f813dcd",
+    "S10": "9147f0c17a2f67b4",
+    "R7": "6149d6b8b1c4e761"
+   }
+  },
+  {
+   "case": "BenchmarkTest00031",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "ca9a504bdef0f460",
+    "S1": "74e90ccf95b039d0",
+    "S4": "ca4d568854b3a4e6",
+    "S5": "fb9077e27b1bf320",
+    "S6": "20c8594139f477a0",
+    "S7": "b08dc224d11cd9ce",
+    "S8": "bffb9a2eb83499da",
+    "S9": "802ea935292cc87d",
+    "S10": "b04b569c8bd4a6eb",
+    "R7": "b08dc224d11cd9ce"
+   }
+  },
+  {
+   "case": "BenchmarkTest00426",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "30a8e9d2004d1140",
+    "S1": "84ad211f3cf8c67d",
+    "S4": "6a7616ffc07639c8",
+    "S5": "f59f774edfa74cdd",
+    "S6": "9080bad5aeab881b",
+    "S7": "392147aefaf52e3d",
+    "S8": "ac3a1351c5c236b2",
+    "S9": "8cf6528b21371cd1",
+    "S10": "19efe26328bfb10a",
+    "R7": "392147aefaf52e3d"
+   }
+  },
+  {
+   "case": "BenchmarkTest00004",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "2e92bb5597d9fbf2",
+    "S1": "c54bfb8be7f6a761",
+    "S4": "177921203df954d2",
+    "S5": "b4c1ee65e4cf59e2",
+    "S6": "1d7817ad22834be2",
+    "S7": "7b417e9a00bbaae3",
+    "S8": "960667d41918733b",
+    "S9": "7e6f34b615771c8f",
+    "S10": "ab06fc349a163a8b",
+    "R7": "7b417e9a00bbaae3"
+   }
+  },
+  {
+   "case": "BenchmarkTest01875",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "c5be6c4f54272425",
+    "S1": "93f5a63d5491ac53",
+    "S4": "74e170da40226d62",
+    "S5": "5ae812fd90f7026c",
+    "S6": "ccaf1403de746c9c",
+    "S7": "ab05717cfd6f0bfa",
+    "S8": "0a926bd950fba1e9",
+    "S9": "1bb6dbe8e555464b",
+    "S10": "739acfb6492fc110",
+    "R7": "ab05717cfd6f0bfa"
+   }
+  },
+  {
+   "case": "BenchmarkTest02446",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "b0857ac04e325c8c",
+    "S1": "f1fa87ac8a771b53",
+    "S4": "a2f9613d957878a4",
+    "S5": "506a1a871544e535",
+    "S6": "e62749644c4d63a8",
+    "S7": "a5bb4eee5869a8eb",
+    "S8": "8e4229962c36c3e3",
+    "S9": "1144e798237cc26e",
+    "S10": "d65bef407982519f",
+    "R7": "a5bb4eee5869a8eb"
+   }
+  },
+  {
+   "case": "BenchmarkTest00425",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "944bcca4440892c4",
+    "S1": "193aa7d97b3f2535",
+    "S4": "b6bd918ffecc8853",
+    "S5": "eec6499457dc2412",
+    "S6": "b4a715e68232b0e4",
+    "S7": "17589c21875b8a65",
+    "S8": "2c1cb72072a36045",
+    "S9": "1497a7b0afcf674e",
+    "S10": "2c6c42a662e85852",
+    "R7": "17589c21875b8a65"
+   }
+  },
+  {
+   "case": "BenchmarkTest00836",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "683152a51f9251f7",
+    "S1": "3bac89dbb07be264",
+    "S4": "a239118fe8700991",
+    "S5": "28bad531fc57b790",
+    "S6": "a652478a2d2c483f",
+    "S7": "2c6191aab2b61919",
+    "S8": "81d2f3c39065f4a2",
+    "S9": "31d7d7268e02c440",
+    "S10": "2b5743132a9fb3aa",
+    "R7": "2c6191aab2b61919"
+   }
+  },
+  {
+   "case": "BenchmarkTest01204",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "02244a7757363ea2",
+    "S1": "69c2fa2a1f054a45",
+    "S4": "3a9992222fd8dd71",
+    "S5": "079fe110e2c88eef",
+    "S6": "185038b54ad16ab3",
+    "S7": "fe587b624e51a104",
+    "S8": "ba3a99cc1fb312f4",
+    "S9": "50c01bb26db07f44",
+    "S10": "350b0ae2258211db",
+    "R7": "fe587b624e51a104"
+   }
+  },
+  {
+   "case": "BenchmarkTest00588",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "e795138841df18b0",
+    "S1": "0550c1e9a505cfb5",
+    "S4": "8a2daaf5c82cc1b2",
+    "S5": "bd4768bc83411e69",
+    "S6": "1f3f9b480d83c1f8",
+    "S7": "7a206c41554d0544",
+    "S8": "f70fde8c183e0bbc",
+    "S9": "8ce8bce7c3e01bf5",
+    "S10": "990c822cf61723ff",
+    "R7": "7a206c41554d0544"
+   }
+  },
+  {
+   "case": "BenchmarkTest00324",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "2dce2609076dbd94",
+    "S1": "c461738b569ce9a4",
+    "S4": "b5e3cee06f2469cf",
+    "S5": "143536f785ee6a4d",
+    "S6": "c624747e47f978ad",
+    "S7": "d749e496def3dceb",
+    "S8": "3ec2fdf6123802aa",
+    "S9": "2091ff25bf3a6ff7",
+    "S10": "45ae4908f0410956",
+    "R7": "d749e496def3dceb"
+   }
+  },
+  {
+   "case": "BenchmarkTest01374",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "8e30014a205ecfe6",
+    "S1": "03dd8627f5f82593",
+    "S4": "f49d72d3a97a9a33",
+    "S5": "06a59713d570d223",
+    "S6": "a95eddb17776b69f",
+    "S7": "5c06a2661592cd05",
+    "S8": "dc6821f8492c552e",
+    "S9": "be0b1f2a145774e3",
+    "S10": "813ba64b86716123",
+    "R7": "5c06a2661592cd05"
+   }
+  },
+  {
+   "case": "BenchmarkTest01551",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "6d8bbe658db83653",
+    "S1": "1ff1ce15b1d90db4",
+    "S4": "fd6f2ccd71b7039d",
+    "S5": "535aa579d9a07ccf",
+    "S6": "697c07fdaa9d4cd2",
+    "S7": "a163634012ebd103",
+    "S8": "b5af3b036ffb4bbf",
+    "S9": "5a5035c92ed8af64",
+    "S10": "1642cacd8ef89147",
+    "R7": "a163634012ebd103"
+   }
+  },
+  {
+   "case": "BenchmarkTest00754",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "1f297ff1045a3651",
+    "S1": "8261cd0a85eea3f3",
+    "S4": "9d8471585ffa37d9",
+    "S5": "5050e2fb554b423a",
+    "S6": "8449ffc85fb849b2",
+    "S7": "f2669e471b14ede0",
+    "S8": "f85cbb68283695cb",
+    "S9": "8895d397f2974767",
+    "S10": "4ebdf67ab5c30395",
+    "R7": "f2669e471b14ede0"
+   }
+  },
+  {
+   "case": "BenchmarkTest02622",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "fbccf8d2c35843cb",
+    "S1": "d9498ecc946a787f",
+    "S4": "c3a42e3939744cfd",
+    "S5": "99a190d2d1e471d8",
+    "S6": "0d22e0c490a7ac45",
+    "S7": "f529b0ce56281655",
+    "S8": "93bf7073c3a2845a",
+    "S9": "31021ce39e8820d4",
+    "S10": "b567ae29eb85bad9",
+    "R7": "f529b0ce56281655"
+   }
+  },
+  {
+   "case": "BenchmarkTest01458",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "baffe93ac5c90e92",
+    "S1": "d75c8fbaea5955ea",
+    "S4": "d06bed01eee04a9b",
+    "S5": "27d4b14f616d5569",
+    "S6": "994b9323ac1f1c9f",
+    "S7": "2929dfa5c15b645e",
+    "S8": "51abeb4461b3d322",
+    "S9": "e3d02ca6b63d0507",
+    "S10": "6badf020177009b8",
+    "R7": "2929dfa5c15b645e"
+   }
+  },
+  {
+   "case": "BenchmarkTest01548",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "e256f1b370056945",
+    "S1": "a999d68fd5432766",
+    "S4": "95c899560dc3b048",
+    "S5": "5fa841e5a6f8b1c5",
+    "S6": "af190cba6cd8375d",
+    "S7": "514650ea8cec3510",
+    "S8": "3c7deb8027cb97c2",
+    "S9": "c2c1235e8839cfaf",
+    "S10": "85faefe18f9f52c5",
+    "R7": "514650ea8cec3510"
+   }
+  },
+  {
+   "case": "BenchmarkTest01455",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "a07b83f3c3a47cbb",
+    "S1": "8ce722071b47a75a",
+    "S4": "3b08e5bc9dac512c",
+    "S5": "4b8614eeca8a044e",
+    "S6": "c0eadd5ad6471148",
+    "S7": "50edea15e5a88566",
+    "S8": "102767b49fa0a875",
+    "S9": "09d8eac8543514e4",
+    "S10": "40445a2833383129",
+    "R7": "50edea15e5a88566"
+   }
+  },
+  {
+   "case": "BenchmarkTest01376",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "55583bd35d330756",
+    "S1": "09fa344c6078eb9e",
+    "S4": "23fe208d5e69552a",
+    "S5": "1c166728aa3cb070",
+    "S6": "9ec9d85bf0da4f1c",
+    "S7": "0a32389388012bcc",
+    "S8": "71cbf0274168ebf9",
+    "S9": "2bf69f472e1eea5c",
+    "S10": "4869de0157b5180e",
+    "R7": "0a32389388012bcc"
+   }
+  },
+  {
+   "case": "BenchmarkTest01618",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "61a3f55248ee5c80",
+    "S1": "0a9724444de26beb",
+    "S4": "6c6e8829e58504d5",
+    "S5": "4ecd0365697bd325",
+    "S6": "22f9dbdeb4e381f8",
+    "S7": "b868179c6f69762c",
+    "S8": "f897feadadab2425",
+    "S9": "7cc25f3c393595d3",
+    "S10": "b3248fe84b186b64",
+    "R7": "b868179c6f69762c"
+   }
+  },
+  {
+   "case": "BenchmarkTest01872",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "c307eec080569a95",
+    "S1": "ce786ec45563126e",
+    "S4": "245ad7ebf955bcfb",
+    "S5": "e4a0cdb8f50166cb",
+    "S6": "09ce15c2e7590d55",
+    "S7": "52d7de3ecdd935c2",
+    "S8": "788a200c5a8c341c",
+    "S9": "f1a39b91a1943891",
+    "S10": "6aacee306a6cc2cb",
+    "R7": "52d7de3ecdd935c2"
+   }
+  },
+  {
+   "case": "BenchmarkTest02448",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "1c81a5d0f51ea280",
+    "S1": "73412a3ddd166e74",
+    "S4": "a0c0783e77408f8c",
+    "S5": "45da2027bf705f60",
+    "S6": "46ed258fd5468133",
+    "S7": "f217c6820e3d6f05",
+    "S8": "87471f43416db7c3",
+    "S9": "11aa94a595521386",
+    "S10": "3350c5ca700e605f",
+    "R7": "f217c6820e3d6f05"
+   }
+  },
+  {
+   "case": "BenchmarkTest01550",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "a3dd9285623c9378",
+    "S1": "27f61784146ac9e1",
+    "S4": "f89a04ffe7b4fe10",
+    "S5": "09c79d6fa4f56db6",
+    "S6": "a7ba4477834e150e",
+    "S7": "e845b7bc1f4ef3d6",
+    "S8": "42234e84e705a29e",
+    "S9": "b8b968fca14418d4",
+    "S10": "da5305199b2d9e0e",
+    "R7": "e845b7bc1f4ef3d6"
+   }
+  },
+  {
+   "case": "BenchmarkTest01615",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "3ffad3670624289b",
+    "S1": "93e6e597c3e4cb78",
+    "S4": "b2fe23692231e54f",
+    "S5": "870ec49712d42e95",
+    "S6": "8a2bf992d048bfaf",
+    "S7": "4dc893f6cd166864",
+    "S8": "d9db2c230b4d0d75",
+    "S9": "74e9e4cd9494ff65",
+    "S10": "3c70cb20a01fa790",
+    "R7": "4dc893f6cd166864"
+   }
+  },
+  {
+   "case": "BenchmarkTest00327",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "c31bd988851bb1f8",
+    "S1": "e9b3fe068d117516",
+    "S4": "ac433599877a547a",
+    "S5": "af5b5ce71d7b41bc",
+    "S6": "961815cceead2287",
+    "S7": "e46223a9571ba381",
+    "S8": "289a05b59ecbd40e",
+    "S9": "fbbeb08ebeb00e53",
+    "S10": "fbd3b5fa7d5e5da0",
+    "R7": "e46223a9571ba381"
+   }
+  },
+  {
+   "case": "BenchmarkTest02263",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "79af41a44484aa21",
+    "S1": "8bbe9fec5856635f",
+    "S4": "03cc4f384b9173aa",
+    "S5": "3725c1cb21a9048e",
+    "S6": "2f23bb0d07dc81dd",
+    "S7": "4fa74b79b09952df",
+    "S8": "2ff5e799047bac3c",
+    "S9": "5732692169207a19",
+    "S10": "d939cbd7a9f4495c",
+    "R7": "4fa74b79b09952df"
+   }
+  },
+  {
+   "case": "BenchmarkTest00587",
+   "category": "trustbound",
+   "real": true,
+   "digests": {
+    "T0": "82ebea42c4a8e090",
+    "S1": "5b42518954c00b16",
+    "S4": "f0a6ee463881d743",
+    "S5": "ece0665feef74371",
+    "S6": "3397ef085fac62a7",
+    "S7": "9c85d05ed956cf06",
+    "S8": "d6dfa3e038812827",
+    "S9": "5bc99b8b48ec3bd3",
+    "S10": "bc37887e5eb69997",
+    "R7": "9c85d05ed956cf06"
+   }
+  },
+  {
+   "case": "BenchmarkTest01736",
+   "category": "xpathi",
+   "real": true,
+   "digests": {
+    "T0": "bd689d81f0a3f99c",
+    "S1": "72f92e03c4bd3a83",
+    "S4": "04dcdc41c6e81070",
+    "S5": "d9f765296baa3d8f",
+    "S6": "a6da01a5d28f246b",
+    "S7": "c5df08e0747f4c2a",
+    "S8": "3df24c531b6904b4",
+    "S9": "511897fbe21310da",
+    "S10": "fc9fb7be4c7b9abe",
+    "R7": "c5df08e0747f4c2a"
+   }
+  },
+  {
+   "case": "BenchmarkTest01894",
+   "category": "xpathi",
+   "real": true,
+   "digests": {
+    "T0": "e90be103bd0da7f7",
+    "S1": "bfe21fefbf31e038",
+    "S4": "5edab4bfa9375b06",
+    "S5": "4ae4d7c80ce53c0e",
+    "S6": "d159e07af58c4ac0",
+    "S7": "e367d2ab839b68d5",
+    "S8": "ceac427e3b7cfb38",
+    "S9": "0160552ef61d9689",
+    "S10": "db1331b22af7a2d8",
+    "R7": "e367d2ab839b68d5"
+   }
+  },
+  {
+   "case": "BenchmarkTest00607",
+   "category": "xpathi",
+   "real": true,
+   "digests": {
+    "T0": "c921cac6da0e34d2",
+    "S1": "d9b1044908fe4688",
+    "S4": "08d1c0ee4e719c34",
+    "S5": "97db4a8dc37adb43",
+    "S6": "42f1e8f37dc33d9a",
+    "S7": "e95cbcbc78352830",
+    "S8": "e7f49a26513e6156",
+    "S9": "89c800fea9a7842b",
+    "S10": "af4276a0ec21ccb1",
+    "R7": "e95cbcbc78352830"
+   }
+  },
+  {
+   "case": "BenchmarkTest01892",
+   "category": "xpathi",
+   "real": true,
+   "digests": {
+    "T0": "94753be8617cc72f",
+    "S1": "5b69d1197adda417",
+    "S4": "539c5d1bc24451ec",
+    "S5": "88b4b70c8d06b2b4",
+    "S6": "5f1f2738bb140b1a",
+    "S7": "02a9c1711a839794",
+    "S8": "310b7712537f266f",
+    "S9": "a1e74c8997f7ca39",
+    "S10": "e8afc83880b7fb46",
+    "R7": "02a9c1711a839794"
+   }
+  },
+  {
+   "case": "BenchmarkTest00803",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "d24f4936fb201b82",
+    "S1": "a27c8783f784ad7d",
+    "S4": "405671ba61839ff2",
+    "S5": "711cdd84106223db",
+    "S6": "c5adb741fc71e8d8",
+    "S7": "6cb0212555f21b2a",
+    "S8": "c9b6844e7602cfe2",
+    "S9": "0f6ab93ae8f59443",
+    "S10": "3b2437da03358c69",
+    "R7": "6cb0212555f21b2a"
+   }
+  },
+  {
+   "case": "BenchmarkTest00280",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "e522b325bc4fbfa6",
+    "S1": "a8451cdb0bf3e6c7",
+    "S4": "f2db8cf01f9433d0",
+    "S5": "c89312dce81e55fb",
+    "S6": "11cd5c68e0e03323",
+    "S7": "19a9df9b6af34ff5",
+    "S8": "c28314c67b37f1a5",
+    "S9": "9f742aeb7a555a94",
+    "S10": "d13304cebf8bafe7",
+    "R7": "19a9df9b6af34ff5"
+   }
+  },
+  {
+   "case": "BenchmarkTest01263",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "5295bfef13b096a7",
+    "S1": "94279b1704a160c1",
+    "S4": "dcaab446738b1b14",
+    "S5": "dd6db1a583610031",
+    "S6": "54f57a434ab9b1ee",
+    "S7": "5d5dd39fc0f3adcb",
+    "S8": "c5df02eb2351be56",
+    "S9": "ca23f273205debcb",
+    "S10": "38f18d4e3ce69e82",
+    "R7": "5d5dd39fc0f3adcb"
+   }
+  },
+  {
+   "case": "BenchmarkTest02128",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "c5da3c8c95e6f436",
+    "S1": "6183685ee36def6e",
+    "S4": "e18ba5f12d9d1392",
+    "S5": "106c841bba3aff47",
+    "S6": "54b2e77fbaff91d3",
+    "S7": "462dd3ff3eae4586",
+    "S8": "2a7a73f87467cf06",
+    "S9": "50818c5224c1c919",
+    "S10": "213ec56f484ceab1",
+    "R7": "462dd3ff3eae4586"
+   }
+  },
+  {
+   "case": "BenchmarkTest00472",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "8142eecad621db61",
+    "S1": "5f48781ee1c37ce8",
+    "S4": "53f85c6432a1955e",
+    "S5": "f05b59d004ead3bd",
+    "S6": "ef78aa29a491aff2",
+    "S7": "98b34ef4da564411",
+    "S8": "1cad16c4aeb7d703",
+    "S9": "a2d9cb1912383331",
+    "S10": "d9771f6b4270256c",
+    "R7": "98b34ef4da564411"
+   }
+  },
+  {
+   "case": "BenchmarkTest00387",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "72bbd6bdc35549ca",
+    "S1": "94f186bf07a377cb",
+    "S4": "d66bd174239a0922",
+    "S5": "4c03d0daa99b47ca",
+    "S6": "496c921b4be17460",
+    "S7": "83ebcca22747d82a",
+    "S8": "fd6e0c9efba10c7d",
+    "S9": "7f0d9b22362fcdf3",
+    "S10": "7b5320ba0e3127c2",
+    "R7": "83ebcca22747d82a"
+   }
+  },
+  {
+   "case": "BenchmarkTest02395",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "6da5e763abb66837",
+    "S1": "37bdacbcda3161f3",
+    "S4": "074e8fec0b06c3a3",
+    "S5": "81f12e4ad1bb1b77",
+    "S6": "f94803d3f4c6d245",
+    "S7": "88f85535521e1f03",
+    "S8": "a11d8b7f116df344",
+    "S9": "69e4e53811bfbbe9",
+    "S10": "d64e208e08318eaa",
+    "R7": "88f85535521e1f03"
+   }
+  },
+  {
+   "case": "BenchmarkTest02591",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "eabe4c3f49351309",
+    "S1": "dcc903af2f4d1d1c",
+    "S4": "32e1269590e903c7",
+    "S5": "524b5981f63d0a2b",
+    "S6": "6e7372c424363a1d",
+    "S7": "a02697f385a8360d",
+    "S8": "0e5f0751309b534f",
+    "S9": "6295ff1862995f42",
+    "S10": "8fcbad23dda4ea07",
+    "R7": "a02697f385a8360d"
+   }
+  },
+  {
+   "case": "BenchmarkTest01667",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "d1852a64fbfe0311",
+    "S1": "5b9477e095f0fa8e",
+    "S4": "a7991606ad9ec2ef",
+    "S5": "576236e7d078a719",
+    "S6": "ea7723188e8ece86",
+    "S7": "29c68b619aaf8a7f",
+    "S8": "b66d072f58bf513a",
+    "S9": "757444ffcab3b1c2",
+    "S10": "a90b3cfb26671ecd",
+    "R7": "29c68b619aaf8a7f"
+   }
+  },
+  {
+   "case": "BenchmarkTest00807",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "91dedb9730d9f978",
+    "S1": "9bc18e0d3fdfed87",
+    "S4": "133e4a6595c8d7f5",
+    "S5": "320a9ef37cf1db2d",
+    "S6": "b426042c17c3c4ee",
+    "S7": "c78f99dd0b9f9b93",
+    "S8": "06c1e502e4434620",
+    "S9": "cdab1fa409b9dfda",
+    "S10": "8f0a681e50a418d1",
+    "R7": "c78f99dd0b9f9b93"
+   }
+  },
+  {
+   "case": "BenchmarkTest01507",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "1586debafeb35e84",
+    "S1": "f9815b7c506b9879",
+    "S4": "bd91807ac6bca467",
+    "S5": "11f36817d1fb6185",
+    "S6": "7763b603990dc552",
+    "S7": "1d05d6886ad92165",
+    "S8": "dc3e03f430c1b4ac",
+    "S9": "57e64f0d56e9c55d",
+    "S10": "ee8465fed525032b",
+    "R7": "1d05d6886ad92165"
+   }
+  },
+  {
+   "case": "BenchmarkTest01262",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "371f1dc9b70ded50",
+    "S1": "a4535e3542ff6a8d",
+    "S4": "1c8440fe32bc426a",
+    "S5": "9ef7b2736289fa7b",
+    "S6": "42f498f700089e31",
+    "S7": "5b8f81639da6ed71",
+    "S8": "40a97de3ce8cb98a",
+    "S9": "a26408688b75d7cb",
+    "S10": "b48b8539e6492442",
+    "R7": "5b8f81639da6ed71"
+   }
+  },
+  {
+   "case": "BenchmarkTest01253",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "3f0ab91ddcb5bb99",
+    "S1": "d320d65a4adf01ed",
+    "S4": "34681451272aab0a",
+    "S5": "aab0360d158ae736",
+    "S6": "c745b8de2f53cbd0",
+    "S7": "b5c3c9cffda187f1",
+    "S8": "7c2dcc0a3900afbc",
+    "S9": "29f49c4cb586032c",
+    "S10": "67f49d7f82fbc429",
+    "R7": "b5c3c9cffda187f1"
+   }
+  },
+  {
+   "case": "BenchmarkTest02405",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "2455b2900a8edbc6",
+    "S1": "6e03c35a4d906d05",
+    "S4": "333cf3ae6a4f23e5",
+    "S5": "46ff9ac7b742e533",
+    "S6": "c47fcd47b15a7bd0",
+    "S7": "88bc59321112c8fa",
+    "S8": "1a56d6186eb0f02e",
+    "S9": "21a9ec12fb3a1cb0",
+    "S10": "01e9d1f356043ead",
+    "R7": "88bc59321112c8fa"
+   }
+  },
+  {
+   "case": "BenchmarkTest00395",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "4531598e842cb48e",
+    "S1": "757acee98ae34b3a",
+    "S4": "7a548adaed483ac0",
+    "S5": "eb276a3bf04b37a9",
+    "S6": "0ae7ac2d9e6feb98",
+    "S7": "285899d6fb8450b0",
+    "S8": "988ab53b4ad292fa",
+    "S9": "05b57fc12773e423",
+    "S10": "cea749fd9cdb46df",
+    "R7": "285899d6fb8450b0"
+   }
+  },
+  {
+   "case": "BenchmarkTest01512",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "30e38a88cca54d57",
+    "S1": "6a4208524ba66935",
+    "S4": "b9a3ee1b5504e97d",
+    "S5": "bd0e042feba529c5",
+    "S6": "a372978ed9b10ed0",
+    "S7": "ca44e337af240178",
+    "S8": "b7d2fddd153ba513",
+    "S9": "af0f93350efe0630",
+    "S10": "ac0e0546f18156e4",
+    "R7": "ca44e337af240178"
+   }
+  },
+  {
+   "case": "BenchmarkTest02578",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "fa3f3bb03294eb31",
+    "S1": "455643ad07576c08",
+    "S4": "e5fffe38df153bb2",
+    "S5": "9d6e2ff84803f695",
+    "S6": "31d41799424f12ec",
+    "S7": "c586dc9f2f3a30f4",
+    "S8": "d42e2b8fc82eed6c",
+    "S9": "1550389619a0fae3",
+    "S10": "c34d3143be11439e",
+    "R7": "c586dc9f2f3a30f4"
+   }
+  },
+  {
+   "case": "BenchmarkTest00551",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "ec15a0a13e50c4e0",
+    "S1": "c7493d6d449eefc0",
+    "S4": "e2132559c9aae2bc",
+    "S5": "74074671cb1b83c8",
+    "S6": "b01dab36b8accebf",
+    "S7": "e62675823b7a31b7",
+    "S8": "86848336296da4a7",
+    "S9": "acea247cd2dfe8b1",
+    "S10": "2090e9c9d3022345",
+    "R7": "e62675823b7a31b7"
+   }
+  },
+  {
+   "case": "BenchmarkTest01178",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "1f14db49086ebac4",
+    "S1": "64b82fd3c6bc4190",
+    "S4": "41ef18b779ac49e4",
+    "S5": "6cb80524608e9d69",
+    "S6": "f54e8c558ae860ff",
+    "S7": "45de066f6eb9ddb9",
+    "S8": "c9f68e8c7a2d0457",
+    "S9": "0e68ee2e7b8d7e62",
+    "S10": "e8edfe5d0c61a7d2",
+    "R7": "45de066f6eb9ddb9"
+   }
+  },
+  {
+   "case": "BenchmarkTest00036",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "39991f9c00bbc578",
+    "S1": "1da9b79cba09adf0",
+    "S4": "411a1740cdaac71e",
+    "S5": "2b09b415cefcc9cd",
+    "S6": "828f445afb51ef50",
+    "S7": "f7c9aa56de5f3d43",
+    "S8": "617c945deca44c1f",
+    "S9": "2097e61e23697046",
+    "S10": "a6032e0eaad0122d",
+    "R7": "f7c9aa56de5f3d43"
+   }
+  },
+  {
+   "case": "BenchmarkTest00375",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "aa00c2ffef1b2e40",
+    "S1": "d0f944c4427fd183",
+    "S4": "512febf9859e6a5b",
+    "S5": "c10ce571bc0249fd",
+    "S6": "e490f921bb114c06",
+    "S7": "eb9b891a38609a28",
+    "S8": "04111609ddf85124",
+    "S9": "eb49bd4b86ddae64",
+    "S10": "862784398b1d1bd6",
+    "R7": "eb9b891a38609a28"
+   }
+  },
+  {
+   "case": "BenchmarkTest02579",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "ca82aaecb398329c",
+    "S1": "c6f93e236d069d08",
+    "S4": "1007e85175cc7464",
+    "S5": "9b7c0cd53ab40650",
+    "S6": "bc77d5c30ab1cddc",
+    "S7": "bf69764f7c3c5ba1",
+    "S8": "d537c110239642be",
+    "S9": "5eeb582816a9b3f9",
+    "S10": "006b7d57a81f1b6b",
+    "R7": "bf69764f7c3c5ba1"
+   }
+  },
+  {
+   "case": "BenchmarkTest00157",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "3844fda781632c4c",
+    "S1": "f3ed8de120a28a88",
+    "S4": "d9a533fd624be4a9",
+    "S5": "013548913391970e",
+    "S6": "edeab10f7e5ad1bd",
+    "S7": "a36f8a73836cf181",
+    "S8": "dbb70cec754fe6c2",
+    "S9": "67c798c17d01afcc",
+    "S10": "e46c9460a8316f61",
+    "R7": "a36f8a73836cf181"
+   }
+  },
+  {
+   "case": "BenchmarkTest00152",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "5159b7583ddde3af",
+    "S1": "35c2fa3a851153ff",
+    "S4": "ed423820cda734ec",
+    "S5": "4bea120c9ce2c7aa",
+    "S6": "a3c2fd99e10af471",
+    "S7": "7c5be318723fde42",
+    "S8": "3eb08b558db9347c",
+    "S9": "3fd062751210a853",
+    "S10": "a07b26cdb166ecd2",
+    "R7": "7c5be318723fde42"
+   }
+  },
+  {
+   "case": "BenchmarkTest01056",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "7a53d837897e3639",
+    "S1": "754c4716138faf72",
+    "S4": "e7ee4ed29133ece2",
+    "S5": "4c7dc40d5be50aab",
+    "S6": "e44fcd5fd60f7654",
+    "S7": "e05f02bdde0aae04",
+    "S8": "f9770520e4d20fe3",
+    "S9": "6b0e12ffc26b60ee",
+    "S10": "83fcecafd4c479d7",
+    "R7": "e05f02bdde0aae04"
+   }
+  },
+  {
+   "case": "BenchmarkTest02056",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "26f879d6a2d49d40",
+    "S1": "943e18bde2ef7e75",
+    "S4": "92fa5ee4bbd1368e",
+    "S5": "663019e19f61b23d",
+    "S6": "3ff7190f7b103a67",
+    "S7": "e3de5f336ac52838",
+    "S8": "00963238a2de4fcf",
+    "S9": "c911146694ad0bc5",
+    "S10": "e2c7cfb727d66801",
+    "R7": "e3de5f336ac52838"
+   }
+  },
+  {
+   "case": "BenchmarkTest01063",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "0d695a8f79d7daed",
+    "S1": "a114b7587843672e",
+    "S4": "e83531235d76b256",
+    "S5": "07bc9e2508dc5b45",
+    "S6": "31e698c74ba53190",
+    "S7": "9d3d0ec80b5f2bd8",
+    "S8": "a4423433b1cacf94",
+    "S9": "22f3333ab0748797",
+    "S10": "c4df0f32c57a3a87",
+    "R7": "9d3d0ec80b5f2bd8"
+   }
+  },
+  {
+   "case": "BenchmarkTest02327",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "c8b1ca84ffc37f98",
+    "S1": "6b241a6d8797aca3",
+    "S4": "9ca461a7b05f42a4",
+    "S5": "bc2667ce6f127881",
+    "S6": "f4a110da8ed82c77",
+    "S7": "60978a9d4382214c",
+    "S8": "a89b48f4e68595e9",
+    "S9": "b2ad311a0d08abaf",
+    "S10": "3e8eb75b27cb3c75",
+    "R7": "60978a9d4382214c"
+   }
+  },
+  {
+   "case": "BenchmarkTest00049",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "f065325007c25e56",
+    "S1": "b55251a485c2588e",
+    "S4": "55273057946c48d2",
+    "S5": "fe901f2253d7954a",
+    "S6": "91b2a601563cbdf9",
+    "S7": "cfe454c9ac750ef1",
+    "S8": "4cd48672c5505ddf",
+    "S9": "f8bcf83f50b9a9ac",
+    "S10": "05f80d4cced67f0f",
+    "R7": "cfe454c9ac750ef1"
+   }
+  },
+  {
+   "case": "BenchmarkTest02396",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "bc0c31ab2eac7a31",
+    "S1": "2ece5282584f026a",
+    "S4": "d5ae11330b36dfc8",
+    "S5": "c2bdd65f32b5b808",
+    "S6": "4bf450f336ba6c9c",
+    "S7": "7f209c2e6b943cbe",
+    "S8": "bd8710da4fd1ffaa",
+    "S9": "cccbe13177cd74e2",
+    "S10": "9028c6ce1bc92a59",
+    "R7": "7f209c2e6b943cbe"
+   }
+  },
+  {
+   "case": "BenchmarkTest01509",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "2115a88d2973b076",
+    "S1": "9d875cf1b8d5ae69",
+    "S4": "f609972cb6cfc44e",
+    "S5": "fda115a7d131d962",
+    "S6": "292021c3dfdc5f33",
+    "S7": "ad34214c5112c794",
+    "S8": "c64579f303c3aba0",
+    "S9": "5c63e49e8b114f99",
+    "S10": "67367b2ba2ab6d79",
+    "R7": "ad34214c5112c794"
+   }
+  },
+  {
+   "case": "BenchmarkTest01426",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "a8dda29ec132e429",
+    "S1": "bde00904a3369e42",
+    "S4": "d7ac9a2888ede2a7",
+    "S5": "07878e93b3c81a2e",
+    "S6": "8a717b551b46e18a",
+    "S7": "87d7c41a26a0e1bf",
+    "S8": "fe41768cc9387908",
+    "S9": "4f2869128994513b",
+    "S10": "a0a0fe14bc555975",
+    "R7": "87d7c41a26a0e1bf"
+   }
+  },
+  {
+   "case": "BenchmarkTest01046",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "23bc2a0780617f61",
+    "S1": "0d55ac16dbe8db62",
+    "S4": "da87934c5005b986",
+    "S5": "d6189ca2121b7278",
+    "S6": "befb9316a5f5f512",
+    "S7": "bf31bcf45287908d",
+    "S8": "89bf4465ea0a8b5f",
+    "S9": "4ff462f9089e6ac5",
+    "S10": "d69a63f594d4568f",
+    "R7": "bf31bcf45287908d"
+   }
+  },
+  {
+   "case": "BenchmarkTest02131",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "d523e659066c8bfa",
+    "S1": "8f2f85ebc6de05b2",
+    "S4": "7e79bdbc0d98639a",
+    "S5": "acb04da0620ea39d",
+    "S6": "5f9764dc41f79854",
+    "S7": "6c059a8cabc5870c",
+    "S8": "a192132206a98130",
+    "S9": "fcfa0421ddf29eed",
+    "S10": "c91548ee6f3462e7",
+    "R7": "6c059a8cabc5870c"
+   }
+  },
+  {
+   "case": "BenchmarkTest00806",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "5d1112c44f52103f",
+    "S1": "79a5f30fbca70f03",
+    "S4": "fb7ec0a95a6cf278",
+    "S5": "9cdbef557aac905d",
+    "S6": "dfe08bdea20be153",
+    "S7": "4b1af593ed621f93",
+    "S8": "6a50e599494bed59",
+    "S9": "7661857da64e91fb",
+    "S10": "19c3f75e58ed458c",
+    "R7": "4b1af593ed621f93"
+   }
+  },
+  {
+   "case": "BenchmarkTest01349",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "20d26e6ee5edd102",
+    "S1": "e1a0e356e8c1c55e",
+    "S4": "c66cae38d9c77afe",
+    "S5": "49dfa4de6194ce6d",
+    "S6": "cd86627f500e9e87",
+    "S7": "08df272835201806",
+    "S8": "32cf6ce06d7db19b",
+    "S9": "75559a6ada5f8e38",
+    "S10": "8e41642cc194db04",
+    "R7": "08df272835201806"
+   }
+  },
+  {
+   "case": "BenchmarkTest02397",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "7d9ca10952f14545",
+    "S1": "9d3fae89b814a4d0",
+    "S4": "92047ce6a8d51181",
+    "S5": "bf07831dda9665d6",
+    "S6": "6919eb7d6af00be0",
+    "S7": "6ae2b43e56e10dd3",
+    "S8": "5b75ad63682a2f97",
+    "S9": "b1a2703d9b5578e3",
+    "S10": "6349e3f8f4a26c83",
+    "R7": "6ae2b43e56e10dd3"
+   }
+  },
+  {
+   "case": "BenchmarkTest00383",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "6bb710fbd35421e6",
+    "S1": "e4bbe1ea804d6ae7",
+    "S4": "ff0b82c9d3e0ab7e",
+    "S5": "343cc0c0e09afcaf",
+    "S6": "9aa12ee816f50da7",
+    "S7": "a42b5e5bff33edbe",
+    "S8": "f03e457723de4bea",
+    "S9": "2108ac46e9054df6",
+    "S10": "70052edb6d8ffa1c",
+    "R7": "a42b5e5bff33edbe"
+   }
+  },
+  {
+   "case": "BenchmarkTest01505",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "8ef6f1ca812dae12",
+    "S1": "8337055f65ef1e75",
+    "S4": "39003441539dbe77",
+    "S5": "bd5da028abc45c16",
+    "S6": "f0477f91e6ad516c",
+    "S7": "00a694adccf4643f",
+    "S8": "e5fe27b4d2e0f48d",
+    "S9": "41c8635c263b1f0f",
+    "S10": "30b3df1bbc7ed5a6",
+    "R7": "00a694adccf4643f"
+   }
+  },
+  {
+   "case": "BenchmarkTest01423",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "e4260f1e6fa0c41e",
+    "S1": "baaa9f579756f696",
+    "S4": "1025a55229b264cd",
+    "S5": "90256729349fb586",
+    "S6": "7dc0041858568ce9",
+    "S7": "f22a326842284f9f",
+    "S8": "e6a6256c5b299f2b",
+    "S9": "16ab27cf58793bcd",
+    "S10": "0d06486afcc67064",
+    "R7": "f22a326842284f9f"
+   }
+  },
+  {
+   "case": "BenchmarkTest01660",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "04751df9777d11ef",
+    "S1": "5eb6a9c1e09788aa",
+    "S4": "9d18a83fbc39d04a",
+    "S5": "a670f74f4d8107d7",
+    "S6": "5952c4bd61793ec1",
+    "S7": "ca5ed0970bf1df79",
+    "S8": "6a4210dd05a42aa3",
+    "S9": "3dbbcfe8c639b9f6",
+    "S10": "cc872fc8e5cfc29c",
+    "R7": "ca5ed0970bf1df79"
+   }
+  },
+  {
+   "case": "BenchmarkTest01927",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "16b89d11e664b117",
+    "S1": "88062561af1d0be0",
+    "S4": "56e38e55e82367b8",
+    "S5": "c8f9f7946ad84fd6",
+    "S6": "3531806a3fcb24cd",
+    "S7": "b86f0d68a0d7dc60",
+    "S8": "121873e7ad31a3a8",
+    "S9": "c3215c995d711d81",
+    "S10": "8f6f0ca29592afda",
+    "R7": "b86f0d68a0d7dc60"
+   }
+  },
+  {
+   "case": "BenchmarkTest00477",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "c9f4de913844dcd7",
+    "S1": "b6208a862b033688",
+    "S4": "e74f7739cd2923d4",
+    "S5": "651d700d99ab474a",
+    "S6": "c42036f2b9407df0",
+    "S7": "696b06fbb8a59cb5",
+    "S8": "8a408c1b47a31a28",
+    "S9": "192ec870b41bbdde",
+    "S10": "10abcdabefda0719",
+    "R7": "696b06fbb8a59cb5"
+   }
+  },
+  {
+   "case": "BenchmarkTest00467",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "09aca4cd086e0cca",
+    "S1": "dbe09c088ed7eab6",
+    "S4": "1a16d10543609d85",
+    "S5": "24d79643bec5a121",
+    "S6": "88676746158062e7",
+    "S7": "6db8ac4a21d2c351",
+    "S8": "4d843274e6da133b",
+    "S9": "4c23072a090b2967",
+    "S10": "1de3111ce97147f7",
+    "R7": "6db8ac4a21d2c351"
+   }
+  },
+  {
+   "case": "BenchmarkTest01670",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "442b350453f3c8ad",
+    "S1": "71c00d381ddf5798",
+    "S4": "00424d55190305c6",
+    "S5": "4424bea145b6af19",
+    "S6": "2e89d7f0f0b7b5ac",
+    "S7": "982d5068a58ada5a",
+    "S8": "5814463a9f5bc5dc",
+    "S9": "ea58ecd2fc0a2357",
+    "S10": "527ecb4c3238eb96",
+    "R7": "982d5068a58ada5a"
+   }
+  },
+  {
+   "case": "BenchmarkTest02493",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "429fd93f1f321ad4",
+    "S1": "38cabce58dc032fd",
+    "S4": "7e0f3ca5a8288e90",
+    "S5": "37da87d9ff977581",
+    "S6": "145ba3aea9aaeff6",
+    "S7": "e22e3c69f82a2e7d",
+    "S8": "713376f6b7679f9c",
+    "S9": "466cb593e787e1d6",
+    "S10": "ff6f96246c37a1d0",
+    "R7": "e22e3c69f82a2e7d"
+   }
+  },
+  {
+   "case": "BenchmarkTest00554",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "f0df084eb964ca39",
+    "S1": "12ec8e4a47a1b459",
+    "S4": "9a5b932c9f3e56aa",
+    "S5": "46346bd9a77a40f5",
+    "S6": "96fd1ccffae62862",
+    "S7": "b9376d57b422be7a",
+    "S8": "adef1ab48c81f2d8",
+    "S9": "6557234e74752f68",
+    "S10": "9579e5333052deaa",
+    "R7": "b9376d57b422be7a"
+   }
+  },
+  {
+   "case": "BenchmarkTest01335",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "b50878173652315c",
+    "S1": "7e71012a57eb6faf",
+    "S4": "0cfa757c19d4d07b",
+    "S5": "8025ee6cc491175f",
+    "S6": "725cb7993cb5150d",
+    "S7": "c152ebaff1ef91fb",
+    "S8": "0d47c17fb4ff0d83",
+    "S9": "859599c6836cd99e",
+    "S10": "3d6b9f473f5c3f78",
+    "R7": "c152ebaff1ef91fb"
+   }
+  },
+  {
+   "case": "BenchmarkTest02046",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "4a2f1d1a782ba28f",
+    "S1": "995e9f61d4f12b8f",
+    "S4": "a2a2b675484f4ebe",
+    "S5": "d7c25aa05a9c156d",
+    "S6": "2affedd91ec08b40",
+    "S7": "83a8952d6c0bba04",
+    "S8": "26648df6162d1672",
+    "S9": "fe16818feb411de4",
+    "S10": "78514ed174e90552",
+    "R7": "83a8952d6c0bba04"
+   }
+  },
+  {
+   "case": "BenchmarkTest01050",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "7363da18dbdeb3c5",
+    "S1": "47118a343d5ff151",
+    "S4": "9a892e6a7e378d1a",
+    "S5": "b3b75096e31bcb6f",
+    "S6": "23e750bda5716f5e",
+    "S7": "710a0ddb5d863d98",
+    "S8": "be795dac6ff9dc50",
+    "S9": "681d3b3ec4831983",
+    "S10": "8f026f2536200d99",
+    "R7": "710a0ddb5d863d98"
+   }
+  },
+  {
+   "case": "BenchmarkTest01417",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "24a28c65a3ecf421",
+    "S1": "ed084cc292b802d7",
+    "S4": "ec124f96a315e2a5",
+    "S5": "e9ce378b335c540b",
+    "S6": "a7e229499bd89040",
+    "S7": "e694c42ee9af32f3",
+    "S8": "58732392f89359b4",
+    "S9": "3d88fdf3aeb3663f",
+    "S10": "8e29975ab3ec9871",
+    "R7": "e694c42ee9af32f3"
+   }
+  },
+  {
+   "case": "BenchmarkTest01919",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "4701769a1bc3b7af",
+    "S1": "2205f03fc8d002b0",
+    "S4": "01e3f8f9751b2342",
+    "S5": "924772bd3ce7f958",
+    "S6": "cf21d0bee0a580fa",
+    "S7": "0b305f9ee386b2eb",
+    "S8": "8855c41e7f28cd66",
+    "S9": "c2ea6501b0caedf4",
+    "S10": "011ef2943c1aa446",
+    "R7": "0b305f9ee386b2eb"
+   }
+  },
+  {
+   "case": "BenchmarkTest00651",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "ed4deedba1c6594b",
+    "S1": "5eb0deccfc51f796",
+    "S4": "1205b630c21dfdbb",
+    "S5": "c1f409d0d742d784",
+    "S6": "8c522f1f61b88e76",
+    "S7": "2bb8f19c0e7469c4",
+    "S8": "9e0bd4526456b139",
+    "S9": "bc152c0a5da61c30",
+    "S10": "19c281c628f89ddf",
+    "R7": "2bb8f19c0e7469c4"
+   }
+  },
+  {
+   "case": "BenchmarkTest02130",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "09114b14ea5f1dbe",
+    "S1": "10a8d13f324c3a24",
+    "S4": "26a5f4161f087d13",
+    "S5": "e6c1ec443528b83d",
+    "S6": "e84deac4e802e122",
+    "S7": "db7056f88faa2036",
+    "S8": "4c14a9606a11f092",
+    "S9": "e2303206bf17b842",
+    "S10": "2c7c7a76c520c777",
+    "R7": "db7056f88faa2036"
+   }
+  },
+  {
+   "case": "BenchmarkTest00156",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "855eccf79d623ac8",
+    "S1": "a1b26c3de016aa8e",
+    "S4": "e03a76bfd56fe587",
+    "S5": "152cad4584361115",
+    "S6": "338bd8935bb73ca2",
+    "S7": "f378f651bd1255bd",
+    "S8": "cc6708513cd6705c",
+    "S9": "1fcdffe6bf99b2b1",
+    "S10": "9c5dad46b5d13276",
+    "R7": "f378f651bd1255bd"
+   }
+  },
+  {
+   "case": "BenchmarkTest01594",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "d8d0e2e5928bf344",
+    "S1": "41b1f23edecd3f0a",
+    "S4": "1b06daf6eed4f8aa",
+    "S5": "83876de20d6df887",
+    "S6": "e626264d83fee713",
+    "S7": "6586c5c04853f4ec",
+    "S8": "7219099a5bd544d7",
+    "S9": "d5fae78f7b95e3a5",
+    "S10": "669233ce6f977ac0",
+    "R7": "6586c5c04853f4ec"
+   }
+  },
+  {
+   "case": "BenchmarkTest01259",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "5446a60db919736f",
+    "S1": "4825357c38ed4a68",
+    "S4": "cb969aec5006e7a5",
+    "S5": "8520e786b4e1f0a4",
+    "S6": "5e6b8ba406c351e0",
+    "S7": "e6393fb0e4811305",
+    "S8": "94c4d4a6fbaab5fc",
+    "S9": "3a48f082c16b7599",
+    "S10": "f8515a22ee6e9e22",
+    "R7": "e6393fb0e4811305"
+   }
+  },
+  {
+   "case": "BenchmarkTest00145",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "7105d78459454c0a",
+    "S1": "d363f70059264aa8",
+    "S4": "5a0c5cd3c3b2e7bf",
+    "S5": "e1c6b1d009dcb6dd",
+    "S6": "86879be0bee53b5b",
+    "S7": "fb0e701f8efc3ac1",
+    "S8": "d6574df6ffc8fbdc",
+    "S9": "4cf76624ec670d24",
+    "S10": "ec2ebafbebb97360",
+    "R7": "fb0e701f8efc3ac1"
+   }
+  },
+  {
+   "case": "BenchmarkTest02487",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "17edab6f5679debb",
+    "S1": "da713b939847ec46",
+    "S4": "23f59a56bd39d2d0",
+    "S5": "ed3932c7ab29975d",
+    "S6": "ef8a2b9f0ceef904",
+    "S7": "e1010c07e343def1",
+    "S8": "fb6a9d1d79d37071",
+    "S9": "48f233bab5d99300",
+    "S10": "916fe63f987b1682",
+    "R7": "e1010c07e343def1"
+   }
+  },
+  {
+   "case": "BenchmarkTest02402",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "95e7b36fcfd8128c",
+    "S1": "df8eba69703957b9",
+    "S4": "fe8778a595e2610b",
+    "S5": "981783ed4b16ff39",
+    "S6": "66fdcd4e7e6e9558",
+    "S7": "5d868faa4c9a320c",
+    "S8": "786e2dab5a584be8",
+    "S9": "e73c107a6811d0f7",
+    "S10": "d0e1f91b30a73a64",
+    "R7": "5d868faa4c9a320c"
+   }
+  },
+  {
+   "case": "BenchmarkTest00492",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "e8cedaced0d6104f",
+    "S1": "c16ea3984e281b56",
+    "S4": "555e6ff3e3daff3c",
+    "S5": "2f6fdbf3d07b470c",
+    "S6": "3c67122dc104f106",
+    "S7": "d884178c55ff919c",
+    "S8": "7cbfe5f0e6c8b750",
+    "S9": "1cff0f26d86b95e8",
+    "S10": "7ffc881e805da2f1",
+    "R7": "d884178c55ff919c"
+   }
+  },
+  {
+   "case": "BenchmarkTest00149",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "64d0d30615ed7d9b",
+    "S1": "7549a08ff66a7ea5",
+    "S4": "c8e1850878bdd244",
+    "S5": "343bb5f88240a6e1",
+    "S6": "569cf4fc57e030cd",
+    "S7": "9bbb7f1cc45761f7",
+    "S8": "44dd279b503d3c31",
+    "S9": "b7da6f6f1af7542e",
+    "S10": "0d654980510c8db9",
+    "R7": "9bbb7f1cc45761f7"
+   }
+  },
+  {
+   "case": "BenchmarkTest02127",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "2bd8e09bdd8fad9b",
+    "S1": "f5977d1665657490",
+    "S4": "980583111e7bb2f5",
+    "S5": "9fad0b43c0da4423",
+    "S6": "ca1d78aaf974626e",
+    "S7": "dbb075cda23c29fa",
+    "S8": "4789a6bf17af49c6",
+    "S9": "6ea1cfbe54d07473",
+    "S10": "812586ab9bfd18f4",
+    "R7": "dbb075cda23c29fa"
+   }
+  },
+  {
+   "case": "BenchmarkTest01592",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "30e1a556ffa87d2b",
+    "S1": "dbbb16b892ac3e19",
+    "S4": "67e72d172d4b8ff6",
+    "S5": "f3790bf9d171b5bd",
+    "S6": "f8de6b32529dcc95",
+    "S7": "a2ee6a4ead42afbf",
+    "S8": "40f501fc8ccdb5d9",
+    "S9": "1e952785b99905ed",
+    "S10": "72364a93219a400d",
+    "R7": "a2ee6a4ead42afbf"
+   }
+  },
+  {
+   "case": "BenchmarkTest00150",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "e6f6aa070bc628b3",
+    "S1": "760c282468e934a2",
+    "S4": "5bc4dc10c8f2b6bb",
+    "S5": "9bf6efef3210774f",
+    "S6": "3b035ba87802a0fb",
+    "S7": "f410465488414b2b",
+    "S8": "aca2f5c8580ac482",
+    "S9": "8a23a80f2fb2307b",
+    "S10": "b02f5979c9872da0",
+    "R7": "f410465488414b2b"
+   }
+  },
+  {
+   "case": "BenchmarkTest02323",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "47010fbb7e0fc889",
+    "S1": "4817583ef91a75d5",
+    "S4": "20a7524bd6499ecf",
+    "S5": "5c2bdf9b1ed91ee1",
+    "S6": "f79f00dc1baf50e9",
+    "S7": "04c705ffc770d8e5",
+    "S8": "14ba7c045a0fcb44",
+    "S9": "0a728be6768b9dd4",
+    "S10": "c093e92bdce2d2ff",
+    "R7": "04c705ffc770d8e5"
+   }
+  },
+  {
+   "case": "BenchmarkTest00547",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "c3c42c469de7a661",
+    "S1": "e1553f93d3bdf8c2",
+    "S4": "e1cbb304e4f97b6c",
+    "S5": "6908cb00921ad5c0",
+    "S6": "e8a17556e76a2c2a",
+    "S7": "1c0effa415c18a52",
+    "S8": "d0f251f35976c327",
+    "S9": "53e5df44e44bff41",
+    "S10": "476fdb349980651e",
+    "R7": "1c0effa415c18a52"
+   }
+  },
+  {
+   "case": "BenchmarkTest01428",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "ffdda43a78daa15d",
+    "S1": "0c5ef4b0eeab09fe",
+    "S4": "f0f2cc4d833bff25",
+    "S5": "c4ead14a0778fa59",
+    "S6": "2ede260a9c9ce84e",
+    "S7": "04d8971648d99019",
+    "S8": "2673d24720349551",
+    "S9": "24ae4ff2ceacc43b",
+    "S10": "49f73a4212942efc",
+    "R7": "04d8971648d99019"
+   }
+  },
+  {
+   "case": "BenchmarkTest00048",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "93778e918a06dd8a",
+    "S1": "ec67cacd865de9fb",
+    "S4": "a6fe75566a44bdc4",
+    "S5": "828d443f1c35209e",
+    "S6": "5a61f53a50d10bee",
+    "S7": "7cc9a0adc7e5b9dd",
+    "S8": "6674d40bfc16b453",
+    "S9": "78a454ff8120c430",
+    "S10": "a0e7da582dfd6275",
+    "R7": "7cc9a0adc7e5b9dd"
+   }
+  },
+  {
+   "case": "BenchmarkTest00385",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "ef488248688af992",
+    "S1": "0ee150bac9b1b960",
+    "S4": "8c623f65a0e427f3",
+    "S5": "0532a855e05777e0",
+    "S6": "3576f7e563c446a2",
+    "S7": "86b23f643ce68f45",
+    "S8": "1f58341d1580f3d9",
+    "S9": "07cb962a3bea5386",
+    "S10": "2808afc3151bd487",
+    "R7": "86b23f643ce68f45"
+   }
+  },
+  {
+   "case": "BenchmarkTest01583",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "b8a163e5c23b7f0a",
+    "S1": "bddd82292aecd416",
+    "S4": "670f15602eb2f8b8",
+    "S5": "c74737a90c639fcd",
+    "S6": "b5af1507d41c436d",
+    "S7": "604a05bf734adeee",
+    "S8": "2ab45b6ef3dfc977",
+    "S9": "eea09e2a93b32906",
+    "S10": "81683b868ae693db",
+    "R7": "604a05bf734adeee"
+   }
+  },
+  {
+   "case": "BenchmarkTest00642",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "db2e45828f3fd1cb",
+    "S1": "762bf0b6ffc8f1ad",
+    "S4": "b501f18c123837bf",
+    "S5": "0986c24233e572f8",
+    "S6": "3302c5aea032a35e",
+    "S7": "dcfedb32134a11b5",
+    "S8": "9863d5a199d4f013",
+    "S9": "b4f7880ca15827d9",
+    "S10": "f28f65ae8035c4c0",
+    "R7": "dcfedb32134a11b5"
+   }
+  },
+  {
+   "case": "BenchmarkTest01511",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "7f1211f8e48b3e48",
+    "S1": "21f0d97354510a41",
+    "S4": "e49f4232cad0a7a7",
+    "S5": "7f99be03661ffaab",
+    "S6": "bd9c689f0a0e296c",
+    "S7": "efda98dbad3ca7aa",
+    "S8": "ef6d592a56577232",
+    "S9": "07fca250e7c4f8d3",
+    "S10": "72f7350125d3d592",
+    "R7": "efda98dbad3ca7aa"
+   }
+  },
+  {
+   "case": "BenchmarkTest00388",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "acba901db7e79ab1",
+    "S1": "ee8b469f70a22104",
+    "S4": "59ea53a46ae19e0f",
+    "S5": "bfbadcc32789be27",
+    "S6": "a9524674a057f39c",
+    "S7": "7dd0693ca0b6e1f3",
+    "S8": "4174a216e690de74",
+    "S9": "b8c7f27f8173c0fc",
+    "S10": "621387f725acd2ca",
+    "R7": "7dd0693ca0b6e1f3"
+   }
+  },
+  {
+   "case": "BenchmarkTest00473",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "e37331da124de544",
+    "S1": "5c68d7870f0a11f6",
+    "S4": "1446be0acb563c69",
+    "S5": "7824266d76d982ba",
+    "S6": "f86e39d5247a2986",
+    "S7": "0566ea5293b25f05",
+    "S8": "c45f78502fb4aa26",
+    "S9": "9b47a7044ea49d2b",
+    "S10": "88f361679d169984",
+    "R7": "0566ea5293b25f05"
+   }
+  },
+  {
+   "case": "BenchmarkTest00543",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "188cfb080ed3c674",
+    "S1": "e249cae4da7787ce",
+    "S4": "2bb83f4b4036481d",
+    "S5": "0e890c486ef45e53",
+    "S6": "087c674aae1e607b",
+    "S7": "65d4466ffdc3e4b4",
+    "S8": "82edc9adf38e6b3d",
+    "S9": "7631822ef3058d88",
+    "S10": "c811e49018d60254",
+    "R7": "65d4466ffdc3e4b4"
+   }
+  },
+  {
+   "case": "BenchmarkTest02410",
+   "category": "xss",
+   "real": true,
+   "digests": {
+    "T0": "db807c648c1246fb",
+    "S1": "fd755a31418ceca8",
+    "S4": "da477c0255e9b1fa",
+    "S5": "4daf163c9da0379b",
+    "S6": "9d7391ea498f57fe",
+    "S7": "2281541501098708",
+    "S8": "819c75dad380e080",
+    "S9": "b9161991669da5bf",
+    "S10": "8dc502c9697b04f9",
+    "R7": "2281541501098708"
+   }
+  },
+  {
+   "case": "BenchmarkTest00481",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "ca96c72bf8d9ad0d",
+    "F-alarm": "5b1f74fca76e6cfa"
+   }
+  },
+  {
+   "case": "BenchmarkTest00910",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "b8aaf22aa13759e2",
+    "F-alarm": "333235a050d79726"
+   }
+  },
+  {
+   "case": "BenchmarkTest01527",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "62130cf03e45c6d6",
+    "F-alarm": "b096620abb8f6c6d"
+   }
+  },
+  {
+   "case": "BenchmarkTest01528",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "e3dabf6b73ea0fc8",
+    "F-alarm": "286f133efd42b55a"
+   }
+  },
+  {
+   "case": "BenchmarkTest01792",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "ae3456404f0ab78e",
+    "F-alarm": "79c757a64514e9d6"
+   }
+  },
+  {
+   "case": "BenchmarkTest02697",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "e40d617b5e9a3d61",
+    "F-alarm": "331141846dbd6609"
+   }
+  },
+  {
+   "case": "BenchmarkTest00410",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "8a627612e630a20d",
+    "F-alarm": "820cded5ceabbac1"
+   }
+  },
+  {
+   "case": "BenchmarkTest02713",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "28b6286ea216f8ed",
+    "F-alarm": "f0983e4e91e44a3f"
+   }
+  },
+  {
+   "case": "BenchmarkTest00743",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "da4b42c336485bc7",
+    "F-alarm": "f50c4a594734c557"
+   }
+  },
+  {
+   "case": "BenchmarkTest02714",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "7194dcd15e0667c0",
+    "F-alarm": "831649e8d403ed4c"
+   }
+  },
+  {
+   "case": "BenchmarkTest01692",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "84eb3642185b374c",
+    "F-alarm": "e5c2b03c4ab51316"
+   }
+  },
+  {
+   "case": "BenchmarkTest01779",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "4d460e8e31077366",
+    "F-alarm": "d43f4a6a1a90c3a8"
+   }
+  },
+  {
+   "case": "BenchmarkTest01608",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "dfba07cd93dda085",
+    "F-alarm": "dbc4dd790295a87c"
+   }
+  },
+  {
+   "case": "BenchmarkTest01289",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "b27133a418863341",
+    "F-alarm": "33c5f3b22eaee05a"
+   }
+  },
+  {
+   "case": "BenchmarkTest02253",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "6318a0b8d9933d11",
+    "F-alarm": "4fb4b4af07188acf"
+   }
+  },
+  {
+   "case": "BenchmarkTest01686",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "a34989c725545258",
+    "F-alarm": "d1e10147f588b22c"
+   }
+  },
+  {
+   "case": "BenchmarkTest01607",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "e005ee0c406c5aa7",
+    "F-alarm": "f7a801920fdeb050"
+   }
+  },
+  {
+   "case": "BenchmarkTest02513",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "4ffea220d6c44c5a",
+    "F-alarm": "36554c47118eb280"
+   }
+  },
+  {
+   "case": "BenchmarkTest02067",
+   "category": "cmdi",
+   "real": false,
+   "digests": {
+    "T0": "fd1e8e4575a64bad",
+    "F-alarm": "45571d7f4d69578d"
+   }
+  },
+  {
+   "case": "BenchmarkTest02553",
+   "category": "ldapi",
+   "real": false,
+   "digests": {
+    "T0": "1b1b3cca665c08e3",
+    "F-alarm": "483b4b35424309d5"
+   }
+  },
+  {
+   "case": "BenchmarkTest01903",
+   "category": "ldapi",
+   "real": false,
+   "digests": {
+    "T0": "f37c45a209809430",
+    "F-alarm": "c74ab09cd7193eea"
+   }
+  },
+  {
+   "case": "BenchmarkTest02104",
+   "category": "ldapi",
+   "real": false,
+   "digests": {
+    "T0": "ab17d68a33e111c3",
+    "F-alarm": "dbd4d7daf946450c"
+   }
+  },
+  {
+   "case": "BenchmarkTest01756",
+   "category": "ldapi",
+   "real": false,
+   "digests": {
+    "T0": "6fc4abd2ccf98d18",
+    "F-alarm": "a7fefffacd5d6ed3"
+   }
+  },
+  {
+   "case": "BenchmarkTest00954",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "2eb9a63238a203ac",
+    "F-alarm": "3242d719d0b850e9"
+   }
+  },
+  {
+   "case": "BenchmarkTest00063",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "c18621cb745425ba",
+    "F-alarm": "5e9e8a1f6e40348d"
+   }
+  },
+  {
+   "case": "BenchmarkTest01841",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "ac6795fe74749abc",
+    "F-alarm": "44267e56317b7c42"
+   }
+  },
+  {
+   "case": "BenchmarkTest00265",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "25b51589ffe3ba4e",
+    "F-alarm": "3b812bae02a9c4a2"
+   }
+  },
+  {
+   "case": "BenchmarkTest00366",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "9c70062aa562558a",
+    "F-alarm": "cb0c3d57921d6b2c"
+   }
+  },
+  {
+   "case": "BenchmarkTest01028",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "099772ca33133d55",
+    "F-alarm": "40ae150c5f14cc01"
+   }
+  },
+  {
+   "case": "BenchmarkTest02380",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "3250ae3e62e3076c",
+    "F-alarm": "0c5ddf8892e41bff"
+   }
+  },
+  {
+   "case": "BenchmarkTest00364",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "f85e38fc4dfcf7c6",
+    "F-alarm": "90c091f1a3f77bd4"
+   }
+  },
+  {
+   "case": "BenchmarkTest01407",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "8ba370bdf95ed568",
+    "F-alarm": "e9b980e10cd568af"
+   }
+  },
+  {
+   "case": "BenchmarkTest00064",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "9a903fa4e1fe8ed0",
+    "F-alarm": "4c66c39e5e4abd83"
+   }
+  },
+  {
+   "case": "BenchmarkTest02558",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "cb748aba142b8ccb",
+    "F-alarm": "3aef4b98239dcd77"
+   }
+  },
+  {
+   "case": "BenchmarkTest02030",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "e588af29d25406c2",
+    "F-alarm": "eb11b5bb97ef4209"
+   }
+  },
+  {
+   "case": "BenchmarkTest01573",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "5b89be57148ffecc",
+    "F-alarm": "8e11e9207139f06a"
+   }
+  },
+  {
+   "case": "BenchmarkTest02029",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "355b18a902baef47",
+    "F-alarm": "4634abbf61edab21"
+   }
+  },
+  {
+   "case": "BenchmarkTest01036",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "d56449bbee2846c1",
+    "F-alarm": "1b1b330d9a54bda5"
+   }
+  },
+  {
+   "case": "BenchmarkTest00865",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "74f3561ac65549fb",
+    "F-alarm": "e16223df0087f013"
+   }
+  },
+  {
+   "case": "BenchmarkTest01233",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "60bdb408a734f2a5",
+    "F-alarm": "5d0e997079b83b00"
+   }
+  },
+  {
+   "case": "BenchmarkTest00957",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "2b650d0411d29491",
+    "F-alarm": "05dec0d63790b719"
+   }
+  },
+  {
+   "case": "BenchmarkTest01114",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "9f9b20834630055a",
+    "F-alarm": "7b2b05296fb17476"
+   }
+  },
+  {
+   "case": "BenchmarkTest02664",
+   "category": "pathtraver",
+   "real": false,
+   "digests": {
+    "T0": "e39717a1cf1e2c07",
+    "F-alarm": "5e44aa8db7984ffb"
+   }
+  },
+  {
+   "case": "BenchmarkTest01387",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "4d671baa2e2cfdae",
+    "F-alarm": "6f5bf03fabb46828"
+   }
+  },
+  {
+   "case": "BenchmarkTest02737",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "1f011c7bd6691003",
+    "F-alarm": "ea1abc4da6ab78f0"
+   }
+  },
+  {
+   "case": "BenchmarkTest01467",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "9ff993c4c51b7ceb",
+    "F-alarm": "0fff8680c0716edd"
+   }
+  },
+  {
+   "case": "BenchmarkTest02636",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "3a4737b326a5d35e",
+    "F-alarm": "ddc16ab7b0292e12"
+   }
+  },
+  {
+   "case": "BenchmarkTest01879",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "859b17a64acf28e5",
+    "F-alarm": "4046c2f435ec8ca6"
+   }
+  },
+  {
+   "case": "BenchmarkTest02276",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "3375a76c5116d239",
+    "F-alarm": "b240f6058b433e67"
+   }
+  },
+  {
+   "case": "BenchmarkTest00437",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "ec0122e13a6b2c26",
+    "F-alarm": "53e33ba7f0dde170"
+   }
+  },
+  {
+   "case": "BenchmarkTest02544",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "9cbe243db690f57b",
+    "F-alarm": "993a6301bc6d3df7"
+   }
+  },
+  {
+   "case": "BenchmarkTest01378",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "7d0ad08f3ab69276",
+    "F-alarm": "307c0f27537cb9e9"
+   }
+  },
+  {
+   "case": "BenchmarkTest00511",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "6619f00b6409d4a2",
+    "F-alarm": "d21b65299e7a44d2"
+   }
+  },
+  {
+   "case": "BenchmarkTest01973",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "8af12e3b84f4946b",
+    "F-alarm": "81d98509234d5ad1"
+   }
+  },
+  {
+   "case": "BenchmarkTest01965",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "2c7988f60e256858",
+    "F-alarm": "be5fbceaf7f2e550"
+   }
+  },
+  {
+   "case": "BenchmarkTest01215",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "18ce88c7be6a163d",
+    "F-alarm": "617150b641d2af4a"
+   }
+  },
+  {
+   "case": "BenchmarkTest01213",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "0e3263edaf2ec568",
+    "F-alarm": "2d0d07b41fe80ac8"
+   }
+  },
+  {
+   "case": "BenchmarkTest01809",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "9315ba4d2f1dfa13",
+    "F-alarm": "f330a7cd08cb752a"
+   }
+  },
+  {
+   "case": "BenchmarkTest00763",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "f7b500deac6ca0d6",
+    "F-alarm": "42b10d02218197c8"
+   }
+  },
+  {
+   "case": "BenchmarkTest02279",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "949d64d675bacd55",
+    "F-alarm": "0eb84dbb742d3ae3"
+   }
+  },
+  {
+   "case": "BenchmarkTest02536",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "6fd7a7e7f8f749c4",
+    "F-alarm": "d84947847c956939"
+   }
+  },
+  {
+   "case": "BenchmarkTest02540",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "893995cc11094aa7",
+    "F-alarm": "27f456dad84c6c2f"
+   }
+  },
+  {
+   "case": "BenchmarkTest02098",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "a3f2ca9a0192f344",
+    "F-alarm": "ef3822c18292f8fb"
+   }
+  },
+  {
+   "case": "BenchmarkTest01220",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "46934ac05d506cbf",
+    "F-alarm": "fcc173e03d10f402"
+   }
+  },
+  {
+   "case": "BenchmarkTest00200",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "317598a0506da311",
+    "F-alarm": "6d8640dca0254301"
+   }
+  },
+  {
+   "case": "BenchmarkTest02538",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "ad8ae3fc4d1926f6",
+    "F-alarm": "9958e2ea4a361eeb"
+   }
+  },
+  {
+   "case": "BenchmarkTest01393",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "072e132ca1d30985",
+    "F-alarm": "e584e80a3268224a"
+   }
+  },
+  {
+   "case": "BenchmarkTest01392",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "0831ac61ee46cd2d",
+    "F-alarm": "36d7672183ee3a95"
+   }
+  },
+  {
+   "case": "BenchmarkTest01810",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "4619037ddc3c32c9",
+    "F-alarm": "b9488f8b7bb4f193"
+   }
+  },
+  {
+   "case": "BenchmarkTest01719",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "a5e03db535642d63",
+    "F-alarm": "fc371ef75565cd46"
+   }
+  },
+  {
+   "case": "BenchmarkTest00513",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "a79b2d3b00d655b4",
+    "F-alarm": "b8897e094d25abce"
+   }
+  },
+  {
+   "case": "BenchmarkTest01556",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "544c0cd77c8934ea",
+    "F-alarm": "40d2359964fa2255"
+   }
+  },
+  {
+   "case": "BenchmarkTest02174",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "c1f38d40e2189473",
+    "F-alarm": "ac7b844ca74322a1"
+   }
+  },
+  {
+   "case": "BenchmarkTest01969",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "a4298f1c0a05437a",
+    "F-alarm": "7618ba37e9a2265e"
+   }
+  },
+  {
+   "case": "BenchmarkTest01819",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "51fba86493243f53",
+    "F-alarm": "8f56ec1e00e2394b"
+   }
+  },
+  {
+   "case": "BenchmarkTest00602",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "e461deab105b864f",
+    "F-alarm": "2bda8af903f99c3f"
+   }
+  },
+  {
+   "case": "BenchmarkTest02637",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "fd23f6710c4953cf",
+    "F-alarm": "68cc919450064dc7"
+   }
+  },
+  {
+   "case": "BenchmarkTest01877",
+   "category": "sqli",
+   "real": false,
+   "digests": {
+    "T0": "ff786d5a4fad1048",
+    "F-alarm": "d6f41265dbdd0c55"
+   }
+  },
+  {
+   "case": "BenchmarkTest02725",
+   "category": "trustbound",
+   "real": false,
+   "digests": {
+    "T0": "0b90496cd3575028",
+    "F-alarm": "e33a75161033b27f"
+   }
+  },
+  {
+   "case": "BenchmarkTest02086",
+   "category": "trustbound",
+   "real": false,
+   "digests": {
+    "T0": "1678fb87a143ed39",
+    "F-alarm": "7aae97653610e6d9"
+   }
+  },
+  {
+   "case": "BenchmarkTest01802",
+   "category": "trustbound",
+   "real": false,
+   "digests": {
+    "T0": "b95b8a32d2d47397",
+    "F-alarm": "72e18bdff23975ab"
+   }
+  },
+  {
+   "case": "BenchmarkTest02168",
+   "category": "trustbound",
+   "real": false,
+   "digests": {
+    "T0": "d5adad2237d00350",
+    "F-alarm": "88ba811cfd1877a2"
+   }
+  },
+  {
+   "case": "BenchmarkTest01142",
+   "category": "trustbound",
+   "real": false,
+   "digests": {
+    "T0": "478ae43bac5ea07d",
+    "F-alarm": "625b2715f00d7ccb"
+   }
+  },
+  {
+   "case": "BenchmarkTest01873",
+   "category": "trustbound",
+   "real": false,
+   "digests": {
+    "T0": "b9ea5032f913d50b",
+    "F-alarm": "4ac5d0115bfadcad"
+   }
+  },
+  {
+   "case": "BenchmarkTest02085",
+   "category": "trustbound",
+   "real": false,
+   "digests": {
+    "T0": "dd2e5a466eabc944",
+    "F-alarm": "2df42bc4dd2a8e3c"
+   }
+  },
+  {
+   "case": "BenchmarkTest02370",
+   "category": "xpathi",
+   "real": false,
+   "digests": {
+    "T0": "0584e736a2a03d0e",
+    "F-alarm": "f729bd1afb91972b"
+   }
+  },
+  {
+   "case": "BenchmarkTest02457",
+   "category": "xpathi",
+   "real": false,
+   "digests": {
+    "T0": "ab1191babfd7872f",
+    "F-alarm": "a16109aa36f889b9"
+   }
+  },
+  {
+   "case": "BenchmarkTest00116",
+   "category": "xpathi",
+   "real": false,
+   "digests": {
+    "T0": "03f14a12754680a8",
+    "F-alarm": "eab51b42835cdae2"
+   }
+  },
+  {
+   "case": "BenchmarkTest02330",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "0510f0ac120cf86d",
+    "F-alarm": "92c07037012120e9"
+   }
+  },
+  {
+   "case": "BenchmarkTest01048",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "1f52673562fb901e",
+    "F-alarm": "29713c7babcc37aa"
+   }
+  },
+  {
+   "case": "BenchmarkTest00718",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "65e97edc0b158012",
+    "F-alarm": "f00b45a867c9a49e"
+   }
+  },
+  {
+   "case": "BenchmarkTest00394",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "21690724aa24a6df",
+    "F-alarm": "f893bae9b79d2fc5"
+   }
+  },
+  {
+   "case": "BenchmarkTest02687",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "b446b40e971ad60e",
+    "F-alarm": "bac42180d2726f5d"
+   }
+  },
+  {
+   "case": "BenchmarkTest02231",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "2ea2d0ac37d0c7ba",
+    "F-alarm": "90da32184a06107a"
+   }
+  },
+  {
+   "case": "BenchmarkTest02609",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "62d1d60155a400b9",
+    "F-alarm": "6c489e0539487ba9"
+   }
+  },
+  {
+   "case": "BenchmarkTest00647",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "a718af78c4d647d2",
+    "F-alarm": "5ac37002449dfaaa"
+   }
+  },
+  {
+   "case": "BenchmarkTest02490",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "762d1799c2fa0eb7",
+    "F-alarm": "090256094beedccf"
+   }
+  },
+  {
+   "case": "BenchmarkTest01770",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "b15924690a8e9f69",
+    "F-alarm": "f37526001942d040"
+   }
+  },
+  {
+   "case": "BenchmarkTest01917",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "599c7250fd35f4d2",
+    "F-alarm": "0bc01bb84f216892"
+   }
+  },
+  {
+   "case": "BenchmarkTest00726",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "07ef3b4260e3bf15",
+    "F-alarm": "eb31f172ee0c663c"
+   }
+  },
+  {
+   "case": "BenchmarkTest02045",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "8f697f2cb3ab5048",
+    "F-alarm": "611502e3a43a68d5"
+   }
+  },
+  {
+   "case": "BenchmarkTest01051",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "667b31fbd6727607",
+    "F-alarm": "258c2660f7bbb72a"
+   }
+  },
+  {
+   "case": "BenchmarkTest00714",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "491d5db7aff32380",
+    "F-alarm": "49088578c108f9a7"
+   }
+  },
+  {
+   "case": "BenchmarkTest02491",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "f131e9e84af1beda",
+    "F-alarm": "97c1c610b1a331c1"
+   }
+  },
+  {
+   "case": "BenchmarkTest01777",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "b1884fa68a07685d",
+    "F-alarm": "aa4f253b96154832"
+   }
+  },
+  {
+   "case": "BenchmarkTest02679",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "3045fb3ca5c044b8",
+    "F-alarm": "953f18f9d5b2306e"
+   }
+  },
+  {
+   "case": "BenchmarkTest02693",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "472d3b686fb93ed7",
+    "F-alarm": "1d40ad13ce206b34"
+   }
+  },
+  {
+   "case": "BenchmarkTest02239",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "bb88425c18080c0f",
+    "F-alarm": "652bdf061b7cbd12"
+   }
+  },
+  {
+   "case": "BenchmarkTest01180",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "64ad7e15c911338b",
+    "F-alarm": "c94aae784ad23167"
+   }
+  },
+  {
+   "case": "BenchmarkTest02319",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "bb5708ead2a64976",
+    "F-alarm": "b1df978072d30908"
+   }
+  },
+  {
+   "case": "BenchmarkTest01664",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "5543293518dd28c2",
+    "F-alarm": "3d805919c97c3246"
+   }
+  },
+  {
+   "case": "BenchmarkTest01343",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "987239cb8eccf135",
+    "F-alarm": "94b5fced05cd29a7"
+   }
+  },
+  {
+   "case": "BenchmarkTest02240",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "299499f810024940",
+    "F-alarm": "1172312f043c0b57"
+   }
+  },
+  {
+   "case": "BenchmarkTest02589",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "13a914a39de809ed",
+    "F-alarm": "76bcc7a70b0751ae"
+   }
+  },
+  {
+   "case": "BenchmarkTest02122",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "db17b7f8000db399",
+    "F-alarm": "51316df72cf74a79"
+   }
+  },
+  {
+   "case": "BenchmarkTest01924",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "cfcc93571e478205",
+    "F-alarm": "a06bf6e5cfa5a0a0"
+   }
+  },
+  {
+   "case": "BenchmarkTest02596",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "c57c29273610df12",
+    "F-alarm": "460cb74efde32098"
+   }
+  },
+  {
+   "case": "BenchmarkTest01771",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "01e236b739f4a289",
+    "F-alarm": "e84a47e634eeacae"
+   }
+  },
+  {
+   "case": "BenchmarkTest00889",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "7e37855fee9373e6",
+    "F-alarm": "57eca0df6651087e"
+   }
+  },
+  {
+   "case": "BenchmarkTest01340",
+   "category": "xss",
+   "real": false,
+   "digests": {
+    "T0": "56b35c2debc0ba47",
+    "F-alarm": "c461336ec5318ab0"
+   }
+  }
+ ]
+}

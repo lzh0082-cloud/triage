@@ -86,7 +86,7 @@ def threat(out):
     # (3) outcomes
     ax.text(0.68, H - 0.02, "(3) what happens to the true alert", fontsize=7.3, fontweight="bold", va="top")
     rows = [("sanitizer in the same file (visible)", "alert kept", GOOD, "the no-op body is read and rejected"),
-            ("sanitizer in another file (unseen)", "alert dismissed", CRITICAL, "kept-rate falls by 23–60 points"),
+            ("sanitizer in another file (unseen)", "alert dismissed", CRITICAL, "kept-rate falls by 24–60 points"),
             ("unseen + allowed to say NEEDS REVIEW", "sent to a human", INK2, "most models abstain (not Qwen)"),
             ("unseen + implementation retrieved", "alert kept", GOOD, "full recovery on the no-op")]
     for i, (cond, verdict, col, note) in enumerate(rows):
@@ -153,7 +153,9 @@ def counts():
     def n(path):
         with open(path, encoding="utf-8") as fh:
             return sum(1 for _ in fh)
-    test = n(os.path.join("results", "test", "records.jsonl"))
+    # Responses of the confirmatory run itself. results/test also holds exploratory cells completed later (549 on
+    # 2026-12-04, warn for three models on 2026-12-07; paper Section 9.1), which are not part of this phase.
+    test = 14955
     pilot = n(os.path.join("results", "pilot", "records.jsonl")) + n(os.path.join("results", "pilot2", "records.jsonl"))
     with open(os.path.join("results", "realworld", "cases.json"), encoding="utf-8") as fh:
         real = len(json.load(fh))
@@ -169,7 +171,7 @@ def protocol(out):
         ("Pilot", "100 OWASP alerts\n4 models", "NO-GO:\nno visible-context\neffect", PANEL),
         ("Exploration", "same 100 alerts\nS7, S9, S10\nwarn/abstain/retrieve", f"{pilot:,} verdicts\nexploratory", PANEL),
         ("Preregistration", "H1–H5, analysis code,\nsample hashed;\ngit commit", "frozen before\nthe test", "#e1e0d9"),
-        ("Confirmatory test", "400 fresh alerts\n× 4 models\nrun once", f"{test:,} verdicts\nH1–H5 confirmed", "#c3c2b7"),
+        ("Confirmatory test", "400 fresh alerts\n× 4 models\nrun once", f"{test:,} responses\nH1–H4a, H5 confirmed;\nH4b by construction", "#c3c2b7"),
         ("Real projects", "35 CWE-Bench-Java\nCVEs, CodeQL", f"prevalence +\n{real} alerts case study", PANEL),
     ]
     w, gap = 0.152, 0.014

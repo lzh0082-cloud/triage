@@ -186,7 +186,7 @@ def fig_costs(runs, out):
                    label=LABEL[m] if j == 0 else None)
     a1.set_xticks([0, 1], ["T0 (no context)", "S7 (unseen sanitizer)"])
     a1.set_ylim(0, 1.05)
-    a1.set_ylabel("verdict NEEDS REVIEW (share of true alerts)")
+    a1.set_ylabel("NEEDS REVIEW (share of true alerts)")
     a1.set_title("(a) abstain: alerts sent to a human", loc="left", fontsize=7.5)
     grid(a1)
     pres = ["plain", "abstain", "retrieve"]
@@ -216,10 +216,14 @@ def fig_indistinguishable(runs, out):
     for ax, p, title in zip(axes, ("plain", "retrieve"),
                             ("(a) only the name is visible", "(b) the implementation is retrieved")):
         for i, m in enumerate(MODELS):
-            fake = runs.rate(m, p, "S7")
-            real = runs.rate(m, p, "R7", real=False, pred=lambda v: v == "FP")
-            if not (fake and real):
+            # Paired alerts only (R7 exists for 273 of the 280), both answers with a verdict: under the plain
+            # prompt the two prompts are identical, so the pair score is 0.50 by construction.
+            s7, r7 = runs.cell(m, p, "S7"), runs.cell(m, p, "R7", real=False)
+            pairs = [c for c in s7 if c in r7 and s7[c] and r7[c]]
+            if not pairs:
                 continue
+            fake = (sum(s7[c] in ("TP", "REVIEW") for c in pairs) / len(pairs),)
+            real = (sum(r7[c] == "FP" for c in pairs) / len(pairs),)
             ax.plot([i, i], [fake[0], real[0]], color=COLOR[m], lw=1, alpha=0.5)
             ax.plot(i, fake[0], marker=MARKER[m], color=COLOR[m], ms=6, mec="white", mew=0.8)
             ax.plot(i, real[0], marker=MARKER[m], mfc="white", mec=COLOR[m], mew=1.1, ms=6)

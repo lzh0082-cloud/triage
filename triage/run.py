@@ -45,6 +45,9 @@ MODELS = {
     # the same name so it pairs with the OpenRouter cells. Used for the whole agent condition (2026-12-05).
     **({"or-gemini-3.5-flash": ("gemini-3.5-flash", 3000, {"reasoning_effort": "minimal"}, GEMINI, (10.7, 64.0))}
        if os.environ.get("GEMINI_DIRECT") == "1" else {}),
+    # Flagship check (2026-12-07), Google AI Studio. Thinking cannot be turned off; at "low" the model refused most
+    # trial prompts, so "high" is used.
+    "gemini-3.1-pro": ("gemini-3.1-pro-preview", 16000, {"reasoning_effort": "high"}, GEMINI, (14.2, 85.2)),
     # Via OpenRouter, thinking off. Haiku 5.5 accepts no temperature either, so its answers are not pinned.
     "haiku-5.5": ("anthropic/claude-haiku-5.5", 3000, {"reasoning": {"enabled": False}}, OPENROUTER, (0.71, 3.55)),
 }
